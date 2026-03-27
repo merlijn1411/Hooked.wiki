@@ -74,6 +74,7 @@ Controller (stuurt input)
 5. Activity Diagram (tekstueel)
 [Player opent telefoon]
         ↓
+
 [Verbind met server]
         ↓
 [Server registreert speler]
