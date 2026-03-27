@@ -44,6 +44,9 @@ Als er dingen zijn weggehaald of vervangen, kun je die hier vermelden.
 - Hoe test je het
 Een korte stap-voor-stap uitleg van hoe de wijziging getest kan worden.
 
+> [!NOTE]
+Na dat een feature branch is gemerged met develop dan moet de branch verwijderd worden!
+
 > [!NOTE] 
 > We maken altijd een Pull Request als we het naar develop of main gaan sturen! 
 
