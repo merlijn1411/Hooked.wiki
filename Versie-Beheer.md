@@ -30,6 +30,20 @@ Als je een Pull Request aanmaakt dan krijg je waarschijnlijk dit "Merge pull req
 
 Der moet een description staat van wat de Pull Request inhoud.  
 
+De volgende onderdelen moet er ook in verwerkt zijn: 
+
+- Wat heb je gemaakt
+Een korte beschrijving van de feature of wijziging.
+
+- Wat is nieuw
+Hier kun je aangeven welke nieuwe scripts, systemen of andere onderdelen zijn toegevoegd.
+
+- Wat is verwijderd
+Als er dingen zijn weggehaald of vervangen, kun je die hier vermelden.
+
+- Hoe test je het
+Een korte stap-voor-stap uitleg van hoe de wijziging getest kan worden.
+
 > [!NOTE] 
 > We maken altijd een Pull Request als we het naar develop of main gaan sturen! 
 
