@@ -5,9 +5,9 @@ Multiplayer / movement inpute
 
 1. Overzicht van het systeem, de game bestaat uit drie onderdelen:
 
-Unity game (hoofdscherm)
-Webcontroller (telefoon)
-Server (verbindt alles)
+Unity game (hoofdscherm).
+Webcontroller (telefoon).
+Server (verbindt alles).
 
 Spelers verbinden via een QR-code en gebruiken hun telefoon als controller.
 
