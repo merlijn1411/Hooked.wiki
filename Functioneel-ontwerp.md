@@ -1,13 +1,12 @@
 # Functioneel ontwerp
 In je functional design beschrijf je hoe jullie product functioneel gaat werken. Naast beschrijvende teksten maak je bijvoorbeeld ook Activity Diagram(s), 1 page designs en eventueel sheets waarin duidelijk wordt hoe dingen moeten functioneren. Zorg dat je alles zodanig omschrijft dat iedereen die het lees kan begrijpen hoe de game werkt.
 
-Multiplayer / movement inpute
+## Multiplayer / movement inpute
 
 1. Overzicht van het systeem, de game bestaat uit drie onderdelen:
-
-Unity game (hoofdscherm).
-Webcontroller (telefoon).
-Server (verbindt alles).
+Unity game (hoofdscherm)
+Webcontroller (telefoon)
+Server (verbindt alles)
 
 Spelers verbinden via een QR-code en gebruiken hun telefoon als controller.
 
@@ -86,31 +85,43 @@ Controller (stuurt input)
         ↓
 [Unity verwerkt input]
 
-Day/Night Cycle system:
+Lobby Systeem
+
+De lobby is de wachtruimte waarin spelers samenkomen voordat de game start. Wanneer spelers verbinding maken met de game via de QR-code, worden zij toegevoegd aan de lobby.
+
+De eerste speler die de lobby betreedt, wordt automatisch aangewezen als host. De host heeft extra functionaliteiten, zoals het bedienen van een cursor om menu-opties te selecteren, bijvoorbeeld het kiezen van een map of het starten van de game.
+
+Elke speler in de lobby heeft een ‘ready’ status. Spelers kunnen zichzelf op ‘ready’ zetten via hun telefoon. Deze status wordt visueel weergegeven in de lobby, zodat alle spelers kunnen zien wie klaar is.
+
+De game kan alleen gestart worden wanneer alle spelers de status ‘ready’ hebben. Indien één of meerdere spelers nog niet klaar zijn, kan de host de game niet starten.
+
+Wanneer een speler de lobby verlaat, wordt deze automatisch verwijderd uit de spelerslijst en wordt de lobby opnieuw geüpdatet.
+
+### Day/Night Cycle system:
 
 Binnen de Day/Night Cycle wordt een timer gebruikt die de lengte van de dag bijhoudt. Wanneer deze timer is afgelopen, eindigt de dag en wordt het level voltooid.
 De timer wordt visueel weergegeven in de vorm van een balk in de UI. Deze balk loopt geleidelijk leeg, zodat de speler kan zien hoeveel tijd er nog over is.
 Het doel van dit systeem is om de speler inzicht te geven in de resterende speeltijd en een duidelijk eindpunt van het level te creëren.
 
-Health System:
+## Health System:
 
 Het Health Systeem regelt het aantal levens dat de spelers tijdens een level hebben. Aan het begin van het level start het team met drie levens.
 Wanneer een speler geraakt wordt door een obstakel, verliest het team één leven. Het huidige aantal levens wordt visueel weergegeven in de UI, zodat spelers kunnen zien hoeveel levens er nog over zijn.
 Naast het verminderen van levens geeft het systeem ook directe feedback wanneer schade wordt ontvangen. Dit gebeurt met behulp van een visueel hit-effect, zodat duidelijk is dat er damage is genomen.
 
-Win en Lose Condition System:
+## Win en Lose Condition System:
 
 De Win en Lose Condition bepaalt of de spelers een level hebben gewonnen of verloren.
 De spelers winnen het level wanneer de dag volledig is afgelopen en de timer van de Day/Night Cycle is voltooid. De spelers verliezen wanneer alle levens op zijn en het team geen hartjes meer over heeft.
 Dit systeem zorgt ervoor dat er een duidelijk eindpunt aan elk level zit. Spelers moeten de dag zien te overleven zonder al hun levens te verliezen. Op basis van deze voorwaarden wordt bepaald of het level succesvol is afgerond of opnieuw gespeeld moet worden.
 
-Main Menu Systeem:
+## Main Menu Systeem:
 
 Het Main Menu geeft spelers de mogelijkheid om de game te starten, samen te spelen met vrienden en de game af te sluiten.
 Wanneer een speler op de Start knop drukt, verschijnt er een QR-code die door andere spelers gescand kan worden om deel te nemen aan de sessie. Zodra er vier spelers verbonden zijn, start de game automatisch.
 Daarnaast bevat het main menu een optie om de game af te sluiten.
 
-Hook Touch Effect Effect:
+## Hook Touch Effect Effect:
 
 Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
 Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
