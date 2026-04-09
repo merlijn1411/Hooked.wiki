@@ -87,6 +87,7 @@ Controller (stuurt input)
 [Unity verwerkt input]
 
 Day/Night Cycle system:
+
 Binnen de Day/Night Cycle wordt een timer gebruikt die de lengte van de dag bijhoudt. Wanneer deze timer is afgelopen, eindigt de dag en wordt het level voltooid.
 De timer wordt visueel weergegeven in de vorm van een balk in de UI. Deze balk loopt geleidelijk leeg, zodat de speler kan zien hoeveel tijd er nog over is.
 Het doel van dit systeem is om de speler inzicht te geven in de resterende speeltijd en een duidelijk eindpunt van het level te creëren.
@@ -95,17 +96,20 @@ Het Health Systeem regelt het aantal levens dat de spelers tijdens een level heb
 Wanneer een speler geraakt wordt door een obstakel, verliest het team één leven. Het huidige aantal levens wordt visueel weergegeven in de UI, zodat spelers kunnen zien hoeveel levens er nog over zijn.
 Naast het verminderen van levens geeft het systeem ook directe feedback wanneer schade wordt ontvangen. Dit gebeurt met behulp van een visueel hit-effect, zodat duidelijk is dat er damage is genomen.
 
-Win en Lose Condition System
+Win en Lose Condition System:
+
 De Win en Lose Condition bepaalt of de spelers een level hebben gewonnen of verloren.
 De spelers winnen het level wanneer de dag volledig is afgelopen en de timer van de Day/Night Cycle is voltooid. De spelers verliezen wanneer alle levens op zijn en het team geen hartjes meer over heeft.
 Dit systeem zorgt ervoor dat er een duidelijk eindpunt aan elk level zit. Spelers moeten de dag zien te overleven zonder al hun levens te verliezen. Op basis van deze voorwaarden wordt bepaald of het level succesvol is afgerond of opnieuw gespeeld moet worden.
 
-Main Menu Systeem
+Main Menu Systeem:
+
 Het Main Menu geeft spelers de mogelijkheid om de game te starten, samen te spelen met vrienden en de game af te sluiten.
 Wanneer een speler op de Start knop drukt, verschijnt er een QR-code die door andere spelers gescand kan worden om deel te nemen aan de sessie. Zodra er vier spelers verbonden zijn, start de game automatisch.
 Daarnaast bevat het main menu een optie om de game af te sluiten.
 
-Hook Touch Effect Effect
+Hook Touch Effect Effect:
+
 Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
 Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
 Dit systeem zorgt ervoor dat aanraking met een haak negatieve gevolgen heeft en maakt voor spelers duidelijk dat obstakels vermeden moeten worden. Het effect ondersteunt daarmee zowel de gameplay als de feedback naar de speler.
