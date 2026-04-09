@@ -20,3 +20,9 @@ De winconditie wordt geactiveerd wanneer de spelers het einde van het level bere
 De loseconditie wordt geactiveerd wanneer de spelers geen levens meer over hebben. Op dit moment wordt hiervoor een functie gebruikt die het level opnieuw start. Deze aanpak is bewust eenvoudig gehouden, zodat de basisfunctionaliteit eerst werkt. Later kan deze functie worden uitgebreid met bijvoorbeeld een lose-scherm.
 Zowel de win- als loseconditie zijn zo opgezet dat ze in een later stadium eenvoudig aangepast of uitgebreid kunnen worden.
 
+Hook Touch Effect system:
+
+Het Hook Touch Effect is geïmplementeerd door middel van een koppeling tussen de haak (hook), de speler en het health systeem.
+Wanneer de speler in contact komt met een haak, wordt er via een collision-detectie een script aangeroepen. Dit script zorgt ervoor dat het particle effect wordt afgespeeld en dat het health systeem wordt geüpdatet.
+Het particle effect wordt aangeroepen vanuit een apart script dat verantwoordelijk is voor het afspelen van visuele feedback bij schade. Hierdoor is het effect losgekoppeld van de gameplay logica en kan het later eenvoudig aangepast of vervangen worden.
+De detectie van de hit gebeurt via de collider van de haak of speler. Zodra deze een interactie detecteert, wordt de damage logica uitgevoerd en het effect gestart.
