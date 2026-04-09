@@ -4,8 +4,11 @@ In je functional design beschrijf je hoe jullie product functioneel gaat werken.
 ## Multiplayer / movement inpute
 
 1. Overzicht van het systeem, de game bestaat uit drie onderdelen:
+
 Unity game (hoofdscherm)
+
 Webcontroller (telefoon)
+
 Server (verbindt alles)
 
 Spelers verbinden via een QR-code en gebruiken hun telefoon als controller.
@@ -71,21 +74,17 @@ Unity (ontvangt data)
 Controller (stuurt input)
 
 5. Activity Diagram (tekstueel)
-[Player opent telefoon]
-        ↓
-[Verbind met server]
-        ↓
-[Server registreert speler]
-        ↓
-[Unity ontvangt player_joined]
-        ↓
-[Player wordt gespawned]
-        ↓
-[Player stuurt input]
-        ↓
-[Unity verwerkt input]
 
+```mermaid
 
+flowchart TD
+    A[📱 Player opent telefoon] --> B[🌐 Verbind met server]
+    B --> C[🧠 Server registreert speler]
+    C --> D[🎮 Unity ontvangt player_joined]
+    D --> E[👤 Player wordt gespawned]
+    E --> F[🎯 Player stuurt input]
+    F --> G[⚙️ Unity verwerkt input]
+```
 ## InputRouter Systeem
 
 De InputRouter is een centraal systeem binnen de Unity applicatie dat verantwoordelijk is voor het verwerken en doorsturen van alle binnenkomende input van spelers.
@@ -98,7 +97,14 @@ In de lobby wordt de input gebruikt voor het bedienen van de gebruikersinterface
 
 Door gebruik te maken van de InputRouter kan dezelfde input op verschillende manieren worden geïnterpreteerd, afhankelijk van de context van de game. Dit zorgt voor een flexibele en schaalbare structuur.
 
-
+```mermaid
+flowchart TD
+    A[📱 Telefoon Input] --> B[🌐 Server]
+    B --> C[🎮 PhoneInputManager]
+    C --> D[🧠 InputRouter]
+    D --> E[🖥️ Lobby]
+    D --> F[🎮 Gameplay]
+```
 ## Lobby Systeem
 
 De lobby is de wachtruimte waarin spelers samenkomen voordat de game start. Wanneer spelers verbinding maken met de game via de QR-code, worden zij toegevoegd aan de lobby.
