@@ -85,7 +85,21 @@ Controller (stuurt input)
         ↓
 [Unity verwerkt input]
 
-Lobby Systeem
+
+## InputRouter Systeem
+
+De InputRouter is een centraal systeem binnen de Unity applicatie dat verantwoordelijk is voor het verwerken en doorsturen van alle binnenkomende input van spelers.
+
+Wanneer een speler een actie uitvoert op zijn telefoon, wordt deze input via de server doorgestuurd naar de Unity game. De PhoneInputManager ontvangt deze input en geeft deze door aan de InputRouter.
+
+De InputRouter bepaalt vervolgens welk onderdeel van de game de input moet verwerken. Dit is afhankelijk van de huidige staat van de game, zoals de lobby of de gameplay.
+
+In de lobby wordt de input gebruikt voor het bedienen van de gebruikersinterface, zoals het bewegen van een cursor en het selecteren van knoppen. Tijdens de gameplay wordt dezelfde input gebruikt om de characters van spelers aan te sturen.
+
+Door gebruik te maken van de InputRouter kan dezelfde input op verschillende manieren worden geïnterpreteerd, afhankelijk van de context van de game. Dit zorgt voor een flexibele en schaalbare structuur.
+
+
+## Lobby Systeem
 
 De lobby is de wachtruimte waarin spelers samenkomen voordat de game start. Wanneer spelers verbinding maken met de game via de QR-code, worden zij toegevoegd aan de lobby.
 
@@ -97,7 +111,7 @@ De game kan alleen gestart worden wanneer alle spelers de status ‘ready’ heb
 
 Wanneer een speler de lobby verlaat, wordt deze automatisch verwijderd uit de spelerslijst en wordt de lobby opnieuw geüpdatet.
 
-### Day/Night Cycle system:
+## Day/Night Cycle system:
 
 Binnen de Day/Night Cycle wordt een timer gebruikt die de lengte van de dag bijhoudt. Wanneer deze timer is afgelopen, eindigt de dag en wordt het level voltooid.
 De timer wordt visueel weergegeven in de vorm van een balk in de UI. Deze balk loopt geleidelijk leeg, zodat de speler kan zien hoeveel tijd er nog over is.
