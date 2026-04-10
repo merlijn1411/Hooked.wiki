@@ -26,3 +26,19 @@ Het Hook Touch Effect is geïmplementeerd door middel van een koppeling tussen d
 Wanneer de speler in contact komt met een haak, wordt er via een collision-detectie een script aangeroepen. Dit script zorgt ervoor dat het particle effect wordt afgespeeld en dat het health systeem wordt geüpdatet.
 Het particle effect wordt aangeroepen vanuit een apart script dat verantwoordelijk is voor het afspelen van visuele feedback bij schade. Hierdoor is het effect losgekoppeld van de gameplay logica en kan het later eenvoudig aangepast of vervangen worden.
 De detectie van de hit gebeurt via de collider van de haak of speler. Zodra deze een interactie detecteert, wordt de damage logica uitgevoerd en het effect gestart.
+
+## Player Input Systeem
+
+Het Player Input systeem regelt hoe input van spelers vanaf hun telefoon wordt ontvangen, verwerkt en toegepast binnen de Unity game. Dit systeem maakt gebruik van een client-server architectuur waarbij input via een server wordt doorgestuurd naar de game.
+
+Wanneer een speler een actie uitvoert op zijn telefoon (zoals bewegen of een knop indrukken), wordt deze input verstuurd naar de server in de vorm van een JSON-bericht. De server voegt hier een unieke playerId aan toe en stuurt het bericht door naar de Unity applicatie.
+
+Binnen Unity wordt deze input ontvangen door de PhoneInputManager. Omdat netwerkverkeer op een andere thread binnenkomt, wordt de input eerst opgeslagen in een queue. In de Update() loop van Unity wordt deze queue uitgelezen, zodat de input veilig verwerkt kan worden op de main thread.
+
+Na het uitlezen van de input wordt deze doorgestuurd naar de InputRouter. De InputRouter fungeert als een centraal punt dat bepaalt welk systeem de input moet verwerken. Dit is afhankelijk van de huidige staat van de game.
+
+Wanneer de game zich in de lobby bevindt, wordt de input doorgestuurd naar de LobbyInputHandler. In deze situatie wordt de input gebruikt voor het besturen van een cursor en het interacten met UI-elementen, zoals het selecteren van een map of het klaarzetten van spelers.
+
+Wanneer de game zich in de gameplay bevindt, wordt de input doorgestuurd naar de GameplayInputHandler. Deze handler vertaalt de input naar acties van de speler, zoals bewegen. De input wordt hierbij gekoppeld aan de juiste speler op basis van de playerId.
+
+Door gebruik te maken van deze structuur wordt de input losgekoppeld van specifieke gameplay logica. Dit maakt het systeem flexibel en uitbreidbaar, omdat dezelfde input op verschillende manieren geïnterpreteerd kan worden afhankelijk van de context van de game.
