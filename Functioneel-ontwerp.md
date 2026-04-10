@@ -159,24 +159,24 @@ Daarnaast zorgt het systeem ervoor dat haken voldoende afstand van elkaar houden
 
 ```mermaid
 flowchart TD
-    A[Start Hook] --> B[Random Speed & Direction]
-    B --> C[Beweeg omhoog]
-    C --> D{Boven bereikt?}
+    A[🎬 Start Hook] --> B[🎲 Random Speed & Direction]
+    B --> C[⬆️ Beweeg omhoog]
+    C --> D{🔝 Boven bereikt?}
     
-    D -- Nee --> C
-    D -- Ja --> E[Start DropRoutine]
+    D -- ❌ Nee --> C
+    D -- ✅ Ja --> E[⏳ Start DropRoutine]
 
-    E --> F[Wacht op Drop Manager]
-    F --> G[Toon Warning Indicator]
-    G --> H[Wacht tot indicator klaar is]
-    H --> I[Start naar beneden bewegen]
+    E --> F[📋 Wacht op Drop Manager]
+    F --> G[⚠️ Toon Warning Indicator]
+    G --> H[⏱️ Wacht tot indicator klaar is]
+    H --> I[⬇️ Start naar beneden bewegen]
 
-    I --> J{Onder bereikt?}
-    J -- Nee --> I
-    J -- Ja --> K[Notify Drop Manager]
+    I --> J{📍 Onder bereikt?}
+    J -- ❌ Nee --> I
+    J -- ✅ Ja --> K[📢 Notify Drop Manager]
 
-    K --> L[Reset cooldown]
-    L --> M[Kies nieuwe richting]
+    K --> L[🔄 Reset cooldown]
+    L --> M[🎯 Kies nieuwe richting]
     M --> C
 ```
 
@@ -191,11 +191,11 @@ Dit systeem helpt spelers om beter te anticiperen op aankomende obstakels en maa
 
 ```mermaid
 flowchart TD
-    A[Start Warning] --> B[Spawn Indicator op grond]
-    B --> C[Volg X positie van haak]
-    C --> D[Wacht warningTime]
-    D --> E[Verwijder Indicator]
-    E --> F[Einde Warning]
+    A[🚨 Start Warning] --> B[📍 Spawn Indicator op grond]
+    B --> C[↔️ Volg X positie van haak]
+    C --> D[⏱️ Wacht warningTime]
+    D --> E[❌ Verwijder Indicator]
+    E --> F[🏁 Einde Warning]
 ```
 
 Hook Drop Manager:
@@ -209,19 +209,19 @@ Dit mechanisme voorkomt oneerlijke situaties waarin de speler onmogelijk kan rea
 
 ```mermaid
 flowchart TD
-    A[Hook vraagt drop aan] --> B[Voeg toe aan Queue]
+    A[📩 Hook vraagt drop aan] --> B[📥 Voeg toe aan Queue]
 
-    B --> C{Is processor actief?}
-    C -- Nee --> D[Start ProcessQueue]
-    C -- Ja --> E[Wacht op beurt]
+    B --> C{⚙️ Is processor actief?}
+    C -- ❌ Nee --> D[▶️ Start ProcessQueue]
+    C -- ✅ Ja --> E[⏳ Wacht op beurt]
 
-    D --> F[Pak batch van max 2 hooks]
-    F --> G[Geef toestemming om te droppen]
+    D --> F[👥 Pak batch van max 2 hooks]
+    F --> G[✅ Geef toestemming om te droppen]
 
-    G --> H[Hooks starten drop]
-    H --> I[Wacht tot alle drops klaar zijn]
+    G --> H[⬇️ Hooks starten drop]
+    H --> I[⏳ Wacht tot alle drops klaar zijn]
 
-    I --> J{Nog hooks in queue?}
-    J -- Ja --> F
-    J -- Nee --> K[Stop processing]
+    I --> J{📦 Nog hooks in queue?}
+    J -- ✅ Ja --> F
+    J -- ❌ Nee --> K[⏹️ Stop processing]
 ```
