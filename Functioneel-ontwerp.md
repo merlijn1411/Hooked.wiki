@@ -192,7 +192,25 @@ Daarnaast bevat het main menu een optie om de game af te sluiten.
 Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
 Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
 Dit systeem zorgt ervoor dat aanraking met een haak negatieve gevolgen heeft en maakt voor spelers duidelijk dat obstakels vermeden moeten worden. Het effect ondersteunt daarmee zowel de gameplay als de feedback naar de speler.
+```mermaid
+classDiagram
+class HookTouchEffect {
+    - PlayersHealth playersHealth
+    - ParticleSystem hitEffect
 
+    - OnTriggerEnter2D(Collider2D collision)
+}
+
+class PlayersHealth {
+    + TakingDamage()
+}
+
+class ParticleSystem
+
+HookTouchEffect --> PlayersHealth : deals damage
+HookTouchEffect --> ParticleSystem : spawns effect
+
+```
 
 ## Hook Randomizer:
 
