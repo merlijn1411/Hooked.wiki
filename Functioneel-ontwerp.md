@@ -122,6 +122,23 @@ Wanneer een speler de lobby verlaat, wordt deze automatisch verwijderd uit de sp
 Binnen de Day/Night Cycle wordt een timer gebruikt die de lengte van de dag bijhoudt. Wanneer deze timer is afgelopen, eindigt de dag en wordt het level voltooid.
 De timer wordt visueel weergegeven in de vorm van een balk in de UI. Deze balk loopt geleidelijk leeg, zodat de speler kan zien hoeveel tijd er nog over is.
 Het doel van dit systeem is om de speler inzicht te geven in de resterende speeltijd en een duidelijk eindpunt van het level te creëren.
+```mermaid
+classDiagram
+class DayNightCycle {
+    - float cycleDuration
+    - Color startColor
+    - Color endColor
+
+    - Image _image
+    - Scrollbar _scrollBar
+    - float _timer
+    - bool _hasTriggered
+
+    + Start()
+    + Update()
+    - UpdateScroller()
+}
+```
 
 ## Health System:
 
