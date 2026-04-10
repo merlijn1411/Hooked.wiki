@@ -145,6 +145,20 @@ class DayNightCycle {
 Het Health Systeem regelt het aantal levens dat de spelers tijdens een level hebben. Aan het begin van het level start het team met drie levens.
 Wanneer een speler geraakt wordt door een obstakel, verliest het team één leven. Het huidige aantal levens wordt visueel weergegeven in de UI, zodat spelers kunnen zien hoeveel levens er nog over zijn.
 Naast het verminderen van levens geeft het systeem ook directe feedback wanneer schade wordt ontvangen. Dit gebeurt met behulp van een visueel hit-effect, zodat duidelijk is dat er damage is genomen.
+```mermaid
+classDiagram
+class PlayersHealth {
+    - Image[] heartsAliveImages
+    - Image[] heartsDeadImages
+    - int damage
+    - int hearts
+
+    - Start()
+    + TakingDamage()
+    - UpdateUI()
+    - PlayerHaveDied()
+}
+```
 
 ## Win en Lose Condition System:
 
