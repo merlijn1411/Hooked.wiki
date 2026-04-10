@@ -209,7 +209,6 @@ class ParticleSystem
 
 HookTouchEffect --> PlayersHealth : deals damage
 HookTouchEffect --> ParticleSystem : spawns effect
-
 ```
 
 ## Hook Randomizer:
