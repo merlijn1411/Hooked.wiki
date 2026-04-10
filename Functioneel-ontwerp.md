@@ -146,3 +146,82 @@ Daarnaast bevat het main menu een optie om de game af te sluiten.
 Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
 Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
 Dit systeem zorgt ervoor dat aanraking met een haak negatieve gevolgen heeft en maakt voor spelers duidelijk dat obstakels vermeden moeten worden. Het effect ondersteunt daarmee zowel de gameplay als de feedback naar de speler.
+
+
+##Hook Randomizer:
+
+De Hook Randomizer regelt het gedrag en de beweging van de haken in het level.
+Elke haak beweegt zowel verticaal als horizontaal binnen ingestelde grenzen, waarbij snelheid en richting willekeurig worden bepaald. Hierdoor ontstaat er variatie in het patroon van de haken en blijft de gameplay onvoorspelbaar.
+
+Wanneer een haak de bovenkant bereikt, wacht deze eerst een korte periode voordat hij naar beneden beweegt. Tijdens deze wachttijd wordt een warning indicator getoond, zodat spelers kunnen anticiperen op het gevaar. Na het tonen van deze indicator beweegt de haak naar beneden en vormt zo een obstakel dat spelers moeten ontwijken.
+
+Daarnaast zorgt het systeem ervoor dat haken voldoende afstand van elkaar houden, zodat overlapping wordt voorkomen. Ook wordt er een cooldown toegepast tussen de bewegingen, waardoor haken niet constant op en neer bewegen. Dit draagt bij aan een gebalanceerde en eerlijke gameplay-ervaring.
+
+```mermaid
+flowchart TD
+    A[Start Hook] --> B[Random Speed & Direction]
+    B --> C[Beweeg omhoog]
+    C --> D{Boven bereikt?}
+    
+    D -- Nee --> C
+    D -- Ja --> E[Start DropRoutine]
+
+    E --> F[Wacht op Drop Manager]
+    F --> G[Toon Warning Indicator]
+    G --> H[Wacht tot indicator klaar is]
+    H --> I[Start naar beneden bewegen]
+
+    I --> J{Onder bereikt?}
+    J -- Nee --> I
+    J -- Ja --> K[Notify Drop Manager]
+
+    K --> L[Reset cooldown]
+    L --> M[Kies nieuwe richting]
+    M --> C
+```
+
+##Hook Warning Indicator:
+
+De Hook Warning Indicator geeft visuele feedback aan de speler voordat een haak naar beneden valt.
+Wanneer een haak zich klaarmaakt om te droppen, verschijnt er een indicator boven in het beeld  op de positie waar de haak zal neerkomen.
+
+De indicator blijft gedurende een korte tijd zichtbaar, zodat spelers de kans krijgen om te reageren en het gevaar te vermijden. Zodra de indicator verdwijnt, volgt direct de beweging van de haak naar beneden. Hierdoor ontstaat een duidelijke en consistente relatie tussen waarschuwing en actie.
+
+Dit systeem helpt spelers om beter te anticiperen op aankomende obstakels en maakt de gameplay eerlijker en leesbaarder.
+
+```mermaid
+flowchart TD
+    A[Start Warning] --> B[Spawn Indicator op grond]
+    B --> C[Volg X positie van haak]
+    C --> D[Wacht warningTime]
+    D --> E[Verwijder Indicator]
+    E --> F[Einde Warning]
+```
+
+Hook Drop Manager:
+
+De Hook Drop Manager regelt hoeveel haken er tegelijkertijd naar beneden mogen bewegen.
+Het systeem zorgt ervoor dat er maximaal een vastgesteld aantal haken tegelijk droppen, door aanvragen van haken in een wachtrij te plaatsen.
+
+Wanneer meerdere haken tegelijk willen vallen, worden deze in groepen verwerkt. Pas wanneer de huidige groep haken klaar is met vallen, krijgt de volgende groep toestemming om te droppen. Hierdoor wordt voorkomen dat alle haken tegelijkertijd naar beneden komen.
+
+Dit mechanisme voorkomt oneerlijke situaties waarin de speler onmogelijk kan reageren en draagt bij aan een gebalanceerde moeilijkheidsgraad. Het systeem maakt de gameplay overzichtelijker en zorgt voor betere controle over de pacing van het spel.
+
+```mermaid
+flowchart TD
+    A[Hook vraagt drop aan] --> B[Voeg toe aan Queue]
+
+    B --> C{Is processor actief?}
+    C -- Nee --> D[Start ProcessQueue]
+    C -- Ja --> E[Wacht op beurt]
+
+    D --> F[Pak batch van max 2 hooks]
+    F --> G[Geef toestemming om te droppen]
+
+    G --> H[Hooks starten drop]
+    H --> I[Wacht tot alle drops klaar zijn]
+
+    I --> J{Nog hooks in queue?}
+    J -- Ja --> F
+    J -- Nee --> K[Stop processing]
+```
