@@ -27,6 +27,37 @@ Wanneer de speler in contact komt met een haak, wordt er via een collision-detec
 Het particle effect wordt aangeroepen vanuit een apart script dat verantwoordelijk is voor het afspelen van visuele feedback bij schade. Hierdoor is het effect losgekoppeld van de gameplay logica en kan het later eenvoudig aangepast of vervangen worden.
 De detectie van de hit gebeurt via de collider van de haak of speler. Zodra deze een interactie detecteert, wordt de damage logica uitgevoerd en het effect gestart.
 
+## Hook Randomizer system:
+
+Het Hook Randomizer systeem is geïmplementeerd door middel van een script dat direct gekoppeld is aan elke individuele haak in de scene. Dit script maakt gebruik van Unity’s Update loop en coroutines om zowel de continue beweging als de drop-logica te beheren.
+
+De verticale en horizontale beweging worden berekend op basis van random gegenereerde snelheden en richtingen. Deze waarden worden bij de start van het object ingesteld en periodiek opnieuw bepaald. De positie van de haak wordt per frame geüpdatet en gecontroleerd om te zorgen dat deze binnen de vastgestelde grenzen blijft.
+
+Wanneer de haak de bovenste positie bereikt, wordt er via een coroutine een drop-sequentie gestart. In deze sequentie wordt eerst een aanvraag gedaan bij het Hook Drop Manager systeem. Pas wanneer dit systeem toestemming geeft, gaat de haak verder met het uitvoeren van de drop.
+
+Na de drop wordt de haak weer naar boven gestuurd en wordt een nieuwe cooldown ingesteld. Deze cooldown wordt willekeurig bepaald binnen een vooraf ingestelde range, zodat de timing van meerdere haken niet synchroon loopt. De combinatie van Update-gebaseerde beweging en coroutine-gebaseerde acties zorgt voor een duidelijke scheiding tussen continue logica en sequentiële events.
+
+## Hook Warning Indicator system:
+
+Het Hook Warning Indicator systeem is geïmplementeerd als een losstaand component dat via een referentie wordt aangeroepen door de Hook Randomizer. Dit script maakt gebruik van coroutines om de timing van de visuele feedback te beheren.
+
+Wanneer de warning wordt gestart, instantieert het script een indicator prefab boven het scherm die overeenkomt met de X-positie van de haak. Deze indicator wordt opgeslagen in een referentie zodat deze tijdens runtime aangepast en verwijderd kan worden.
+
+Tijdens de actieve fase van de warning wordt de positie van de indicator continu geüpdatet om synchroon te blijven met de horizontale beweging van de haak. Na een vooraf ingestelde tijd wordt de indicator automatisch verwijderd via de coroutine.
+
+De duur van deze coroutine bepaalt direct wanneer de haak zal vallen, waardoor de visuele feedback en de gameplay timing aan elkaar gekoppeld zijn. Doordat het systeem volledig losstaat van de movement en drop logica, kan het eenvoudig aangepast worden zonder andere systemen te beïnvloeden.
+
+## Hook Drop Manager system:
+
+Het Hook Drop Manager systeem is geïmplementeerd als een singleton die fungeert als centrale controller voor alle drop-aanvragen van haken. Dit systeem maakt gebruik van een queue om binnenkomende requests te beheren en een coroutine om deze requests in batches te verwerken.
+
+Wanneer een haak wil droppen, roept deze een functie aan die zichzelf toevoegt aan de queue. Tegelijkertijd start of gebruikt het systeem een verwerkingsroutine die controleert hoeveel haken tegelijkertijd actief mogen zijn.
+
+De manager houdt een lijst bij van haken die toestemming hebben gekregen om te droppen en een teller van het aantal actieve drops. Op basis van deze teller wordt bepaald wanneer nieuwe haken uit de queue mogen worden gehaald. Dit gebeurt in batches, waarbij maximaal een vooraf ingesteld aantal haken tegelijk wordt toegestaan.
+
+Zodra een haak zijn drop heeft voltooid, roept deze een functie aan om dit te melden aan de manager. Hierdoor wordt de actieve teller verlaagd en kan de volgende groep haken worden verwerkt. Door gebruik te maken van een centrale queue en batch-verwerking wordt voorkomen dat meerdere haken tegelijk droppen en blijft de gameplay gecontroleerd en schaalbaar.
+
+
 ## Player Input Systeem
 
 Het Player Input systeem regelt hoe input van spelers vanaf hun telefoon wordt ontvangen, verwerkt en toegepast binnen de Unity game. Dit systeem maakt gebruik van een client-server architectuur waarbij input via een server wordt doorgestuurd naar de game.
