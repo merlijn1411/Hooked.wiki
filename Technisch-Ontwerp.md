@@ -48,7 +48,7 @@ Het main menu en lobby menu zijn opgezet als basis voor de uiteindelijke UI, waa
 Het systeem bestaat uit twee hoofdonderdelen: het main menu en het lobby menu.
 
 1. ## Main Text
-Hooked in text.
+* Hooked in text.
 2. ## Start Game knop
  * Opent het lobby menu waar spelers een level kunnen selecteren en een sessie kunnen starten.
 3. ## Settings knop
