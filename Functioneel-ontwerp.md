@@ -141,14 +141,14 @@ Het Main Menu geeft spelers de mogelijkheid om de game te starten, samen te spel
 Wanneer een speler op de Start knop drukt, verschijnt er een QR-code die door andere spelers gescand kan worden om deel te nemen aan de sessie. Zodra er vier spelers verbonden zijn, start de game automatisch.
 Daarnaast bevat het main menu een optie om de game af te sluiten.
 
-## Hook Touch Effect Effect:
+## Hook Touch Effect:
 
 Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
 Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
 Dit systeem zorgt ervoor dat aanraking met een haak negatieve gevolgen heeft en maakt voor spelers duidelijk dat obstakels vermeden moeten worden. Het effect ondersteunt daarmee zowel de gameplay als de feedback naar de speler.
 
 
-##Hook Randomizer:
+## Hook Randomizer:
 
 De Hook Randomizer regelt het gedrag en de beweging van de haken in het level.
 Elke haak beweegt zowel verticaal als horizontaal binnen ingestelde grenzen, waarbij snelheid en richting willekeurig worden bepaald. Hierdoor ontstaat er variatie in het patroon van de haken en blijft de gameplay onvoorspelbaar.
