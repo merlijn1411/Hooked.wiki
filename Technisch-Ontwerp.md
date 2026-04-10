@@ -47,8 +47,8 @@ Door gebruik te maken van deze structuur wordt de input losgekoppeld van specifi
 Het main menu en lobby menu zijn opgezet als basis voor de uiteindelijke UI, waarbij de functionaliteit al werkt.
 Het systeem bestaat uit twee hoofdonderdelen: het main menu en het lobby menu.
 
-1. ## Main Menu
-Het main menu bevat de volgende functionaliteiten:
+1. ## Main Text
+Hooked in text.
 2. ## Start Game knop
  * Opent het lobby menu waar spelers een level kunnen selecteren en een sessie kunnen starten.
 3. ## Settings knop
