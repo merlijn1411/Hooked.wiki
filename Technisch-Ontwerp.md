@@ -46,20 +46,12 @@ Door gebruik te maken van deze structuur wordt de input losgekoppeld van specifi
 ## Main Menu System
 Het main menu en lobby menu zijn opgezet als basis voor de uiteindelijke UI, waarbij de functionaliteit al werkt.
 Het systeem bestaat uit twee hoofdonderdelen: het main menu en het lobby menu.
+In het Main menu heb je de titel van de game, een startknop die je brengt naar het lobby menu, een settingsknop (Doet nog niks in deze versie), een Quit-gameknop om de game mee af te sluiten.
 
-1. ## Main Text
-* Hooked in text.
-2. ## Start Game knop
- * Opent het lobby menu waar spelers een level kunnen selecteren en een sessie kunnen starten.
-3. ## Settings knop
-*  Deze knop is momenteel nog niet geïmplementeerd en heeft nog geen functionaliteit.
-4. ## Quit Game knop
-*  Sluit de game af.
-5. ## Lobby Menu
+1. ## Lobby Menu
 * In het lobbymenu kunnen spelers een level selecteren en deelnemen aan een speelsessie.
 * Spelers kunnen kiezen uit 12 verschillende levels.
 * Een speler kan via een QR-code deelnemen aan de lobby.
 * Spelers die zijn aangesloten kunnen op een Ready knop drukken.
 * Wanneer alle spelers klaar zijn en er een level is geselecteerd, kan de game starten.
-6. ## Navigatie
 * Er is een Back knop aanwezig waarmee de speler terug kan keren naar het main menu.
