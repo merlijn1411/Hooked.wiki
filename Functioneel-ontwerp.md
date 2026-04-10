@@ -288,3 +288,66 @@ flowchart TD
     J -- ✅ Ja --> F
     J -- ❌ Nee --> K[⏹️ Stop processing]
 ```
+
+## Player & Team Movement
+
+Player Movement. Na dat je de Input hebt gegeven vanaf je telefoon met de joystick geeft die het door aan de PlayerMovement.cs. Dan kan je bewegen door de hele scene. Omdat je in een plastic zak zit moet je je kunnen navigeren daarin. 
+
+Team Movement. Het is mogelijk om in je eentje 1 kant op te bewegen maar, het is dan niet mogelijk om alle obstakels op tijd te vermijden. Hoe je dat wel doet is dat samen. Door samen dezelfde kant op te bewegen ga je veel sneller en dan is het wel mogelijk om de obstakels te ontwijken. 
+
+Om zoveel mogelijk ruimte te gebruiken in de zak heb ik een Shape Edge Collider 2D script gemaakt dat dat doet. ik maak gebruik van een Edge Collider 2D en dat als je twee verschillende object dat gebruiken triggeren ze niet daarom, heb ik het later converten naar een Polygon collider. Dat werkt wel. 
+
+Dit werkt ook voor op de camera's als borders. 
+
+```mermaid
+classDiagram
+direction LR
+
+class GameplayInputHandler{
+    + PlayerManager playerManager
+    + HandleInput(string playerId, string action, float x = 0f, float y = 0f)
+}
+
+class PlayerManager{
+    + HandlePlayerInput(string playerId, string action, float x = 0f, float y = 0f)
+    + SpawnPlayer(string playerId)
+    + RemovePlayer(string playerId)
+}
+
+class PlayerMovement{
+    - float speed
+    - float stepSize = 1f
+
+    + MoveWithJoystick(float x, float y)
+    
+}
+
+GameplayInputHandler --> PlayerManager : Geeft input van telefoon naar unity
+PlayerManager --> PlayerMovement: Geeft Input naar de player
+```
+
+```mermaid
+classDiagram
+direction LR
+
+class ShapeEdgeCollider2D {
+    - SpriteRenderer charRenderer
+    - float daius = 0.05f 
+    - bool needsConvert
+    - EdgeCollider2D _edgeCollider2D
+    - Camera _camera   
+
+    - CreateShape()
+    - CreateShape(Camera)
+    - ConvertCollider()
+}
+
+class ConvertCollider {
+    + Convert(EdgeCollider2D edge)
+
+    - ScaleInwards(Vector2[] points, float scale)
+}
+
+ShapeEdgeCollider2D --> ConvertCollider : zorgt ervoor om te converte naar polygon collider
+
+```
