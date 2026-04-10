@@ -180,7 +180,7 @@ flowchart TD
     M --> C
 ```
 
-##Hook Warning Indicator:
+## Hook Warning Indicator:
 
 De Hook Warning Indicator geeft visuele feedback aan de speler voordat een haak naar beneden valt.
 Wanneer een haak zich klaarmaakt om te droppen, verschijnt er een indicator boven in het beeld  op de positie waar de haak zal neerkomen.
@@ -198,7 +198,7 @@ flowchart TD
     E --> F[🏁 Einde Warning]
 ```
 
-Hook Drop Manager:
+## Hook Drop Manager:
 
 De Hook Drop Manager regelt hoeveel haken er tegelijkertijd naar beneden mogen bewegen.
 Het systeem zorgt ervoor dat er maximaal een vastgesteld aantal haken tegelijk droppen, door aanvragen van haken in een wachtrij te plaatsen.
