@@ -165,6 +165,20 @@ class PlayersHealth {
 De Win en Lose Condition bepaalt of de spelers een level hebben gewonnen of verloren.
 De spelers winnen het level wanneer de dag volledig is afgelopen en de timer van de Day/Night Cycle is voltooid. De spelers verliezen wanneer alle levens op zijn en het team geen hartjes meer over heeft.
 Dit systeem zorgt ervoor dat er een duidelijk eindpunt aan elk level zit. Spelers moeten de dag zien te overleven zonder al hun levens te verliezen. Op basis van deze voorwaarden wordt bepaald of het level succesvol is afgerond of opnieuw gespeeld moet worden.
+```mermaid
+classDiagram
+class WinEvent {
+    + Action OnPlayersWon
+    + TriggerWin()
+}
+
+class WinListener {
+    - ParticleSystem confettiEffect
+
+    - OnEnable()
+    - OnDisable()
+    - OnWin()
+}
 
 ## Main Menu Systeem:
 
