@@ -42,3 +42,24 @@ Wanneer de game zich in de lobby bevindt, wordt de input doorgestuurd naar de Lo
 Wanneer de game zich in de gameplay bevindt, wordt de input doorgestuurd naar de GameplayInputHandler. Deze handler vertaalt de input naar acties van de speler, zoals bewegen. De input wordt hierbij gekoppeld aan de juiste speler op basis van de playerId.
 
 Door gebruik te maken van deze structuur wordt de input losgekoppeld van specifieke gameplay logica. Dit maakt het systeem flexibel en uitbreidbaar, omdat dezelfde input op verschillende manieren geïnterpreteerd kan worden afhankelijk van de context van de game.
+
+## Main Menu System
+Het main menu en lobby menu zijn opgezet als basis voor de uiteindelijke UI, waarbij de functionaliteit al werkt.
+Het systeem bestaat uit twee hoofdonderdelen: het main menu en het lobby menu.
+
+## Main Menu
+Het main menu bevat de volgende functionaliteiten:
+## Start Game knop
+ * Opent het lobby menu waar spelers een level kunnen selecteren en een sessie kunnen starten.
+## Settings knop
+*  Deze knop is momenteel nog niet geïmplementeerd en heeft nog geen functionaliteit.
+## Quit Game knop
+*  Sluit de game af.
+## Lobby Menu
+* In het lobbymenu kunnen spelers een level selecteren en deelnemen aan een speelsessie.
+* Spelers kunnen kiezen uit 12 verschillende levels.
+* Een speler kan via een QR-code deelnemen aan de lobby.
+* Spelers die zijn aangesloten kunnen op een Ready knop drukken.
+* Wanneer alle spelers klaar zijn en er een level is geselecteerd, kan de game starten.
+## Navigatie
+* Er is een Back knop aanwezig waarmee de speler terug kan keren naar het main menu.
