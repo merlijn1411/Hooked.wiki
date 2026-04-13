@@ -1,4 +1,4 @@
-| [Jira](https://dice-and-dine.atlassian.net/jira/software/projects/TN/boards/136)|
+| [Jira](https://dice-and-dine.atlassian.net/jira/software/projects/HD/boards/136/backlog?selectedIssue=HD-137)|
 | --- |
 
 Story points rules: 
