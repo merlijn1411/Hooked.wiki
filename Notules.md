@@ -304,6 +304,124 @@ Developer:
 - Delysha: afwezig
 - Luuk: Ik heb aan de docs gewerkt en de readme geupdate, ik heb de release nagekeken en ik heb genotuleerd bij de sprint review.
 
+Stand up 13-4-2026
+
+Artists: 
+- Jaden: Zak gemaken, kijke naar het riggen ervan en in unity zetten. 
+- Vincent: aan de haak werken en haak varianten maken en beginnen aan level 3 achtergrond.
+- Minoe: Speer concepten maken, snoek indicators in vorm van een particle system.
+- Tirza: Zak aangepast, en in unity gezet, animaties terug gevonden.
+
+Developer:
+- Merlijn: Vandaag ga ik aan de .exe werken. zodat mensen geen extra software hoeven te downloaden. 
+- Davey: Vandaag ga ik ervoor zorgen dat je kan reconnecten met de game en dat die laat zien of je geconnect bent of niet. 
+- Delysha: 
+- Luuk: Vandaag wil ik de snoekbaars indicator maken. Als je dan de game start komt er een witvierkant om te bepalen waar de snoek vandaan komt samen met particles. 
+
+Stand Down 13-4-2026
+Artists: 
+* Jaden: Zak g1. emaakt, in unity gezet en gerigged. 
+* Vincent: aan de haak en haak varianten en gewerkt aan de level drie achtergronden, bezig met compositie schetsen en kleuren concepten.
+* Minoe: Speer concepten gemaakt, snoek indicators in vorm van een particle system.
+* Tirza: Zak aangepast, en in unity gezet, animaties terug gevonden.
+
+Developer:
+* Merlijn: Vandaag heb ik ervoor gezorgd dat je niet meer [node.js](http://node.js/) hoeft te downloaden het enige wat je hoeft te doen misschien is dat je node.exe file moet gaan toestaan om de server optestarten. 
+* Davey: Vandaag heb ik ervoor gezorgd dat je kan reconnecten met de game en dat die laat zien of je geconnect bent of niet. Morgen wil ik dat hotspot ook werkt. 
+* Delysha: Afwezig
+* Luuk: Vandaag heb ik de snoekbaars indicator. Als je nu de game start komt er een witvierkant om te bepalen waar de snoek vandaan komt samen met particles. 
+
+Stand up 15-4-2026
+
+Artists: 
+
+* Jaden: Finalizen van de enemy snoek in unity.
+* Vincent: Ik ga verder werken aan de level 3 achtergrond.
+* Minoe: Verder met de Vis particles, verder aan speer design.
+* Tirza: Verder aan 2 main vis animaties, idle, hit en Swim polishen en een victory animatie maken. Ook level icon design maken voor level 2 en 4.
+
+Developer:
+* Merlijn: skin shape collision op de zake en aan de rotation van de hook werken en een save system
+* Davey: vandaag aan de server werken zodat die met hotspot werkt
+* Delysha: playertest en aan de hook snap zitten 
+* Luuk: snoekbaars proberen af te maken en als tijd over ui 
+
+Stand Down 15-4-2026
+
+Artists: 
+
+* Jaden: Vandaag heb ik alle art in unity gezet van de groep, baars geholpen in unity en Minoe geholpen met kleur.
+* Vincent: Vandaag heb ik gewerkt aan de achtergrond voor level.
+* Minoe: vandaag gewerkt aan de speer van level 3 en meer concepting gedaan
+* Tirza: De main vissen animaties afgerond en victory animatie toegevoegd. Verder gewerkt aan de level iconen voor level 2 en 3
+
+Developer:
+* Merlijn:gefixt de haak link en rechts gaat en werken aan de UI en een bug zitten fixen
+* Davey: reconnect zat er bijna in en de hotspot werkt dus al en ook aan de bug gezeten
+* Delysha: nieuwe haak proberen te implementeren wat lukt alleen nog niet kunnen fixen dat het goed samen werkt met de hook randomizer
+* Luuk: aan de snoekbaars gewerkt en die is bijna af maar zit een bug in dus wilt graag met merlijn daar naar kijken 
+
+Stand up 16-4-2026
+
+Artists: 
+
+* Jaden: Gister alle art in unity gezet, vandaag documentatie recht trekken.
+* Vincent: afwezig
+* Minoe: Gister aan de speer gezeten, assets overpakken en documentatie schrijven.
+* Tirza: Gister animaties gemaakt en afgerond voor de main vissen. Ook was ik begonnen aan de level iconen, daar ga ik vandaag verder mee en zal ook documentatie doen.
+
+Developer:
+* Merlijn: gisteren met davey de bug te fixen en bezig zijn met de zak fysic en ook aan de hook rotation. en de ui laten werken sinds vanochtend en daar een pull request voor maken en werken aan de safe system 
+* Davey: gisteren reconnect gemaakt met behulp van merlijn bug gefixt en vandaag bezig met select lobby en aan de players werken 
+* Delysha: gisteren bezig gegaan met de line bug en vandaag aan verder en als dat afgerond is werken aan de snap mechanic van de hook en de snoekbaars
+* Luuk: gisteren gewerkt aan de snoekbaars en vandaag aan verder met behulp van artists en merlijn en werken aan de bubbels 
+
+
+Stand Down 16-04-2026
+
+Artists: 
+
+* Jaden: Vandaag documentatie gedaan, win and lose screens afgerond, alleen nog kijken naar buttons zoals ‘play again’ buttons.
+* Vincent: Vandaag heb ik gewerkt aan de level 3 thumbnails, minoe had geholpen, hebben nu het begin design besloten en documentatie gedaan.
+* Minoe: Win and lose assets meegewerkt, Vincent geholpen met thumbnails en documentatie.
+* Tirza: Level iconen en animatie documentatie bijgewerkt.
+
+Developer:
+
+* Merlijn: vandaag gewerkt aan de zak fisics en de hook randomizer kan nu ook gepulled worden en luuk geholpen 
+* Davey: bezig geweest in de server en daar een index voor gemaakt en bezig geweest aan me nl examen
+* Delysha: haak randomizer afgemaakt en voor gezorgt dat die goed werkt
+* Luuk: bezig geweest met pull requests en de snoekbaars en daarvan 3 bugs van geprobeerd te fixen waar nu 2 van gefixt zijn
+
+Stand up 17-04-2026
+
+Artists: 
+
+* Jaden: Gister win and lose screen afgerond en documentatie. Vandaag ga ik naar de tekst op de buttons kijken.
+* Vincent: afwezig
+* Minoe: Gister documentatie. Vandaag vooral kijken wat wij gaan doen vanaf, kijken naar geluid. 
+* Tirza: Gister vooral documentatie en level iconen gemaakt. Vandaag kijken naar de scene transition animatie. 
+Developer:
+
+* Merlijn: gisteren bezig geweest met de zak fysics en luuk geholpen met de snoekbaars en de hook randomizer. vandaag aan een pull request werken en zak fysics afmaken en beginnen aan een safe system
+* Davey: gisteren bezig geweest aan de server index en vandaag bezig aan de lobby select
+* Delysha: gisteren bezig geweest aan de haak bug en die afgerond en vandaag bezig met de snap mechanic
+* Luuk:Ziek
+
+Stand Down 17-04-2026
+
+Artists: 
+
+* Jaden: Vandaag heb ik gewerkt aan tekst op knoppen gezeten, en meer bones toegevoegd aan de zak in game.
+* Vincent: ziek
+* Minoe: Vandaag een knop gemaakt en begonnen aan het transitie scherm
+* Tirza: Ik heb vandaag 1 asset gezet in unity. 
+
+Developer:
+* Merlijn: Ik heb aan de Sack physics gewerkt door wat kleine probleempjes zoals dat de sack ook naar binnen ging krimpen had ik geen tijd om te beginnen aan de save system. 
+* Davey: Vandaag heb ik aan de lobby, nu als je in joined spawned een vis in (dat ben jij). Als je op een knop klikt en ready gaat word je highlighted.  
+* Delysha: gewerkt aan hook snap ga er in het weekend verder op in
+* Luuk:Ziek
 
 ## Sprint Reviews
 
