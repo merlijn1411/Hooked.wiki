@@ -19,6 +19,23 @@ Mechanics:
 - Haak effect als je het aanraakt
 - Hakk warning indicator 2 seconden van tevoren
 
+### Sprint 2
+Deze sprint willen we de feedback die we hebben gekregen van de vorige sprint review erin verwerken.Dus we gaan aan het eind een demo laten zien met geluid van alle testers, de haken gaan sneller, een duidelijk idee over de bait, bubbel stream implementeren, mass van zak aan de hand van aantal vissen en Game kunnen spelen zonder wifi. We willen ook level 2 afronden, de twee overgebleven vissen afronden, de server werkent maken met hotspot, virtual machine implementatie en nieuwe obstakels verzinnen. 
+
+Feedback:
+- de haken gaan sneller
+- bubbel stream implementeren
+- mass van zak aan de hand van aantal vissen
+- Game kunnen spelen zonder wifi
+
+New Features:
+- We willen ook level 2 afronden
+- de twee overgebleven vissen afronden
+- de server werkent maken met hotspot
+- virtual machine implementatie 
+- nieuwe obstakels verzinnen. 
+
+
 ## Sprint Refinements
 Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.t0djoyiuy90j#heading=h.9la1gdh3p20d
 
