@@ -350,3 +350,56 @@ class ConvertCollider {
 ShapeEdgeCollider2D --> ConvertCollider : zorgt ervoor om te converte naar polygon collider
 
 ```
+
+## Snoekbaars (Obstacle)
+
+De Snoekbaars is een nieuw obstakel dat wordt geïntroduceerd in level 2. In tegenstelling tot de haken, die van boven naar beneden bewegen, komt de snoekbaars vanaf de linker- of rechterkant van het scherm.
+Voordat de snoekbaars verschijnt, wordt er een visuele indicator getoond. Deze bestaat uit kleine vissen die snel wegzwemmen vanaf de kant waar de snoekbaars vandaan zal komen. Hierdoor krijgen spelers een korte waarschuwing en tijd om te reageren.
+Na deze indicator beweegt de snoekbaars met hoge snelheid over het scherm. Spelers moeten deze ontwijken. Wanneer een speler geraakt wordt door de snoekbaars, verliest het team een leven.
+Dit systeem voegt extra variatie en uitdaging toe aan de gameplay, doordat spelers rekening moeten houden met meerdere richtingen van gevaar.
+
+```mermaid
+classDiagram
+class SnoekbaarTimer {
+    - float maxTime
+    - float minTime
+    - SpawnSnoekbaar _spawnSnoekBaarScript
+    - Start()
+    - RandomStartRoutine()
+}
+
+class SpawnSnoekbaar {
+    + bool SpawnLeft
+    - GameObject snoekbaar
+    - PlayersHealth hookTouchEffect
+    + SpawningSnoekbaar()
+}
+
+class Snoekbaar {
+    - ParticleSystem scaredFishesEffectLeft
+    - ParticleSystem scaredFishesEffectRight
+    - float ShootSnoekbaarTime
+    - float snoekbaarSpeed
+    - float destroySnoekbaar
+    - SpawnSnoekbaar _snoekbaarScript
+    - bool _isMoving
+    - float _moveDirection
+    + SetSnoek(SpawnSnoekbaar snoekbaar)
+    - Start()
+    - Update()
+    - ShootSnoekbaarRoutine()
+    - MoveSnoekbaar()
+}
+
+class HookTouchEffect {
+    + SetHealth(PlayersHealth playersHealth)
+}
+
+class PlayersHealth
+
+SnoekbaarTimer --> SpawnSnoekbaar : calls spawn
+SpawnSnoekbaar --> Snoekbaar : instantiates
+SpawnSnoekbaar --> HookTouchEffect : sets health
+SpawnSnoekbaar --> PlayersHealth : uses
+Snoekbaar --> SpawnSnoekbaar : reads SpawnLeft
+```
