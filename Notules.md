@@ -25,7 +25,7 @@ Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh
 
 ## Daily Scrums
 
-Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.97cave9yzcn#heading=h.32mk364dldem
+Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.rcs93hwgd401#heading=h.5h4rcvkfzsym
 
 20-03-2026 Stand up
 
