@@ -86,3 +86,11 @@ In het Main menu heb je de titel van de game, een startknop die je brengt naar h
 * Spelers die zijn aangesloten kunnen op een Ready knop drukken.
 * Wanneer alle spelers klaar zijn en er een level is geselecteerd, kan de game starten.
 * Er is een Back knop aanwezig waarmee de speler terug kan keren naar het main menu.
+
+## Snoekbaars Systeem
+
+De Snoekbaars werkt via een spawner die gebruikmaakt van een timer. Deze timer bepaalt wanneer er een snoekbaars gespawned wordt.
+De snoekbaars spawnt aan de linker- of rechterkant van het scherm, met een willekeurige hoogte (Y-positie) binnen de camera view. Hierdoor blijft de snoekbaars altijd zichtbaar voor de speler.
+Zodra de snoekbaars gespawned is, wordt er een particle system afgespeeld van kleine vissen die wegzwemmen. Dit dient als visuele waarschuwing dat de snoekbaars eraan komt.
+Na een korte delay beweegt de snoekbaars met hoge snelheid over het scherm. Spelers moeten deze ontwijken. Wanneer een speler geraakt wordt, verliest het team een leven via het health systeem.
+
