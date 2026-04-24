@@ -100,17 +100,20 @@ Het bubbel stream systeem zorgt voor een obstakel dat de speler omhoog duwt wann
 Het systeem is opgebouwd uit meerdere scripts die samenwerken om het spawnen en gedrag van de bubbel stream te regelen.
 
 Scripts:
+
 BubbelStreamTimer
 
 Dit script bepaalt wanneer er een bubbel stream gespawned wordt. Het gebruikt een coroutine met een willekeurige tijd tussen een minimum- en maximumwaarde. Na deze delay wordt de spawner aangeroepen.
 
 BubbelStreamSpawner
+
 Dit script is verantwoordelijk voor het spawnen van de bubbel stream:
 * Berekent een willekeurige X-positie binnen de camera view
 * Spawnt de bubbel stream onderaan het scherm
 * Instantiate het bubbel stream prefab op de juiste positie
 
 BubbelStream
+
 Dit script regelt het gedrag van de bubbel stream:
 * Detecteert of de speler zich in de stream bevindt via een trigger collider
 * Past een opwaartse kracht toe op de speler via de Rigidbody2D
