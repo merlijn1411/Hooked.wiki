@@ -94,3 +94,25 @@ De snoekbaars spawnt aan de linker- of rechterkant van het scherm, met een wille
 Zodra de snoekbaars gespawned is, wordt er een particle system afgespeeld van kleine vissen die wegzwemmen. Dit dient als visuele waarschuwing dat de snoekbaars eraan komt.
 Na een korte delay beweegt de snoekbaars met hoge snelheid over het scherm. Spelers moeten deze ontwijken. Wanneer een speler geraakt wordt, verliest het team een leven via het health systeem.
 
+## Bubbel Stream Systeem
+
+Het bubbel stream systeem zorgt voor een obstakel dat de speler omhoog duwt wanneer deze zich in de stream bevindt. In tegenstelling tot andere obstakels veroorzaakt de bubbel stream geen damage, maar beïnvloedt het de beweging van de speler.
+Het systeem is opgebouwd uit meerdere scripts die samenwerken om het spawnen en gedrag van de bubbel stream te regelen.
+
+Scripts:
+BubbelStreamTimer
+
+Dit script bepaalt wanneer er een bubbel stream gespawned wordt. Het gebruikt een coroutine met een willekeurige tijd tussen een minimum- en maximumwaarde. Na deze delay wordt de spawner aangeroepen.
+
+BubbelStreamSpawner
+Dit script is verantwoordelijk voor het spawnen van de bubbel stream:
+* Berekent een willekeurige X-positie binnen de camera view
+* Spawnt de bubbel stream onderaan het scherm
+* Instantiate het bubbel stream prefab op de juiste positie
+
+BubbelStream
+Dit script regelt het gedrag van de bubbel stream:
+* Detecteert of de speler zich in de stream bevindt via een trigger collider
+* Past een opwaartse kracht toe op de speler via de Rigidbody2D
+* Verwijdert zichzelf na een bepaalde tijd
+
