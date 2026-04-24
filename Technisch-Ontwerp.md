@@ -99,7 +99,7 @@ Na een korte delay beweegt de snoekbaars met hoge snelheid over het scherm. Spel
 Het bubbel stream systeem zorgt voor een obstakel dat de speler omhoog duwt wanneer deze zich in de stream bevindt. In tegenstelling tot andere obstakels veroorzaakt de bubbel stream geen damage, maar beïnvloedt het de beweging van de speler.
 Het systeem is opgebouwd uit meerdere scripts die samenwerken om het spawnen en gedrag van de bubbel stream te regelen.
 
-# Scripts:
+### Scripts:
 
 BubbelStreamTimer
 
