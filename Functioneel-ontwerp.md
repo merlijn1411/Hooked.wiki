@@ -409,3 +409,32 @@ De Bubbel Stream is een obstakel dat de zak met spelers omhoog duwt wanneer deze
 Wanneer de speler zich in de bubbel stream bevindt, wordt deze continu omhoog bewogen. Hierdoor kunnen spelers de controle over hun positie verliezen en moeten zij actief tegen de stroming in bewegen om eruit te komen.
 De bubbel stream verschijnt op willekeurige momenten in het level. Deze spawnt altijd onderaan het scherm, maar de horizontale positie (X-as) wordt willekeurig bepaald binnen de zichtbare camera.
 De sterkte van de bubbel stream is instelbaar via een force-waarde, waardoor de moeilijkheid van de mechanic aangepast kan worden. Daarnaast kan ook de spawnfrequentie aangepast worden via een timer.
+
+```mermaid
+classDiagram
+class BubbelStreamTimer {
+    - float maxTime
+    - float minTime
+    - BubbelStreamSpawner _bubbelStreamSpawnerScript
+    + Start()
+    - RandomStartRoutine()
+}
+
+class BubbelStreamSpawner {
+    - GameObject bubbelStream
+    + SpawnBubbelStream()
+}
+
+class BubbelStream {
+    - float bubbleForce
+    - float DestroyStreamTime
+    - OnTriggerStay2D(Collider2D other)
+}
+
+class Rigidbody2D
+
+BubbelStreamTimer --> BubbelStreamSpawner : calls spawn
+BubbelStreamSpawner --> BubbelStream : instantiates
+BubbelStream --> Rigidbody2D : applies upward force
+```
+
