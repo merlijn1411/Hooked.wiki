@@ -35,6 +35,28 @@ New Features:
 - virtual machine implementatie 
 - nieuwe obstakels verzinnen. 
 
+### Sprint 3
+Het doel van deze sprint is, is om een level af te hebben. We gaan voornamelijk werken aan meer controle geven aan de spelers, zak physics animatie gaan eruit, aan de hand van hoeveel spelers er zijn wordt zo de massa van de zak bepaald, dat de vis niet meer uit de zak kan komen, visuele verbeteringen in lobby over wanneer je ready bent of niet, visuele verbetering over de haak van wanneer je gepakt word en wanneer niet, visueel verbetering wanneer je een level over heen hovert en kijken naar sounds. 
+
+porberen om, om de dag user/play tests doen om te kijken naar bugs en mogelijke verbeteringen. 
+
+Feedback:
+* Vissen moet visueler zijn wanneer iemand ready gaat en wanneer niet.
+* Visueel verbetering van wanneer je een level selecteert en wanneer niet. 
+* Zak massa verandering aan de hand van hoeveel mensen mee doen en wanneer niet. 
+* Hover visualizer wanneer je over een level heen hover.. 
+* Niet meer uit de zak kunnen zwemmen. 
+* Hooks beter visualiseren wanneer je gepakt wordt. 
+* geen zak physics animatie meer.
+
+Features:
+* level hover highlight
+* save system
+* max zak massa 
+* Scene Transition
+* Speer.
+* Geluid toevoegen. 
+
 
 ## Sprint Refinements
 Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.t0djoyiuy90j#heading=h.9la1gdh3p20d
@@ -44,7 +66,9 @@ Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh
 
 Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.rcs93hwgd401#heading=h.5h4rcvkfzsym
 
-20-03-2026 Stand up
+<details>
+ <summary>Klik hier om context te lezen</summary>
+ 20-03-2026 Stand up
 
 Artists: 
 - Jaden:
@@ -173,7 +197,7 @@ Developer:
 - Luuk: ziek
 
 
-27-03-2026 Stand Down Down
+27-03-2026 Stand Down
 
 Artists: 
 - Jaden: ziek
@@ -439,11 +463,471 @@ Developer:
 * Davey: Vandaag heb ik aan de lobby, nu als je in joined spawned een vis in (dat ben jij). Als je op een knop klikt en ready gaat word je highlighted.  
 * Delysha: gewerkt aan hook snap ga er in het weekend verder op in
 * Luuk:Ziek
+</details>
+
+
 
 ## Sprint Reviews
 
 Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.di16um50tevc#heading=h.j8v2wtmmonwp
 
+### Sprint 1
+<details>
+ <summary>Klik hier om context te lezen van de eerste sprint</summary>
+ Nou goedemorgen allemaal laat ik het komen. Dit is onze presentatie. Team 7 zijn wij voor links en wij presteren Samsoms a game.
+Is een kleine inhoud. Wij doen een kop introductie. Ik laat horen over de brief brief. De doelgroep laat dan een prototype zien, onze artist werk en de hond station pagina.
+Introductie onze lead developer is Merlijn Ik ben de lead artist en product owner en slim master is communicatie.
+Brief platform wordt op een tip clips game voor TV gameplay is dat samenwerken vooral centraal staat. Aantal spelers wordt twee tot 4 spelers.
+En dan een coop samenwerken speelsessies zijn kort en herhaalbaar. Besturing wordt gedaan met een smartphone controller per smartphone, één smartphone per speler.
+En toegankelijk is een laagdrempelig laagdrempelig game en geschikt voor een brede doelgroep en techniek wordt een geloofwaardige simulatie van Netflix.
+Cake TV.
+Onze doelgroep, onze doelgroep wordt vooral vrienden en families, Mensen die Samen zitten op een bank dus die Samen film kijken en daarna dus een spelletje zouden willen starten van Netflix. Spelers met uiteen oplopende lijf leeftijden, spelers met uiteenlopende game ervaring en Mensen die Samen willen spelen In de woonkamer en spelers die korte gamer spelen zijn na net tussen hè naast de K.
+Dit is niet goed.
+Bij Hoek.
+Ik had graag steeds fout rustig aan.
+Dank je, luister, ja, We hebben een lobby gemaakt hierzo zodat Iedereen makkelijk kan connecten aan de aan de server. We hebben hieronder een QR code gemaakt die je brengt naar de website voor de controller. Iedereen kan hierzo Als je weg Connect onder elkaar staan. Dat is hier precies wie geconnect staat, dus hebben we de speler één speler, twee spelen, 3 speler 4.
+Ze kunnen tot en met 4 spelers kunnen er In de game.
+Hier hebben we de MAP, dus We kunnen zometeen map, één map twee en ga zo maar door.
+Wanneer spelers ready zijn, kan je op de controller klikken wanneer je ready bent, dus dan hebben we een a en d knop. Die kan ik zometeen ook even Laten zien en een ja, een knop zodat de host game kan starten. De nummer één dus de eerste speler. Die heeft altijd een cursor, dus dat kan je er ook zien bovenin die kan bewegen worden Alleen door speler één.
+En dan kan je redelijk gaan en de game starten.
+Nou Als je de game start, kom je Natuurlijk gewoon in het level en de bedoeling is eigenlijk gewoon. Je moet alle haken moet je gaan ontwijken totdat de tijd over is. Je hebt 3 levens en je ziet precies ook waar de haken van toegekomen zodat je weet gewoon waar ik gewoon moet uitkijken en de bedoeling meestal is eigenlijk van, je bent gewoon niet in staat om je eentje gewoon vooruit te kun.
+Komen, Je moet Samen moet je dus de juiste kant op gaan duwen om juist de haak te kunnen opvermijden.
+En Als je het lukt, dan tot de tijd over is, dan heb je gewonnen en dan zal de 3 levensver.
+Weg zijn dan heb je verloren.
+Ja, Dit is onze mocup. Dit is wat wij als idee hadden hoe het eruit wouden Laten zien. We hebben heel erg veel naar verschillende kleuren gekeken, zoals bijvoorbeeld de Achtergrond wouden wij een mooie donkere oceaan dat ervoor zorgt dat de vissen mooi naar boven springen die heel erg lekker fel zijn. Heb je ook de haken Natuurlijk, die zien er heel roestig en gevaarlijk uit met scherpe punten en 1 grote ketting.
+Ja Natuurlijk ook speech bubbeltje met een uitroepteken. Oh, Je moet oppassen, want daar komt een haak aan. Hieronder heb je een onderschat, een leuke schat.
+Een timer.
+Hier zie je, Het is schattig in een bubbeltje en hierin zie je van hoeveel tijd je nog over je hebt en daar aan de andere kant heb je je hartjes ook heel leuk In de vulp van Van dubbeltjes.
+Hier is de level één Achtergrond.
+We hebben, We hebben, We zijn er heel veel verschillende thumbnails heen gegaan met heel veel verschillende kleuropties aan kleurversies.
+Eerst vonden we een hele lichte versie, heel mooi, maar toen zijn we toch maar voor de donkere gaan om, dus zorg ervoor dat de felle vissen mooi naar voren springen 
+
+dat het makkelijk te zien is.
+Dit zijn de de mogelijke assets, dus je hebt de haken Natuurlijk.
+De uitroepteken komt ook weer. Hier komt ook weer hiervoor en dan heb je ook nog beet. We hebben gekozen voor een leuke worm, want die is gewoon lekker klassiek. Je weet gelijk al van oh vis worm vis eetworm, dus Het is een beetje. Het is een beetje 1 plus 1 is 2.
+Door We hebben. We zijn ook door verschillende concepten heengegaan met wateten vissen nou precies op wat voor peet vallen, vallen ze aan. We zijn toch uitgekomen voor de leuke woorden?
+Dan ga ik nu met je praten over de verschillende schermen waar je langskomt in het spel gaat spelen, dus jullie hebben al een beetje gezien het startscherm. We houden het lekker kort maar krachtig houden.
+Als je oma meedoet was Natuurlijk ook even zien wah, heb je het over, dus Het is gewoon lekker makkelijk.
+De knoppen kan klikken. Ja, het volgende.
+Durven de lobby, Dit is eigenlijk gewoon meteen ons leuk dat je meteen die zak hebt. Dus Als je dan binnen komt spannen met de QR code, er komt je visje eraan leek ons leuk om de lempels te symboliseren met een klem, dus zeg maar Als je dan de eerste hebt gehaald, dan gaan ze allemaal eigenlijk open. Naarmate je verder komt in het level of In de game vonden we een beetje leu.
+Creatieve spin eraan te geven ja graag door en nu ga ik met je Achtergrond praten. Wat een beetje simpel, maar klassiek houden, dan zeg ik gewoon, de assets moeten gewoon.
+Voorsprong hebben dus de Achtergrond hebben met je één kleur gehouden.
+Wel in thema De oceaan, dus Het was wel passend hier een beetje de lay out dat je makkelijk kon zien, waar komt alles en nog een beetje leuke concepten van met de clam, want Hij is wel dicht, maar Misschien denk ik leuk ik nog met zee hier, Maar we hebben het een beetje zo simpel mogelijk gehouden en gewoon lekker visueel fijn.
+Dan de assets, we wonen eigenlijk een heel heftig waterthema erin houden, want het zijn Natuurlijk vissen en oceaan we wouden de rondingen erin houden, beetje speels. We houden heel fel blauw, dus dat valt meteen op nu op een knop moet klikken. We houden met jecohisses alles bij elkaar houden, dus alles is een beetje dezelfde kleur, dezelfde vorm maar komen terug en Het is lekker fel, dus het valt goed.
+En ook nog andere dingen Als je wint, je hebt je Natuurlijk heel vrolijk. De vissen die eruit springen met een winning screen, maar steeds ook niet te blij, want ze zijn nog in een zakje, want anders kan je de volgende level niet meer spelen. En Als je verliest dan zit je helaas in een andere pot puree, want je wordt wel gepakt door de Mensen.
+En nog wat leuk een beetje mock up idee die We hadden eerst dat er wel vrij zouden zijn, Maar we besloten dat niet te doen, want dan kom je niet verder in het spel en we vonden de barbecue een beetje te grof, dus hebben we een heel stuk aan de kant en zo maar gewoon een beetje visie bij ons wat we leuk leek om te doen voor de winnende en verliezende sch.
+Nou, dit waren, dit zijn onze vissen. Er zijn zoals Vincent net zei voor iets vels en leuks en spulsen gegaan, want we Het was eerst een beetje aan het denken van wat welke vissen, welke Achtergrond waar gaan we nou voor? Nou, We zijn uiteindelijk gegaan voor echt tropische vissen die echt leek exotisch eruit zien, zodat ze meer gewild zijn. Dus de reden dat ze gevangen worden is Omdat ze zo gewild z.
+Dit zijn de eerste leek animaties.
+We wouden echt voor een een soort paper likeviool gaan om het echt wat meer family frenchley wat wat meer quotumco kinderlijk te doen, dus alles is inuiting met bones gedaan en daar vanuit zijn alle animaties gemaakt.
+Heel levenrijk, heel speels, net zoals ja de designs eigenlijk.
+Als concept We hebben eerst eigenlijk ja, heel veel vissen getekend om echt eruit te komen. Met welke vissen willen we welke viol willen we? Hoe willen we dat ze eruitzien Zonder witte Uitlijn met hele drastische witte Uitlijn of niet een kat uit de Midden Stickerviel? Nou ja, We zijn dus uiteindelijk inderdaad voor de de meer drastische uitlijn gegaan, waar alle aparte assets en uitlijn hebben.
+Hier hebben we wat meer fisc concepten die we.
+Ja niet hebben gekozen, want die waren ook niet animeerbaar of gewoon gaf niet teveel over van wat wij nou wouden dat het spel uitbracht.
+Nou ja, toen hebben we het ghanero down naar deze concepten. We zijn uiteindelijk toch voor de de pennen magenta en en groene concepten gegaan, want ja, die waren gewoon die paste gewoon goed in het rijtje en het het het zag gewoon zo gezellig uit en Dat is eigenlijk het coll van de game om het gezellig te hebben en er leuk uit te zien, dus ja.
+Oh en, Dit is een beetje de sneek peak, want Misschien een level twee dat er dat waarover erna zaten te denken.
+Dus toen moesten we terug naar begin af aan van welk environment willen we nou hebben, want We hebben Deep Ocean al gedaan, dus hier past een beetje een sebeatview, een cake met een skelet of scoreiër of biodumeson cave met lekelite al 
+
+gian staff.
+Ja, en Dat is een beetje, dus niet voor volgende keer lekker Amsterdam Natuurlijk.
+Dank jullie wel. Ten eerste, ik word gewoon super vrolijk. Ik wil me ook dat ook de bedoeling van het besluit aan bij een heel brede doelgroep. Ik weet niet of jullie de Netflix game met die met die andere RIS al kennen. Het is superverslavend je schiet dan bubbels ook ook.
+Ja, hoe heet die, weet niet hoe die heet.
+Nee, Dat is hetzelfde. Ik kom ook bekend voor. Ja, Het is ook heel erg blij en ook met veel water en zo, Maar dat hoeft elkaar niet te vrij toe.
+Maar ja, Ik ben Natuurlijk super benieuwd, waar staan we met een demo? Wat is daar te spelen? Want Ik denk dat alles verder klopt we niet veel vragen Alleen maar wat detail dingen, maar heel onbelangrijk, Omdat mijn Maine question is Natuurlijk, hoe voelt het om te gaan in die zak te gaan bewegen?
+En wat voor soort emotie komt er vrij? Want ik in mijn hoofd zit ik al helemaal van, oh nee, oh nee haak, We moeten niks moeten naar links of Maar het kan ook zijn dat dat de game op dit moment dat helemaal niet zo uitloopt dat je gewoon oh nou ik ik, We zijn allemaal stil en je ziet gewoon die questionmarks. Oh, en Ik ga naar links, nou, Ik hoop naar lin.
+En we hoeven helemaal niet te praten met elkaar, dus Ik denk ook wel dat het het for shadowen van waar het gevaar komt.
+Kan ook belemmerend zijn voor de interactie die je Samen hebt.
+Dus ben benieuwd, want mijn vraag is, is er een demo en hebben jullie hem al Laten spelen en wat dat feedback en wat ga je met feedback doen?
+We hebben een demo. We hebben hem niet Laten spelen dat de reden Waarom we ook niet konden Laten zien is vanwege internet. We kunnen het niet op deze internet doen en We hebben hier geen inverbanding met het internet dat het welkom.
+Dat is dat ja, dan zou ik wel zeggen. Maak een recording van een situatie waar waar je wel internet hebt en neem ook de stemmen op en zo dus, want Het gaat om de koop en de sociale interactie. Dus wat ik graag wil zien is precies wat ik net vroeg van.
+Oké, ik zie je scherm, maar volgens mij moet deze game best wel een beetje chaotisch zijn, toch? Want.
+En als dat er niet in komt Als ik Als ik gewoon stel dat dat je 4 spelers hebt en je filmt die ook, want je kan Natuurlijk zelf ook Als je een sessie een PlayStation gaat recorden kan je Natuurlijk het schermcapetje, maar je kan ook even een een foontje Laten meelopen met een blik op de bank waar Mensen zitten. Ja en dan ben ik super zitten ze zo.
+Oh, We zijn dood.
+Al, We hebben het gehaald of is het ho? Nee ho nee, er komt haak. Oh, nee, nee, jij jij en Ik denk ook dat het belangrijk is dat dat.
+Ja, dus het het concept in mijn hoofd werkt en volgens mij jullie hoofd ook. Maar ik heb er nu geen bewijs voor.
+Want Toen ik het filmpje zag waar die haak kwam, dat kwam soms. Die haar kwam ook gewoon er achter langs. Is dat maar ben je dan af of zo of niet, of want in het begin dat je een YouTube filmpje toch? Ja en dan en dan Dat was Mock up. Of was dat echt een PlayStation? Dat was een PlayStation.
+Van onszelf of van, de ja dat weet ik niet. Ja van onszelf, We hebben nog tijd, kan je nog heel wat terugvoeren naar naar het filmpje.
+Dank u wel hoor. Twee seconden. Ik weet niet, ik wens je heel leuk trouwens in één keer. Leuk, dankjewel.
+Ja precies dit ja dus Dit is echt Dit is de game nu zeg maar of niet OK, Dit is een recording van. Wat was één naar rechts? Ga jij naar links? Blijf die zak dan staan of wie heeft dan? Hoe moet je dan porren? Of Dat is dus een beetje de paniek erin dus.
+Je moet samenwerken, ja?
+Nou dit gevoel, ik zou hem heel graag willen spelen, ik, want Ik wil het gevoel snappen van wat is nou precies mijn invloed? Weet je als wij Als ik naar links ga, raak ik dan wel een beetje links. En Als de ander het ook naar links gaat, gaat het dan sneller. En als er 4 vindt, dan gaat het dan nog sneller, dan heb je ook Misschien een balancing issue, want dan is.
+De game heel anders Als je met twee spelers dan met 3 met 4, want dan heb je gewoon eigenlijk 4 keer de speed met 4 spelers.
+In plaats van twee spelers?
+Nou, kijk dus bijvoorbeeld, hier gaan die haken er langs.
+Dat moment vond ik wat minder, Omdat het Ik had het idee van, oh, dan ben je af zodra die haak ook maar een Pixel raakt van jouw zak ben je af. Maar ja, in het filmpje gaan ze gewoon er doorheen en Ik vind de haak kijk. Op zich is het of iets jij zei Van ja, ik moet gewoon roest en gemeen zijn. Check maar door de vorm is het ook een be.
+Lastig om te als speler te snappen van, in hoeverre mag dat ding mij wel of niet raken?
+
+Kijk, als elke Pixel raakt is gewoon af, dan snap ik het maar dan. Dan is de asymmetrie van die haakje Natuurlijk een heel groot groot issue van. Oh, maar Als ik aan de rechterkant van de haak blijft, dan dan zit er niet In de haak en aan de linkerkant heb veel meer risico, weet je, Misschien werkt het wel. Maar ja, dat zijn dus vragen die allemaal bij mij opkomen hoe, hoe Wer?
+Dit of of gaat er gaat er helft vanaf elke keer Als we dan haak vanuit, maar dan dan zie ik er niet genoeg feedback, want je haakt, die gaat er gewoon achter langs.
+Ik zie aan niks dat mijn kijk Als ik Als ik Als ik de zak.
+Heftig zo zien knipperen, terwijl de haak er achter langs gaan. En ik zie een help waar naar beneden gaan. OK dan snap ik. Ha oké, ik word nu geraakt en ik en ik mag er een aantal keer geraakt worden ten opzichte van plof OK oh **** OK, dan is de game ineens super univering en dan moet dan hangt er dus veel meer aan de controle die je hebt als.
+Speler van oké, Als de game zo een vergifing is, dan moeten we echt wel heel goed kunnen sturen met z'n allen, dus dus de.
+Zeg maar over al die dingen die jullie verteld hebben, heb ik eigenlijk zero issues.
+Dat wissen de kleuren de Achtergrond no problem. Ik kan volgens mij nog 10 letters maken en ik geloof de kelp achterom in Amsterdam. Alles is goed, komt helemaal goed, Maar het gaat nu echt om.
+Echt echte gameplay de core loop, de second to second van. Wat maakt dat wel mee? Hoe gaat de emotie van de spelers beïnvloed door wat er op het scherm gebeurt en is alles duidelijk en heb je echt het gevoel van controle of?
+Ja, nou ja, ik geef het op. Ik heb deze game voelt gewoon de slugage of of whatever.
+Dus als er internetproblemen zijn hier op school, dan zou dus betekenen dat en ze nooit het spel kan spelen. Nou, Het is eigenlijk Alleen vanwege. Het is gewoon vanwege dit internet wat hier waar we nu mee verbonden zijn.
+Want We hebben dit.
+Nou hier op stop locatie hoor dus het maakt niet uit. Als ik vandaag bijvoorbeeld, Ik heb een ander team. Ook hier staan straks we wachten als jullie nog wel een demo kunnen geven vandaag, wherever in dit gebouw dan ik loop nog wel een tijdje rond, dus ik zou heel graag het spelen en ook nog wat extra feedback geven als jullie daar als jullie dat willen ja.
+Één vraag die niet genoemd is, wat is de toevoegende waarde van de beet? Jullie hebben verder niks meer gezegd over de beet.
+Dat was een veel te gaan headset voor gepast door eigenlijk de tweede. Letterlijk was het probleem bij vertellen. In de eerste level komt de baby nog niet voor. Ik bedoel eigenlijk vooral de boel slecht op de haak van de boek en dat weet.
+Het was nog niet helemaal concert van of het Misschien een powerlust zou worden. Of dat Als het iets is dat uit de zeg, Maar de hele kant in het water dat je de vissen dan soort van soort terug moet, lekker Als ik willen dat weet, maar Je moet die andere kant op, zeg maar.
+Daar hadden wij nog niet een mechanic bij zich houden. Nog niet een ervoor, want.
+OK.
+Maar je zet in een plastic zak. Ja, ja.
+Nou ja, nou, je hebt Misschien eet je maar niet op mijn dag. Dat wil toch wel een slotklareplant, OK?
+Samen nog even over nadenken.
+Jullie hebben het ook over?
+Nou de roze en environment.
+O k.
+Is goed op het moment dat ik moet gaan vooral afkomen. Ja, heb je een voordeel op mijn naam.
+Zitten.
+Een beetje omhoog.
+
+</details>
+
+### Sprint 2
+<details>
+ <summary>Klik hier om context te lezen van de tweede sprint</summary>
+ Goedemorgen, Wij zijn team 7 en Wij zijn hier weer volgens het tweede sprint review om meer uit nou te vertellen over hoekt.
+Onze inhoud, We gaan de politiek Laten zien. We hebben een filmpje over onze usertest, dus We hebben Mensen ons spelletje Laten spelen, het werk van onze artist, wat wij allemaal hebben toegevoegd en tijd voor feedback hebben we dan.
+Kan je even kijken of het gelijk doet? Yes, oh, hij zit wel op mijn audio.
+Ik vind dat een beetje jammer, Maar we Laten als dat nu wel zo.
+Ja, ik zit er lekker gewoon uit. Dit is even een verbetering voor. Dit gebeurt altijd. Dit is dus nu een verbetering eigenlijk van level één. Zoals je ziet zijn, dat heb je nu een zak met physix. De haven kunnen neuroteren, daar links naar rechts de. We hebben nu ook een beetje oh, dat gaat iets te snel, Misschien Ik ga over een stukje terug.
+Zoals je ziet, zijn de haken en roteren ze nu hoe we het nu hebben uitgelegd is dat Alleen de punt tot aan het midden van de bocht. Dat wordt Als je dat aanraakt.
+Dan wordt je dan aangeraakt. Zoals je ziet komen er soms nog wel wat bubbel streams op en Dat is eigenlijk de mogelijkheid dat ze je omhoog gaan duwen, zodat je eigenlijk gewoon het veel lastiger is om ook de havo te ontwijken van onder zoals je ziet hebben we ook de yorah gepast zoals de hartjes en een nieuwe timer ingestuurd.
+En, Als ik dan even een stukje?
+Hier hebben we de de lobby, meneer met alle bepalende levels in schelpjes, zodat je het leuk ziet. Welke levels open zijn één, twee en 3, dus dan heb je er de host. De host zou dan met de cursor de levels kunnen aanklikken en zo kunnen we dan makkelijk kiezen welk level je wilt spelen.
+Als je Iedereen Connect met de QR code, dan kom je In de lobby. Dan word je een vis als er Niemand in in het level zit, dan is er de. Nou zit er Niemand In de zak.
+Als er iemand gejoint is, dan komt hij In de vis. Dan komt hij In de zakdoek en als ze dan ready ben en niet ready, dan is de vis dus een Alpha van 50, dus dan is hij soort van onzichtbaar, een klein beetje, maar dan zie je wel dat hij erin zit In de zaak.
+Dat kan je dan hier ook nu veel zien wat nu is een britta er wel rally.
+Nou, Dat is het ook. Ik dacht eigenlijk dat nog eens voor de ja hier. Dit is dus nu level twee in plaats van een soort van bubbel streams hebben we iets anders hebben we toegevoegd.
+Dit is de snoekbaars. Praktisch gezien zie je een paar particals van rechts en dan komt het foodbaas en dan zet hij eigenlijk mee. Dat gebeurt eigenlijk Alleen pas Als je soort van maar één level hebt altijd als jij soort van.
+Laten we even wat duidelijker zijn Als je één leven hebt en je wordt geraakt door een haak of een snoepbar, dan word je meegesned en dan ga je ben je eigenlijk.
+Dit is dan nog level Oh oeps Dit is nog het laatste level.
+Volgens mij was er niet echt bubbels Rings. Ja, Alleen bubbelstrings ook hier speerstrument nee, de speerst komt het niet.
+Eigenlijk zou hier nog een speer in zitten, Maar dat was nog niet gelukt.
+Dat was eigenlijk.
+Ook.
+Zo heb ik dit ook niet.
+Escape Misschien ja ja en nu zeker ja dit was dus een beetje wat feedback wat We hadden gekregen van de testspelers alle dus twee teams. De ééntje vond het echt superleuk en had heel veel erg plezier. De vijfde had wat wat kritiek en vond het heel veel potentieel.
+Één van de dingen die werd eigenlijk het meeste blij mee waren, was eigenlijk gewoon deze. Het is Misschien heel lastig te zien, Maar de rode betekent eigenlijk chaos. Er was heel veel chaos te zien.
+Ze vonden ieder stukje echt gewoon van de gameplay vonden ze echt gewoon intensief de tweede.
+Even kijken, wat vond je niet zo leuk aan de game?
+Ja, er was nog bijvoorbeeld een peuk erin dat je per ongeluk uit de zak vloog. Dat is nog wel een dingetje.
+En.
+Eentje zegt Alleen maar heel veel bugs en de laatste was eigenlijk.
+Wat was het favoriete?
+En, Dat was eentje, vond de roze vis met de neus en de Achtergrond van de UI en team twee vond de teamwork element heel goed.
+Nou hier, hier staan ze dat je dat beter kan, Merlijn.
+Dank je hier zie je de moccup voor level twee. Hier zie je nog wat dingen die nog niet helemaal geïmplementeerd waren In de user test, maar bijvoorbeeld level twee waren we echt.
+
+Bouwden we alle levels een verschillend ervaring met hebben, dus alles heeft echt een andere viool Als je speelt. Level twee was gebaseerd op de Amsterdamse grachten.
+Dus We hebben wat meer geroeste haken en wat meer ze zijn wat wat wat niet zo heel professioneel meer Als je bijvoorbeeld een haken In de In de gracht zou gooien om iets op te vissen en dat kan whatever zijn bijvoorbeeld een fiets In de Achtergrond of de snoekbaars of het zakje vissen.
+Zo waren we eigenlijk in elk level een ander eemy systeem of een een gimmick implementeren. In level twee is het de snoepbaars die komt getimed langs, zoals Merlijn net zei. En Als je nog maar één level hebt.
+Dan wordt je eigenlijk meteen meegesleurd.
+Dit is level 3 level 3 is dan weer gebaseerd op een meer tropisch rivier.
+We wouden wat meer een meer show environment hebben dat Als je de speer hebt dat het wat meer logisch lijkt als iemand bijvoorbeeld heel snel in het water steekt dat je Niemand moet ontwijken. Deze krijgt ook verschillende haken, maar die zijn ook niet geïmplementeerd hier. Maar ja, ze waren eigenlijk elk level, een ander veel geven en een ander leek.
+Beken ik.
+Ja, Dit is level twee Achtergrond. Zoals je ziet hebben we ook heel veel schetsen en toneel en ideeën. Vorige keer hadden jullie al wat centen gezien. Dit is uiteindelijk een uitgewerkte Achtergrond geworden. We zaten heel veel te spelen met OK, wat, wat voor, wat voor, wat voor Achtergrond willen we voor level twee, wat voor environment willen we en ook wat voor compositie willen we voor de Achtergrond dat ook weer niet?
+Te erg afleidt van de gameplay.
+Maar ook gewoon meer lekker subtiel op de Achtergrond blijft, dus We hebben hiervoor gekozen gezellig voor de Amsterdamse grachten.
+Dit is de level 3 Achtergrond.
+Hadden ook weer gekeken naar nog wat andere soorten environments.
+En schetsen en we bouwden voor level 3 sowieso wat meer wat meer groener in vergeleken met level één en twee wat meer Natuurlijk groen meer gezond groen In de oceaan, dus We hebben gekozen voor een leuke, tropische en veiligheid.
+The winland blokscreen en We hadden vorige keer al een beetje een schets Laten zien. Dit is hoe ze af zijn. Ik vond het heel leuk om een beetje die kwam ik echt heel mooi bij staan. Het levert ons heel erg. Ja ja, oh ja, ik slaap heel netjes bij het leven. Ons heel leuk om een beetje de assets heel, heel veel terug te Laten komen. Dus de watersplash komt terug in New.
+Yorkse In de knoppen komt het terug. Er worden eigenlijk gewoon heel veel met je dynamiek erin hebben en beetje speelsheid. Want Dat is Natuurlijk wat het spel is.
+En hier met je ****** hoe het eerst was en Natuurlijk met een leuke illustraties op de Achtergrond om te Laten zien of je heel blij bent en wint of dat je.
+Helaas niet zo blij ben en verliest.
+En, dit zijn een beetje de concepten voor de haken die We hadden, want niet denken van elk level willen we verschillende gimmick, maar ook voor elk haakje die je gaat krijgen. Dus voor de tweede wat eigenlijk heel mooi is gezegd is. Je krijgt dan In de gracht. Het is heel roestig dat koperen. Het is heel gebruikt. Dat vonden we leuk om dat echt heel erg te Laten te shinen. Eigenlijk in dit.
+Ook met de kleuren, dus Het is een beetje wel contrast met elkaar met groen en dat beetje gebruikte koper. En voordat ik vond het ook heel erg leuk om zeg maar dan In de derde en even iets heel anders te doen. Dus We hebben nu echt een speer gebruikt om een beetje tropische sfeer.
+Na te creëren en dat konden we ook gewoon heel leuk in het verschil met design, dus dat vonden we erg fijn en ook dynamiek, zeg maar. In de derde game is in plaats dat het omlaag gaat, wordt het echt gestoken, dus dat je echt een beetje gevoel hebt van angst daarin, want je hebt altijd wel een beetje verschil. Dat vonden we heel leuk om dat na te bootsen.
+En onze yes en onze visserszak in het begin hadden we eigenlijk best wel een hele lange, beetje puntige vorm gekozen en We zijn al een beetje snel uitgekomen dat het niet echt heel lekker werkte, dus We zijn voor meer rondere compactere vorm gegaan. Je hebt veel meer eigenlijk zicht op de vis en waar je bent zelf als speler, want Het was in het begin best wel irritant, dus nu kun je het.
+Veel makkelijker zien. Je hebt veel meer ruimte ook nu om te zwemmen, want Het is super irritant om hele tijd tegen elkaar te moeten roepen in een hele kleine beetje tube vorm.
+Dus nu kan je toch nog een beetje? Heb je meer eigen vrije keuze? We hebben ook gekozen voor eigenlijk een witte Achtergrond, want in het begin wouden we blauw doen. Dat vonden we mooi eigenlijk.
+Het spatte er wel mooi uit, maar elke Achtergrond is een andere kleur, dus blauw past er nooit heel mooi bij en wit was eigenlijk een hele mooie vervanging daarvoor en het geeft toch eigenlijk net een beetje het extra poesje, want het geeft toch dat extra mooie sparkje eraan.
+
+Yes.
+Dit zijn de dozijns voor beide, de snoek en de particuls die zullen spelen voordat de snoek.
+OK, Ik vind het heel belangrijk is ja ik Maar de tweede laatste twee laatste. 2000 dit zijn de particuls die We hebben gedesign in klein visje die dan normaal weg zou zwemmen van een snoek. De indicator dat de snoek dan langskomt. En hier hebben wij wat designs over van hoe de NM eruit zou kunnen zien.
+Dus daarboven.
+De snoek is wat meer Nederlands traditioneel Omdat we een gracht level hadden gehaald, gingen we voor de snoek.
+En hier zijn de animaties die We hebben voor elke vis beneden is de idool animatie voor elke vis. De tweede rij is de hit animatie In de bovenste soort Victory animatie. Elke vis zijn eigen animatie een beetje zo een eigen persoonlijkheid Laten zien en.
+En, dit zijn de zwemanimaties, dus als ze zullen we zullen bewegen, dan wordt dit geïmplementeerd om nou te Laten zien met ze echt zijn aan het zwemmen zijn daarvoor.
+En, Dat was hem dankuwel.
+Ja nou vorige keer was het al gewoon hartstikke leuk, leuke, stijl, leuk, zeer prima niet Misschien. Ik vind het wel interessant dat jullie uiteindelijk toch voor een nieuw leven zijn gegaan.
+Want ja ik voor mij is dat niet perse nodig ik Ik vind het heel belangrijk dat de core gameplay play gewoon super leuk is en daar heb ik wel veel vragen over, want kan je nog eens heel even naar het filmpje gaan? Hoe denkt dat?
+Yes.
+Zit er iets? Ik zet eraf.
+Op basis hiervan vind ik het al heel intern eigenlijk dat je door die haken opgehaald wordt, want Ik had het idee van ja wat, wat is nu precies die hitcript tekening criteria?
+Want ja, hij snapt er echt heen en de game komt op mij. Super univer van Van, je hebt ongeveer een idee waar je wel of niet moet zijn, maar.
+En met die snoep was het helemaal van OK nou I Guess dat onze game is voorbij, want daar hadden we niks aan kunnen doen, dus Ik heb niet zoveel vragen over al die andere dingen die haakjes en zo en en dergelijke. Maar ik heb heel veel vragen over de gameplay ik. Ik wil dit namelijk echt heel graag spelen. Ik wil het heel graag leuk vinden Omdat het zoveel promise heeft net.
+Zoals wat je uit de user peedback deed, maar.
+Ik voel ook dat het potentieel dat potentieel.
+Nu waarschijnlijk, ik bedoel, Ik kan, Ik kan ik het spelen? Nee, hè, toch wel, jawel, Het is nu speelbaar.
+Oh, dan hadden we daarmee, moeten we beginnen eigenlijk? Ja, we dachten juist Omdat we al niet zoveel tijd hadden dat het Misschien handig was om de optie te geven om daarna te spelen, Omdat we nog wel door de presentatie heen wouden. Want we merkten wel met de user test dat als iemand begon met spelen, dat ze echt ze bleven gewoon spelen.
+Ja, ik blijf nog heel even hangen, dus dan kun je nog even spelen Als het goed is.
+Nou, dan zal ik daar mijn voornaamste feedback over de de beeld zelf, dus Ik vind Ik vind het heel goed dat jullie hebben gefusest.
+Ik vind de uitslagen van news test een beetje discutabel. Eerlijk gezegd dat zijn twee dingen en die zijn allebei niet echt heel erg gereteerd. Ik denk niet dat dat representatief is voor, zeg Maar de Target orience. Ik ziet er heel erg uit als studenten die elkaar beoordelen. En ja, daar doe je het ook mee. Maar ja, een team geven en dan zeg je van, ik vond het leukste game ever daar heb.
+Je niks aan als team, weet je, daar wordt je niet beter van.
+Duidelijk dat bij Mensen moeten zeggen, van OK, nou nu gaan we jullie games spelen, ook ook een team.
+Jullie hebben ook het heel goed gedaan.
+Die andere feedback was iets gedetailleerder, maar ja, Ik denk dat het de vraagstelling niet perse heel goed was In de zin van ja.
+Weet je wel waar de hypotheek naar frustratie dingen, of weet ik het wat?
+Hoe ik het nu zie is wat ik net precies zei, dat moet ik eens op play zetten.
+Ja, dus dit voelde voor mij heel onrechtvaardig, want.
+Hoe kan je dit?
+Hoek is nog steeds gigantisch groot op het scherm en je hebt ook een gigantisch grote hitrange met je met je zak. Maar hoe die twee? Zeg maar zichtbaar houden of je wel of niet opgepikt wordt dat.
+Dat weet ik nog steeds.
+Dat was mijn voornaamste feedback van de vorige keer van is het als één Pixel van de haak de de Pixel van de zak raakt blijkbaar niet, maar wat wat is precies? 
+
+Kunnen jullie? Kan iemand het uitleggen wat wat de hittecartier is? Dat is het allerbelangrijkste element, zo een beetje van deze gamebale.
+Ik heb het al waarschijnlijk verkeerd gezien. Ik dacht eigenlijk dat het Pixel per Pixel was.
+Bedoel dat als dan haakje ergens raakt en je zak dan ben je nou. Het is eigenlijk meer soort van, zoals ik net zei, Het was eigenlijk meer dit stuk om zo te zeggen, dit hele stuk tot ergens aan hier. Het stond ergens aan daar, ja, OK.
+Ja, Dat is een goeie.
+Of uberhaupt dat hele ding raakt, dan ben je af, OK, dus Dat is één ding wat heel belangrijk is voor deze game. Het andere is of jeüberhaupt, dan dus de snelheid genoeg kan maken om die dingen te ontwijken, want Ik heb het gevoel dat in deze situatie dat.
+We die haak kijk, als jij niet sneller kan gaan.
+Dan de snelheid waarmee de haak naar beneden komt, dan ben je altijd **** en zeker als er dan ook nog eens bellen erbij zijn die je omhoog drijven, dan denkt van ja, waar?
+Hoe kunnen we hè als Kim en ik dit zouden spelen? Hoe kunnen wij anticiperen beter worden? OK, je hebt Natuurlijk die indicators van, er komt iets aan.
+Ja, ik zou dat moeten spelen, Maar ik moet het Als ik het ga spelen dat al die dingen waar blijkt te zijn. Mijn ervaring is, Maar dat ik waarschijnlijk gelijk heb en dat het dus heel dodgy is om te blijven spelen. Oh ja, dit hebben we gehad. En oh, dus in deze is nog steeds super cool en Ik ben blij dat er een beeld is en dat er een uitvoering is dus.
+Nu de laatste 3 weken is de allerbelangrijkste twee weken. I don't know.
+Allerbelangrijkste dat die koor die al die levels die nieuwe levels en zo dat maakt me niet uit.
+Maar Alleen maar. Het gaat Alleen maar om de coronacamming van Van die vissen in die zak. De snelheid die je.
+Zeg maar Vermeer het door hetzelfde kant op te zwemmen dat dat idee is nog steeds hartstikke goed. Ik ben nog steeds wel benieuwd of het dus als als Als je het hier met spierspelen In de zak zitten, of je dan nog veel harder gaat? Want dan is de game Natuurlijk unbalans in principe.
+Voor de snelheid van de zak, de samenwerking en de haken. En of je gewoon echt goed er van weg kan zwemmen en of je het precies weet wanneer je opgetakeld wordt dat dat spelletje van ontwijken constant ontwijken en verplaatsen. Dat is de kern van de mechanic. En als die slugager is of Als je als er onduidelijkheid in is van oh, ik dacht dat wij geraakt zou worden. Oh ja, volgens mij is.
+De hit ongeveer dit stukje, dat wil je allemaal niet bij wijze van spreken maak je dan.
+Beter gewoon de pijl van die haak helemaal rood.
+Zodat je weet OK als dat de pixels van mijn zak raakt, dan dan is het voorbij of zo.
+Zoiets.
+Ja.
+Dankjewel.
+Dan gaan we afronden, dan zitten jullie elkaar spannend opzoeken.
+Ja, zitten jullie weer daar achter ja, hetzelfde op dezelfde plek. Ja, nou, dank jullie wel hartstikke bedankt, dankjewel.
+Ik zou graag dat internet.
+Maar die video wat veel beter uit kunnen worden, want Ik weet zeker dat dat niet het begin van de video is.
+Van hun spelen in ieder geval.
+Ja, Ik denk dat het echt Alleen maar funmie moet. Iques was idioy laat een beetje een unfair representatie, ja.
+En, die vraagt antwoorden die we kregen, we konden beter die van delf dan pakken, want die waren wel iets meer details.
+Ik snap wat hij bedoelt met de personen die We hebben Laten spelen.
+
+</details>
+
+### Sprint 3
+<details>
+ <summary>Klik hier om context te lezen van de Derde sprint</summary>
+ komt binnenkort
+</details>
+
 ## Sprint Retrospectives
 
 Link naar docs: https://docs.google.com/document/d/11Jkr8nM1YOdEjRh4feJLx4eJZQhh1ggrjcvD0dh-QZM/edit?tab=t.97cave9yzcn#heading=h.32mk364dldem
+
+### Sprint 1
+<details>
+ <summary>Klik hier om context te lezen van de eerste sprint</summary>
+
+## ✅ Wat ging er goed?
+
+### Presentatie en voorbereiding
+- De presentatie was veel beter voorbereid dan bij het vorige examen.
+- Er waren minder stiltes en het verhaal liep vloeiender door.
+- Het team kwam enthousiast en professioneel over.
+- De opdrachtgever reageerde positief en begreep de visie van de game goed.
+- Het feit dat er een werkende demo was, werd gezien als een grote vooruitgang ten opzichte van vorige projecten.
+- De presentatie zag er visueel sterker uit dan eerdere keren.
+
+### Samenwerking binnen het team
+- De samenwerking tussen artists en developers verliep erg goed.
+- Developers hielpen snel met technische problemen zoals GitHub en implementatie.
+- Er was veel betere communicatie over de gamevisie dan bij het vorige project.
+- Het team zat sneller op één lijn qua concept en gameplay.
+- Artists konden nu meer zelf in Unity werken, wat tijd bespaarde voor developers.
+- De verdeling van werk rondom animaties verliep veel efficiënter dan voorheen.
+- Er was een positieve teamsfeer en enthousiasme binnen het project.
+
+### Product en ontwikkeling
+- Het team had in relatief korte tijd een werkende game neergezet.
+- Er werd actief nagedacht over user testing en doelgroepvalidatie.
+- Er was al interesse vanuit de doelgroep om de game te testen.
+- De feedback van eerdere presentaties werd goed meegenomen in deze versie.
+
+## ❌ Wat ging er minder goed?
+
+### Demo en testing
+- De demo was pas erg laat klaar.
+- Door technische problemen zoals wifi werkte niet alles optimaal tijdens de presentatie.
+- Sommige feedback uit de presentatie ging over onderdelen die nog niet volledig geïmplementeerd waren.
+- De gameplayvideo was te chaotisch omdat ervaren spelers speelden die de game al kenden.
+- De video liet onvoldoende duidelijk zien hoe nieuwe spelers de game ervaren.
+- De gameplay in de demo mocht sneller en dynamischer aanvoelen.
+
+### Communicatie en afstemming
+- Niet iedereen wist altijd precies wat de laatste concepten of mechanics waren.
+- Sommige ideeën, zoals de functie van de worm, waren niet duidelijk genoeg gedeeld binnen het team.
+- Artists hadden soms weinig zicht op hoe de game er daadwerkelijk in-engine uitzag.
+- Developers deelden de voortgang van de game onvoldoende tussendoor.
+- Het team had vooraf de presentatie beter gezamenlijk kunnen doornemen.
+
+### User testing
+- Er werd nog te weinig getest met externe spelers.
+- Andere groepen werden nauwelijks gevraagd om de game te playtesten.
+- Usertests werden nog te weinig ingepland tijdens de sprint.
+- De playtests waren soms te informeel of niet goed opgenomen voor analyse.
+
+### Technische en gameplaypunten
+- Sommige gameplay-elementen, zoals de haakrichting, waren nog niet duidelijk genoeg voor spelers.
+- Er werd benoemd dat bepaalde effecten of feedback in gameplay nog sterker konden.
+- De demo miste soms duidelijke visuele feedback of polish.
+
+
+## 🔧 Wat kunnen we verbeteren?
+
+### Betere voorbereiding van demo’s en presentaties
+- Minimaal twee dagen vóór een sprint review een speelbare demo klaar hebben.
+- Eerder builds maken zodat er meer tijd is voor polish en testing.
+- Presentaties vooraf gezamenlijk oefenen zodat iedereen weet wat verteld wordt.
+- Gameplayvideo’s opnemen met nieuwe spelers in plaats van ervaren teamleden.
+- Video’s voorzien van geluid, reacties en duidelijkere gameplaymomenten.
+
+### Meer en betere usertests
+- Minimaal twee usertests per sprint plannen:
+  - Eén vroeg in de sprint
+  - Eén vlak voor de deadline
+- Meer externe testers inzetten, zoals andere studenten, familie of vrienden.
+- Testsessies opnemen met camera en audio om reacties beter te analyseren.
+- Dezelfde testers opnieuw laten spelen om verbeteringen te vergelijken.
+
+### Betere communicatie binnen het team
+- Dagelijks of aan het einde van de dag kort laten zien waar iedereen aan werkt.
+- Meer inzicht geven in de voortgang binnen Unity.
+- Developers vaker tussentijds gameplay laten zien aan artists.
+- Nieuwe ideeën en mechanics direct documenteren zodat iedereen dezelfde informatie heeft.
+- Gezamenlijk blijven afstemmen over visie, gameplay en polish.
+
+### Meer focus op polish en gameplaygevoel
+- Gameplay sneller en dynamischer maken waar nodig.
+- Meer visuele feedback toevoegen aan mechanics zoals haken en bubbels.
+- Meer aandacht geven aan duidelijkheid voor nieuwe spelers.
+- Meer testen op hoe intuïtief de game aanvoelt zonder uitleg.
+
+</details>
+
+### Sprint 2
+<details>
+ <summary>Klik hier om context te lezen van de tweede sprint</summary>
+
+## ✅ Wat ging er goed?
+
+### Samenwerking binnen het team
+- De samenwerking binnen het team werd als erg prettig ervaren.
+- Teamleden voelden zich comfortabel om vragen te stellen, feedback te geven en problemen te bespreken.
+- De communicatie tussen artists en developers verliep over het algemeen snel en soepel.
+- Het team werkte vaak samen op school, wat zorgde voor snelle communicatie en samenwerking.
+- Er was veel enthousiasme en betrokkenheid bij het project.
+
+### Feedback en communicatie
+- Feedback werd snel opgepakt en verwerkt.
+- Wanneer verbeterpunten werden besproken, werden deze vaak direct aangepast.
+- Er was een open sfeer waarin iedereen actief meedacht over verbeteringen.
+- Teamleden hielpen elkaar actief wanneer iemand vastliep, zowel technisch als artistiek.
+- Developers waren goed bereikbaar en namen tijd om problemen samen op te lossen.
+
+### Workflow en stijl
+- De stijl van de game bleef consistent ondanks dat iedereen aan verschillende onderdelen werkte.
+- Iedereen werkte grotendeels binnen zijn eigen specialisatie, waardoor er weinig overlap en conflicten ontstonden.
+- Wanneer iemand tijdelijk werk van een ander overnam, werd de bestaande stijl goed aangehouden.
+- GitHub-ondersteuning en technische uitleg werden gewaardeerd.
+- De planning en sprintstructuur verliepen beter dan bij eerdere projecten.
+
+### Leiderschap en ondersteuning
+- De art lead kreeg complimenten voor duidelijke communicatie, rust en leidinggeven.
+- Er was waardering voor het geduld binnen het team bij technische uitleg en ondersteuning.
+- Teamleden stonden open voor feedback vanuit andere disciplines.
+
+---
+
+## ❌ Wat ging er minder goed?
+
+### User testing en builds
+- Usertests gebeurden te laat of te last-minute.
+- Er waren niet altijd speelbare builds beschikbaar voor testing.
+- Opname- en testsystemen waren niet altijd vooraf gecontroleerd.
+- De vragenlijsten van usertests leverden te weinig concrete feedback op.
+- De gameplayvideo liet vooral negatieve momenten zien en gaf geen goede balans van positieve reacties.
+
+### Planning en workflow
+- Storypoints en tijdsinschattingen bleven lastig, vooral voor art-taken.
+- Artists vonden het moeilijk om tijd goed in te schatten omdat werk vaak verandert tijdens het proces.
+- Niet iedereen wist altijd wat al in Unity stond of wat al af was.
+- Er werd soms onvoldoende gedeeld welke onderdelen afgerond waren.
+
+### Communicatie en samenwerking
+- Sommige afspraken werden niet consequent nagekomen.
+- Feedback of verzoeken bleven soms te lang liggen.
+- De communicatie rondom aanwezigheid en afwezigheid was niet altijd duidelijk.
+- Het team had moeite om directe feedback te geven wanneer werk niet goed liep.
+- Sommige technische taken moesten meerdere keren uitgelegd worden voordat ze goed werden uitgevoerd.
+
+### Technische en productieproblemen
+- Sommige assets kwamen verkeerd geschaald of onscherp in Unity terecht.
+- Er was onduidelijkheid tussen Photoshop-, Procreate- en Unity-formaten.
+- De UI en bepaalde visuele elementen konden duidelijker of gebruiksvriendelijker.
+- Er werd te veel focus gelegd op nieuwe content in plaats van polish van bestaande levels.
+
+---
+
+## 🔧 Wat kunnen we verbeteren?
+
+### User testing verbeteren
+- Vaker usertests uitvoeren, bij voorkeur dagelijks of meerdere keren per week.
+- Meer verschillende testers gebruiken, zoals:
+  - Studenten van andere opleidingen
+  - Tweedejaars studenten
+  - Familie en vrienden
+- Altijd een speelbare build beschikbaar hebben vóór een testmoment.
+- Usertests eerder in het proces starten in plaats van op het laatste moment.
+- Betere vragen stellen tijdens usertests:
+  - Wat vond je het leukst?
+  - Wat vond je het minst leuk?
+  - Waar raakte je gefrustreerd?
+  - Wat zou je als eerste verbeteren?
+- Testresultaten concreter laten toelichten door testers.
+
+### Workflow en communicatie verbeteren
+- Dagelijkse stand-ups invoeren rond `09:30`.
+- Duidelijker communiceren wanneer iemand afwezig is of thuis werkt.
+- Strakker opvolgen wanneer taken niet op tijd af zijn.
+- Eerder hulp vragen wanneer iemand vastloopt.
+- Regelmatiger delen wat al af is en wat nog niet.
+- Een aparte Unity-chat maken voor updates over implementaties en assets.
+
+### Meer focus op polish
+- Minder tijd steken in nieuwe levels en meer in het verbeteren van bestaande gameplay.
+- Bestaande levels uitgebreider testen en afwerken.
+- Meer aandacht geven aan UI-duidelijkheid en gebruikersfeedback.
+- Assets vaker controleren in Unity om schaal- en kwaliteitsproblemen te voorkomen.
+
+### Teamproces verbeteren
+- Problemen sneller en directer bespreken wanneer samenwerking niet goed loopt.
+- Technische feedback duidelijker opvolgen.
+- Taken beter verdelen op basis van sterktes binnen het team.
+- Meer gezamenlijke controles doen op gameplay, visuals en implementatie.
+
+---
+
+## 📌 Algemene conclusie
+
+Het team werkte goed samen en de sfeer was positief, behulpzaam en betrokken. Vooral de snelle hulp, open communicatie en gezamenlijke inzet werden gewaardeerd.
+
+De grootste verbeterpunten liggen bij:
+- Strakkere communicatie
+- Regelmatiger testen
+- Betere planning
+- Eerder polishen van bestaande onderdelen in plaats van steeds nieuwe content toevoegen
+
+</details>
+
+### Sprint 3
+<details>
+ <summary>Klik hier om context te lezen van de Derde sprint</summary>
+ komt binnenkort
+</details>
