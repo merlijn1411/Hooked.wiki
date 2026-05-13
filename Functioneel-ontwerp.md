@@ -437,7 +437,8 @@ BubbelStreamTimer --> BubbelStreamSpawner : calls spawn
 BubbelStreamSpawner --> BubbelStream : instantiates
 BubbelStream --> Rigidbody2D : applies upward force
 ```
-**Functioneel Ontwerp – Hook Fix**
+## Functioneel Ontwerp – Hook Fix
+
 De Hook Fix is gemaakt op basis van feedback die is ontvangen tijdens de playtest. Uit de feedback bleek dat de hooks voorspelbaar aanvoelden. Daarom zijn de hooks aangepast zodat ze meer variatie hebben in snelheid, timing en het aantal hooks dat tegelijk kan verschijnen.
 Door deze aanpassingen wordt de gameplay minder voorspelbaar en uitdagender voor de spelers. Spelers moeten beter opletten en sneller reageren op de hooks die verschijnen.
 
