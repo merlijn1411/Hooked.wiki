@@ -437,4 +437,79 @@ BubbelStreamTimer --> BubbelStreamSpawner : calls spawn
 BubbelStreamSpawner --> BubbelStream : instantiates
 BubbelStream --> Rigidbody2D : applies upward force
 ```
+**Functioneel Ontwerp – Hook Fix**
+De Hook Fix is gemaakt op basis van feedback die is ontvangen tijdens de playtest. Uit de feedback bleek dat de hooks voorspelbaar aanvoelden. Daarom zijn de hooks aangepast zodat ze meer variatie hebben in snelheid, timing en het aantal hooks dat tegelijk kan verschijnen.
+Door deze aanpassingen wordt de gameplay minder voorspelbaar en uitdagender voor de spelers. Spelers moeten beter opletten en sneller reageren op de hooks die verschijnen.
+
+Daarnaast is het systeem voor developers overzichtelijker gemaakt door de functionaliteit op te splitsen in meerdere scripts. Hierdoor is het systeem makkelijker te onderhouden en later uit te breiden.
+
+classDiagram
+class SpawnHook {
+    - GameObject[] startingPoints
+    - GameObject hook
+    - Start()
+}
+
+class HookLine {
+    - GameObject linePrefab
+    - Transform hookTop
+    - Transform lineStart
+    - GameObject _lineInstance
+    - Transform _lineTransform
+    - SpriteRenderer _lineRenderer
+    - float _lineWidth
+
+    - Start()
+    - Update()
+    + SetLineStart(Transform startPoint)
+    - UpdateLine()
+}
+
+class HookRandomizer {
+    - float minSpeed
+    - float maxSpeed
+    - float minY
+    - float maxY
+    - float warningDuration
+    - float horizontalRange
+    - float horizontalSpeedMin
+    - float horizontalSpeedMax
+    - float minRandomDropDelay
+    - float maxRandomDropDelay
+
+    - float _verticalSpeed
+    - float _verticalDirection
+    - Vector3 _startPos
+    - Vector3 _horizontalTarget
+    - float _horizontalSpeed
+    - bool _isWaiting
+    - bool _isDropping
+    - HookWarningIndecator _warning
+
+    - Start()
+    - Update()
+    - HookRandomFacing()
+    - Move()
+    - DropRoutine()
+    - ChooseNewHorizontalTarget()
+}
+
+class HookDropManager {
+    + Instance
+    + RequestDrop()
+    + DropFinished()
+}
+
+class HookWarningIndecator {
+    + RefreshIndicatorAt(float x)
+    + ShowWarning(float duration)
+}
+
+SpawnHook --> HookLine : sets line start
+SpawnHook --> HookRandomizer : instantiates hook
+HookLine --> SpriteRenderer : updates line
+HookRandomizer --> HookDropManager : requests drop
+HookRandomizer --> HookWarningIndecator : controls warning
+
+```
 
