@@ -119,3 +119,40 @@ Dit script regelt het gedrag van de bubbel stream:
 * Past een opwaartse kracht toe op de speler via de Rigidbody2D
 * Verwijdert zichzelf na een bepaalde tijd
 
+## Hook Fix
+
+De Hook Fix is gemaakt om de hooks minder voorspelbaar en uitdagender te maken. Op basis van feedback uit de playtest zijn de hooks aangepast zodat ze meer variatie hebben in snelheid, timing en het aantal hooks dat tegelijk kan vallen.
+
+Het systeem is opgesplitst in meerdere scripts zodat elk script een duidelijke taak heeft.
+
+### SpawnHook
+
+Het SpawnHook script maakt de hooks aan op de verschillende starting points. Wanneer een hook gespawned wordt, krijgt het bijbehorende HookLine script direct het juiste startpunt mee.
+
+### HookLine
+
+Het HookLine script beheert de visuele lijn van de hook. De lijn beweegt mee met de hook en past zichzelf automatisch aan op basis van de afstand tussen de hook en het startpunt.
+
+### HookRandomizer
+
+Het HookRandomizer script regelt de beweging van de hooks. Dit script bepaalt:
+
+De verticale snelheid
+De horizontale beweging
+De random delay voor een drop
+Wanneer een hook naar beneden valt
+
+Hierdoor voelen de hooks minder voorspelbaar aan.
+
+### HookDropManager
+
+Het HookDropManager script bepaalt hoeveel hooks tegelijk mogen vallen. Hierdoor kan de moeilijkheid van de gameplay beter gecontroleerd worden.
+
+### HookWarningIndecator
+
+Het HookWarningIndecator script toont een waarschuwing voordat een hook naar beneden valt, zodat spelers tijd hebben om te reageren.
+
+### Flexibiliteit
+
+De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
+
