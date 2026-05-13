@@ -443,6 +443,8 @@ Door deze aanpassingen wordt de gameplay minder voorspelbaar en uitdagender voor
 
 Daarnaast is het systeem voor developers overzichtelijker gemaakt door de functionaliteit op te splitsen in meerdere scripts. Hierdoor is het systeem makkelijker te onderhouden en later uit te breiden.
 
+```mermaid
+
 classDiagram
 class SpawnHook {
     - GameObject[] startingPoints
