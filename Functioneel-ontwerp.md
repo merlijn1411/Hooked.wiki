@@ -554,3 +554,58 @@ SoundManager --> AudioClip : plays clip
 SoundManager --> Transform : uses position
 
 ```
+
+## Save System
+Het save system slaat belangrijke data op die we gebruiken te bepalen wie welk character is en hoeveel levels je hebt ontgrendeld. 
+
+Eerst als je de Lobby bent ingegaan slaat die het automatisch op. Wat die precies opslaat per player is de ID op en de index. Vervolgens als iedereen is aangesloten en er klaar voor zijn gaan ze het level starten. Eerst gaat de PlayerLoader script checken hoeveel player er mee doen via het FileManager script. 
+
+Als eerste checkt die hoeveel ermee doen geeft die het door aan de PlayerManager. Als tweede gaat die iedere speler zijn eigen character geven dat die aanroept in het CharacterDataBase. tegelijkertijd geeft die iedere instantiated player een eigen id mee van de FileManager zodat de als je beweegt die precies weet wie welke character is. Dan start het spel en kan iedereen spelen. 
+
+Als laatste als je het level hebt gewonnen dan ga je terug naar het hoofdmenu tegelijkertijd geeft die een seintje dat die het volgende level moet gaan unlocken en oplsaan. Dan kom je terug in het menu en kan je het volgende level starten. 
+
+```mermaid
+
+classDiagram
+
+class GameFile{
+   + int UnlockedLevel;
+   + List<ExternalFiles> PlayerInfo
+   - Dictionary<string, ExternalVariabels> dict 
+   
+   + BuildDictionary()
+   + AddPlayer(string id, ExternalVariables playerCharacter)
+   + DeleteAllPlayers()
+   + AddUnlockedLevels(int unlockedLevels)
+}
+
+class FileManager{
+   - GmaeFIle saveGameFile
+   - bool isLobby
+
+   + WritePlayer(int key, ExternalVariables playerCharacter)
+   + RemoveAllPlayer()
+   + WriteUnlockedLevels(int level)
+   + static SaveToJson(GameFile gameFile)
+}
+
+class CharacterDatabase{
+   - private List<Gameobject> characters
+
+   + Gameobject GetByIndex(int index)
+}
+
+class PlayerLoader{
+   - PlayerManager playerManager
+   - GameFile _saveGameFile
+   
+   - Start()
+   - LoadPlayers()
+}
+
+GameFile--> FileManager: Opslaan naar data.json.
+FileManager--> PlayerLoader : Geeft aan hoeveel players die moet spawne.
+PlayerLoader--> PlayerManager : Geeft door om players in te laden.
+PlayerManager--> CharacterDatabase : pakt de index van iedere speler en pakt de juist character ervoor.
+WinEvenet--> FileManager: update hoeveel levels je hebt unlocked. 
+```
