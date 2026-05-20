@@ -463,6 +463,315 @@ Developer:
 * Davey: Vandaag heb ik aan de lobby, nu als je in joined spawned een vis in (dat ben jij). Als je op een knop klikt en ready gaat word je highlighted.  
 * Delysha: gewerkt aan hook snap ga er in het weekend verder op in
 * Luuk:Ziek
+
+Stand up 20–04-2026
+
+Artists: 
+* Jaden: Vandaag ga ik muziek opzoeken voor de game, Muziekjes en sounds.
+* Vincent: Vandaag ga ik verder aan de achtergrond en afronden
+* Minoe: Vandaag de transistion screen maken.
+* Tirza: Vandaag ga ik mogelijke animaties voor de achtergrond in de levels.
+
+Developer:
+* Merlijn: Vorige keer heb ik aan de physiccs zak gewerkt die is nu af en merged met develop. Vandaag ga ik delysha helpen met de snap mechanic en de save system. ik heb daveys hulp nodig van wat we moeten save. 
+* Davey: Vorige keer heb aan de lobby select alleen heb ik niet alles gesaved dus moet dat opnieuw derin zetten. Dat ga ik dus nu doen en nog kijken of ik aan de pauze scherm zitten en connecten met draad.  
+* Delysha: studenten raad (afwezig)
+* Luuk: vorig keer heb ik geprobeerd de snoekbaars bugs te fixen bijna iedere zijn gefixed alleen nog de particle flip werkt nog niet daar wil ik vandaag aan de slag mee en dan is het klaar. en miss iets zoals de bubble stream doen ofzo. 
+
+Stand Down20–04-2026
+
+Artists: 
+* Jaden:Vandaag heb ik lobby muziek, button sound effect.
+* Vincent:Achtergrond gefinalized van level 3 en documentatie gedaan
+* Minoe: bubble scene transistion animatie gemaakt afgerond
+* Tirza: Vandaag heb ik een begin gemaakt aan de animaties voor achtergrond van het eerste level, een documentatie rechtgetrokken en gewerkt aan de level iconen van level 2 en 3. 
+
+Developer:
+* Merlijn:  Vandaag heb ik de snap mechanic afgemaakt en gemerged met develop die ook nog eens reusable is voor andere opstakels. ik heb een bug gefixed van dat je niet meer uit de zak kan ontsnappen en heb een begin gemaakt aan de save system. 
+* Davey:  Vandaag heb ik de lobby select afgemaakt inplaats van blokjes join je als jou vis. Als je op b klikt dan wordt gehighlight en dat betekent dat je ready bent. 
+* Delysha: 
+* Luuk: Vandaag heb ik de snoekbaars afgemaakt, ik ben bezig geweest met de bubble stream die is bijna af. heb veel pull request nagekeken en stuk of 4 en levels klaarzetten. 
+
+Stand up 22-04-2026
+
+Artists: 
+* Jaden: afwezig
+* Vincent: afwezig
+* Minoe: vandaag werken aan de scene transitie animatie.
+* Tirza: Vandaag ga ik werken aan de level iconen en de animatie voor de level achtergronden.
+
+Developer:
+* Merlijn:vorige keer aan de snap mechanic gewerkt en aan de obstakels en een paar bugs gefixt en verder gegaan aan de save system waar ik vandaag verder mee ga en waarschijnlijk davey’s hulp bij nodig heb
+* Davey: ik ga aan het pauze scherm werken
+* Delysha: begin maken aan de speer
+* Luuk: build stream en bezig met de levels klaar zetten voor de presentatie en meer player tests doen
+
+Stand Down 22-04-2026
+
+Artists: 
+* Jaden: Afwezig
+* Vincent: Vandaag heb ik twee mockups gemaakt, werk in de presentatie gezet, de haken aangepast voor unity. 
+* Minoe: De lose en win screen afgerond, transition screen aan gewerkt en assets in unity gezet.
+* Tirza: Vandaag gewerkt aan de level iconen en in unity gezet. Gewerkt aan de animatie voor de level 1 achtergrond en gewerkt aan een clip maken voor met alle main geanimeerde vissen naast elkaar.
+
+Developer:
+* Merlijn: aan de save system gewerkt alleen werkt die nog niet goed morgen daar weer aan verder
+* Davey: pull request nagekeken en aan de ui pauze scherm gewerkt
+* Delysha: er voor gezorgt dat de speers zijn geïmplementeerd en werken in de game morgen merch request aan maken
+* Luuk: bezig geweest met de bubble stream die werkt en verder aan level 1 2 3 gezeten en veel documentatie
+
+Stand up 23-04-2026
+
+Artists: 
+* Jaden: Buttons zijn in unity gezet vandaag helpen polishen van presentatie en assets. 
+* Vincent: Gister ben ik begonnen aan de presentatie, mockups gemaakt voor de presentatie en de haak ge seperate voor in unity. Vandaag 
+* Minoe: Gister ben ik bezig geweest met de transistion, vandaag de transition screen afronden en helpen met de user test en presentatie.
+* Tirza: Gister gewerkt aan level icoon  
+
+Developer: 
+* Merlijn: Vorige keer heb ik aan de save system gewerkt. Vandaag wil ik daar aan veder zodat iedere player zn eigen opgeslagen ID, character model, index en levels kunnen unlocken. en ik wil bezig zijn aan de scenetransition. 
+* Davey: Vorige keer heb ik aan de lobby (als het goed is) en het pauze scherm. Vandaag ga ik aan de zak werken physic shader maken. 
+* Delysha: naar walibi met heel SD
+* Luuk: vorige keer heb ik gewerkt aan de bubbke stream en twee levels klaarmaken. vandaag wil ik dat die levels zijn gemerged, helpen aan voorbereiden presentatie plus usertest doen.
+
+Stand down 23-04-2026
+
+Artists: 
+* Jaden: Vandaag heb ik schetsen gemaakt voor eventuele posters, geholpen met de presentatie, forward en backward button voor win en lose screen. 
+* Vincent: vandaag gewerkt aan de presentatie, mockups erin gezet, play test en feedback besproken met elkaar
+* Minoe: Vandaag bijna het transition screen af gemaakt, helpen met de play test.
+* Tirza: 
+
+Developer:
+* Merlijn: Vandaag ben ik veder gegaan aan de save system, alles werkt bijna het saved nu de data die gesaved moet worden. 
+* Davey: Ik heb aan de pauze scherm dus, nu hebben we dat we op ‘y’ kunnen klikken en dan een pauze scherm krijgen alleen nog dat je terug in de game kan komen, heb pull request nagekken. 
+* Delysha: naar walibi met heel SD
+* Luuk: Gewerkt aan de level setups branch gemaakt, heb me voorbereid de user test en dat gelijk ook gedaan, ik heb aan de presentaties gewerkt en aan de demo. 
+
+Stand up 24-4-2026
+
+Artists: 
+* Jaden: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visuals
+* Vincent: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual
+* Minoe: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual
+* Tirza: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual, documentatie gedaan
+
+Developer:
+* Merlijn: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual, documentatie gedaan 
+* Davey: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual, documentatie gedaan
+* Delysha: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual, documentatie gedaan
+* Luuk: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visual, documentatie gedaan
+
+
+
+Stand Down 24-4-2026
+
+Artists: 
+* Jaden: aan de presentatie gezeten, Sprint review gehad, gezamenlijk gepland, met de klant overlegd over gameplay en visuals
+* Vincent: 
+* Minoe: 
+* Tirza: documentatie 
+
+Developer:
+* Merlijn: Documentatie en usertest gedaan met klant
+* Davey: documentatie gedaan
+* Delysha: Documentatie en usertest gedaan met klant
+* Luuk: Documentatie en usertest gedaan met klant
+
+Stand Up 6-5-2026
+Artists:
+* Jaden: Vandaag werken aan de personalia, vooral bespreken wat gedaan moet worden aankomende sprint. 
+* Vincent: Vandaag al gewerkt aan personalia en documentatie, en ga vandaag beginnen aan de achtergrond
+* Minoe: Vandaag ga ik aan documentatie, personalia en achtergrond animatie
+* Tirza: vandaag aan de debriefing en personalia, aan animatie van de achtergrond en de vissen in de lobby/menu aanpassen naar een grijzere kleur.
+
+Developer:
+* Merlijn: Vorige keer heb ik aan documentatie gezeten en een usertest gedaan met de klant. Vandaag gaan we een nieuwe sprint starten en werken aan de zak massa werken en de scene transition.  
+* Davey: vorige keer met de klant geten en presentatie vandaag documentatie schrijven en user stories 
+* Delysha: vorige keer ziek en deze keer aan de documentatie werken en met de speer afronden daarnaast ook werken aan nederlands want heb nederlands examen
+* Luuk: vorige keer gedocumenteert en presentatie en aan de read me gewerkt deze keer bezig met de sprint en user stories schrijven
+
+Stand down 6-5-2026
+
+Artists:
+* Jaden: Vandaag heb ik de lobby/menu guide buttons gemaakt.
+* Vincent: Vandaag aan de haak begonnen.
+* Minoe: Vandaag achtergrond animatie voor level 3 begonnen en gewerkt aan de persona
+* Tirza: Vandaag persona gemaakt, de vissen voor de menu/lobby aangepast naar een grijzere kleur en veel besproken over de planning en over hoe de ‘bait’ asset gaat werken.
+
+Developer:
+* Merlijn: vandaag in unity gewerkt met de zak massa alleen gaat het er nogsteeds doorheen en alles in git hub gefixt
+* Davey: aan user stories gewerkt en punten gegeven
+* Delysha: nederlands examen gehad
+* Luuk: aan de user stories gezet en documentatie
+
+Stand Up 7-5-2026
+
+Artists:
+* Jaden: Gister heb ik die guide tekst gemaakt voor menu/lobby en vandaag ga ik kijken naar het startscherm, zien wat ik daar kan animeren.
+* Vincent: afwezig
+* Minoe: afwezig (bij lars)
+* Tirza: Gister hebben wij gezamenlijk de persona gemaakt, veel besproken over wat wij gaan doen de aankomende sprint en heb IK de greyed out vissen gemaakt voor de menu/lobby, vandaag ga ik die vissen pushen, de debriefing schrijven en een begin maken aan de animatie van de achtergrond. 
+
+Developer:
+* Merlijn: vorige keer heb ik aan de documentatie gezeten in de wiki (niet opgeslagen.) en aan de zak massa. vandaag ga ik dus veder aan de docs van de wiki (al bijna weer klaar) en dan aan de zak massa en aan de scenetransition. 
+* Davey: vorige keer gewerkt aan de userstories, Vandaag ga ik eerst het pauze scherm afmaken, dan ga ik daarna aan de hover highlight dan de de nieuwe ready knoppen derin zetten en dan ga ik werken aan de kabel derin doen. 
+* Delysha: Gister heb ik aan de speer gewerkt. Vandaag ga ik een pull request er van maken en dan ga ik de sounds werken.  
+* Luuk: Ziek
+
+Stand down 7-5-2026
+
+Artists:
+* Jaden: Vandaag ben ik gestart aan de start scherm animatie en heb daarna een animatie gemaakt voor de plastic zak in unity.
+* Vincent: vandaag heb ik de level 2 achtergrond gemaakt en afgerond en documentatie gedaan.
+* Minoe: Vandaag ben ik begonnen aan de level 3 achtergrond animatie en afgerond en gewerkt aan de speer asset.
+* Tirza: vandaag ben ik begonnen met het maken van de debriefing, heb ik de ‘unready’ vissen gepushed en heb ik de achtergrond animatie van level 1 gemaakt en afgerond, morgen zal ik hem editen en in unity zetten.
+
+Developer:
+* Merlijn: vandaag aan de docs gewerkt en daar berichten over gestuurd en in de middag aan de zak animatie zitten werken maar werkt nog niet goed hij gat de verkeerde kant op 
+* Davey: vandaag om er voor te zorgen dat de game met draad werkt maar dat kan niet alleen als je een website er van maakt maar dan werkt het alleen via android en niet via apple dus dat is een probleem ga daart morgen verder 
+* Delysha: een begin gemaakt aan de sounds en aan de speer gezeten waar ik morgen mee verder ga.
+* Luuk:
+
+Stand Up 08-05-2026
+
+Artists:
+* Jaden: gister de plastic zak animatie gemaakt en vandaag ga ik er aan verder.
+* Vincent: afwezig
+* Minoe: Vandaag heb ik de achtergrond animatie gestuurd en de speer, laptop doet het niet maar zal tekenen op de ipad. 
+* Tirza: Vandaag ga ik alle achtergronden in unity zetten en werken aan documentatie.
+Developer:
+* Merlijn: Vorige keer heb ik aan de docs gewerkt en daar berichten over gestuurd in de middag  en aan de zak animatie. Vandaag ga ik de animatie afronden en dan beginnen aan de zak massa en als er tijd over is aan de scenetransition. geen hulp nodig.
+* Davey: ziek
+* Delysha: afwezig
+* Luuk: vacinatie afspraak
+
+Stand down 08-05-2026
+Artists:
+* Jaden: Vandaag heb ik de zak animaties afgerond.
+* Vincent: vandaag heb ik gewerkt aan de haken en samen met minoe uitgekomen op de nieuwe design van de haak
+* Minoe: Vandaag heb ik geholpen met de haken en een design gemaakt.
+* Tirza: Vandaag heb ik de achtergronden in unity gezet, alle haken in unity gezet en gewerkt aan documentatie
+
+Developer:
+* Merlijn:Vandaag heb ik aan de zak animatie gewerkt, aan de zak mass gewerkt. het  is praktisch gezien af alleen nog worden getest, ook aan de docs weer gewerkt en een release gemaakt.  
+* Davey: ziek
+* Delysha: afwezig
+* Luuk: vacinatie afspraak
+
+Stand Up 11-5-2026
+Artists:
+* Jaden: ziek
+* Vincent: afwezig
+* Minoe: Speer er in zetten, en kijken wat nog meer moeten, documentatie doen
+* Tirza: Alle achtergronden frame by frame erin zetten, achtergrond animatie maken in unity met behulp van Merlijn. Aan documentatie en zoeken wat nog meer toegevoegd kan worden aan de game, art wise
+
+Developer:
+* Merlijn: vorige keer aan de zak animatie gewerkt en de zak mass moet dat testen alleen nog aan de save system werken zodat ik dat kan testen en aan de scene transitions werken  
+* Davey: vorige keer ziek maar wel aan de ui en keuzescherm gewerkt en vandaag naar lobby kijken wat we ervan willen maken
+* Delysha: vorige keer aan de speer en vandaag daar aan verder en de sound system werken 
+* Luuk: vorige keer aan documentatie en de visual sheets en vandaag aan de haken werken 
+
+Stand down 11-5-2026
+
+Artists:
+* Jaden:ziek
+* Vincent:ziek
+* Minoe: Vandaag heb ik de speer aangepast door hem langer te maken, haken ook aangepast,  de tip van de haak apart ge exporteert. Nu bezig met de menu achtergrond.
+* Tirza: vandaag heb ik de achtergronden frame by frame in unity gezet, de animaties daar in gemaakt, de menu/lobby aangepast door een start knop toe te voegen en de guide tekst. Ben vandaag ook begonnen aan het maken voor een potentiele animatie voor het startscherm samen met Minoe en gewerkt aan documentatie.
+
+Developer:
+* Merlijn: werken aan de safe system en de nieuwe hooks geimplementeerd ook aan de background animaties gewerkt
+* Davey: pull requests gefixt met pauze scherm die zit er in .daarna bezig geweest met de lobby
+* Delysha: sounds gedaan bezig geweest met de speer dat die sneller gaat en meer schuin o
+* Luuk:bezig geweest met de haken dat ze meer random gaan 
+
+Stand Up 13-05-2026
+
+Artists:
+* Jaden: vandaag een art sheet template maken, stijl guide van de vissen. 
+* Vincent: Vandaag ga ik samen met Tirza met geluid en documenteren
+* Minoe: vandaag ga ik samen met Jaden de stijl guide documenteren, een animatie proberen te maken voor het start scherm en documentatie.
+* Tirza: Vandaag ga ik vooral aan documentatie en ook aan het opzoeken van geluid.
+
+Developer:
+* Merlijn: gister bezig met de file save system die werkt nu goed en dat je een andere vis kan zijn en vandaag fixen dat je levels moet unlocken.
+* Davey: vandaag aan de lobby en daarna engels examen en nog kijken of ik wat kan doen
+* Delysha: gisteren spear afgemaakt en vandaag verder met sounds en bait.
+* Luuk:vandaag bezig met de haken en ga om 1 uur naar de tandarts en werken in het weekend
+
+
+Stand down  13-05-2026
+
+Artists:
+* Jaden: Ik heb vandaag de template voor de artsheets gemaakt en de artsheets van de vissen gemaakt.
+* Vincent: Ik heb geluid opgezocht, level 1, level 3 en lobby muziek. 
+* Minoe: IK heb vandaag aan de styleguide gewerkt en eigen documentatie geschreven.
+* Tirza: Ik heb vandaag vooral aan het geluid gewerkt, heb een klik sound gevonden en een lijst gemaakt welk geluid allemaal in de game moet. Ook gewerkt aan persoonlijke documentatie.
+
+Developer:
+* Merlijn: vandaag aan de save system en aan de scene transistion en heel veel pull requests nagekeken
+* Davey: engels presentatie gedaan lobby afgemaakt en die doet het de issue met de server gevonden
+* Delysha: pull requests nagekeken spear afgerond en geimplementeerd in level 3 playertests gedaan
+* Luuk: tandarts
+
+Stand Up 18-5-2026
+
+Artists:
+* Jaden: Vandaag ga ik aan documentatie en vandaag afronden
+* Vincent: Ik ga vandaag werken aan artsheets maken voor mezelf. 
+* Minoe: Documentatie van mezelf, scene transition helpen en bait toevoegen in unity.
+* Tirza: Vandaag ga ik ook art sheets maken voor mijzelf en helpen met geluid, de juiste stukken knippen bijvoorbeeld.
+
+Developer:
+* Merlijn: vorige keer aan de scene transistion en savesystem dat beide werkt alleen de bubbles wilt die naarvore en de savesytem fixen
+* Davey: eerst aan de server voor de lagg en daarna kijken wat er nog open
+* Delysha: zorgen dat de spear damage doet tegenover de player en zorgen voor bait
+* Luuk: sounds implementeren in de game en een playtest doen 
+
+18-05-2026 Stand down 
+
+Artists:
+* Jaden: Vandaag heb ik aan documentatie gewerkt.
+* Vincent: Vandaag verder aan vooral mijn art sheets.
+* Minoe: Vandaag heb ik art sheets gemaakt.
+* Tirza: Vandaag heb ik een paar extra geluidjes opgezocht en voor de rest alleen gewerkt aan art sheets.
+
+Developer:
+* Merlijn: vandaag gefixt dat de save system werkt alleen de bug is nog niet gefixt en pull request
+* Davey: aan de server bezig geweest met de lag fixen en een hotfix aan de lobby met de knoppen fixen.
+* Delysha: Vandaag aan de speer gewerkt dat die health eraf haalt en bezig geweest aan de bait.
+* Luuk: vandaag bezig geweest aan de sounds en zorgen dat het woensdag klaar is
+
+Stand Up 20-05-2026
+
+Artists:
+* Jaden: Vandaag verder aan documentatie en art sheets.
+* Vincent: (reken les)
+* Minoe:  vandaag aan documentatie en art sheets.
+* Tirza: Vandaag aan documentatie en art sheets.
+
+Developer:
+* Merlijn:  vorige keer aan de save system en besluit gemaakt om alles opnieuw te maken waardoor het nu werkt en wat je nu moet fixen is dat die de data van iedere speler verwijderd
+* Davey:  ik vandaag eerst de server lag fixen daarna ga ik aan de zak dat die de cooldown heeft en de mesh aan kan passen zodat de game iets sneller voelt
+* Delysha: vandaag de bait afmaken en 3 playtests doen.
+* Luuk: vandaag de sounds in de game afmaken 
+
+Stand down 20-05-2026
+
+Artists:
+* Jaden: Vandaag al eigen documentatie gedaan
+* Vincent: Vandaag alle artsheets afgerond en documentatie.
+* Minoe: Vandaag heb ik gewerkt aan documentatie en artsheets.
+* Tirza: Vandaag heb ik gewerkt aan artsheets en documentatie.
+
+Developer:
+* Merlijn: de save system werkt je bent nu een aparte vis je kan nu ook levels unlocken en je kan inspawnenen en daarvoor een pull request aangemaakt
+* Davey: server lag proberen te fixen en daarna aan de buffer dat je een cooldown hit hebt op de zak en zo verder aan de zak mass
+* Delysha: ik heb vandaag 3 playtests gedaan en de bait afgemaakt en die toegevoegd in de game daarnaast ook sound pull request nagekeken
+* Luuk: vandaag de sounds afgemaakt en een playtest gedaan en daarnaast delysha haar pull request nagekeken
+
+
 </details>
 
 
