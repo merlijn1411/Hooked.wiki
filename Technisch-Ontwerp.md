@@ -156,7 +156,7 @@ Het HookWarningIndecator script toont een waarschuwing voordat een hook naar ben
 
 De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
 
-**Technisch Ontwerp Sound Manager **
+## Technisch Ontwerp Sound Manager
 
 De Sound Manager is verantwoordelijk voor het afspelen van geluidseffecten in de game. Het systeem maakt gebruik van een centrale manager, zodat andere scripts makkelijk geluiden kunnen afspelen wanneer er een bepaalde gameplay actie gebeurt.
 De Sound Manager gebruikt een AudioSource prefab als basis voor geluidseffecten. Wanneer er een geluid afgespeeld moet worden, wordt deze AudioSource geïnstantieerd op de positie van het object dat het geluid veroorzaakt.
