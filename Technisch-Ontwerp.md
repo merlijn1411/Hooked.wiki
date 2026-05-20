@@ -122,51 +122,45 @@ Dit script regelt het gedrag van de bubbel stream:
 ## Hook Fix
 
 De Hook Fix is gemaakt om de hooks minder voorspelbaar en uitdagender te maken. Op basis van feedback uit de playtest zijn de hooks aangepast zodat ze meer variatie hebben in snelheid, timing en het aantal hooks dat tegelijk kan vallen.
-
 Het systeem is opgesplitst in meerdere scripts zodat elk script een duidelijke taak heeft.
 
-### SpawnHook
+SpawnHook
+* Het SpawnHook script maakt de hooks aan op de verschillende starting points. Wanneer een hook gespawned wordt, krijgt het bijbehorende HookLine script direct het juiste startpunt mee.
 
-Het SpawnHook script maakt de hooks aan op de verschillende starting points. Wanneer een hook gespawned wordt, krijgt het bijbehorende HookLine script direct het juiste startpunt mee.
+HookLine
+* Het HookLine script beheert de visuele lijn van de hook. De lijn beweegt mee met de hook en past zichzelf automatisch aan op basis van de afstand tussen de hook en het startpunt.
 
-### HookLine
-
-Het HookLine script beheert de visuele lijn van de hook. De lijn beweegt mee met de hook en past zichzelf automatisch aan op basis van de afstand tussen de hook en het startpunt.
-
-### HookRandomizer
-
-Het HookRandomizer script regelt de beweging van de hooks. Dit script bepaalt:
-
-De verticale snelheid
-De horizontale beweging
-De random delay voor een drop
-Wanneer een hook naar beneden valt
+HookRandomizer
+* Het HookRandomizer script regelt de beweging van de hooks. Dit script bepaalt:
+* De verticale snelheid
+* De horizontale beweging
+* De random delay voor een drop
+* Wanneer een hook naar beneden valt
 
 Hierdoor voelen de hooks minder voorspelbaar aan.
 
-### HookDropManager
+HookDropManager
+* Het HookDropManager script bepaalt hoeveel hooks tegelijk mogen vallen. Hierdoor kan de moeilijkheid van de gameplay beter gecontroleerd worden.
 
-Het HookDropManager script bepaalt hoeveel hooks tegelijk mogen vallen. Hierdoor kan de moeilijkheid van de gameplay beter gecontroleerd worden.
+HookWarningIndecator
+* Het HookWarningIndecator script toont een waarschuwing voordat een hook naar beneden valt, zodat spelers tijd hebben om te reageren.
 
-### HookWarningIndecator
-
-Het HookWarningIndecator script toont een waarschuwing voordat een hook naar beneden valt, zodat spelers tijd hebben om te reageren.
-
-### Flexibiliteit
-
-De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
+Flexibiliteit
+* De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
 
 ## Technisch Ontwerp Sound Manager
 
 De Sound Manager is verantwoordelijk voor het afspelen van geluidseffecten in de game. Het systeem maakt gebruik van een centrale manager, zodat andere scripts makkelijk geluiden kunnen afspelen wanneer er een bepaalde gameplay actie gebeurt.
 De Sound Manager gebruikt een AudioSource prefab als basis voor geluidseffecten. Wanneer er een geluid afgespeeld moet worden, wordt deze AudioSource geïnstantieerd op de positie van het object dat het geluid veroorzaakt.
 Daarna wordt de juiste AudioClip ingesteld, het volume aangepast en het geluid afgespeeld. Wanneer de clip klaar is, wordt het tijdelijke audio-object automatisch verwijderd.
-### Werking
+
+Werking
 * Een script roept PlaySoundFXClip() aan.
 * De Sound Manager maakt een tijdelijke AudioSource aan.
 * De juiste AudioClip en volume worden ingesteld.
 * Het geluid wordt afgespeeld.
 * Na afloop van de clip wordt het audio-object verwijderd.
-### Flexibiliteit
+
+Flexibiliteit
 Door dit systeem kunnen geluiden makkelijk worden toegevoegd aan verschillende objecten en events, zonder dat elk object een eigen volledige audio-opzet nodig heeft.
 
