@@ -162,5 +162,6 @@ Werking
 * Na afloop van de clip wordt het audio-object verwijderd.
 
 Flexibiliteit
+
 Door dit systeem kunnen geluiden makkelijk worden toegevoegd aan verschillende objecten en events, zonder dat elk object een eigen volledige audio-opzet nodig heeft.
 
