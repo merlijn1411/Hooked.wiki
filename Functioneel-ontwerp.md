@@ -437,7 +437,7 @@ BubbelStreamTimer --> BubbelStreamSpawner : calls spawn
 BubbelStreamSpawner --> BubbelStream : instantiates
 BubbelStream --> Rigidbody2D : applies upward force
 ```
-## Functioneel Ontwerp – Hook Fix
+## Functioneel Ontwerp Hook Fix
 
 De Hook Fix is gemaakt op basis van feedback die is ontvangen tijdens de playtest. Uit de feedback bleek dat de hooks voorspelbaar aanvoelden. Daarom zijn de hooks aangepast zodat ze meer variatie hebben in snelheid, timing en het aantal hooks dat tegelijk kan verschijnen.
 Door deze aanpassingen wordt de gameplay minder voorspelbaar en uitdagender voor de spelers. Spelers moeten beter opletten en sneller reageren op de hooks die verschijnen.
@@ -517,6 +517,7 @@ HookRandomizer --> HookWarningIndecator : controls warning
 ```
 
 **Functioneel Ontwerp Sound Design**
+
 Het Adding Sounds-systeem voegt verschillende geluiden toe aan de game om meer feedback te geven aan de speler. Het systeem maakt gebruik van een sound manager die ervoor zorgt dat geluiden eenvoudig afgespeeld kunnen worden op de juiste momenten.
 Daarnaast is er achtergrondmuziek toegevoegd aan de levels zodat de game levendiger en sfeervoller aanvoelt tijdens het spelen.
 Verschillende gameplay elementen hebben nu hun eigen geluiden, zoals:
