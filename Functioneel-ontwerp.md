@@ -516,3 +516,40 @@ HookRandomizer --> HookWarningIndecator : controls warning
 
 ```
 
+**Functioneel Ontwerp Sound Design**
+Het Adding Sounds-systeem voegt verschillende geluiden toe aan de game om meer feedback te geven aan de speler. Het systeem maakt gebruik van een sound manager die ervoor zorgt dat geluiden eenvoudig afgespeeld kunnen worden op de juiste momenten.
+Daarnaast is er achtergrondmuziek toegevoegd aan de levels zodat de game levendiger en sfeervoller aanvoelt tijdens het spelen.
+Verschillende gameplay elementen hebben nu hun eigen geluiden, zoals:
+* Buttons
+* Hooks
+* Bubbelstream
+* Speer
+* Snoekbaars
+* Win en lose momenten
+Door deze geluiden krijgt de speler meer feedback tijdens gameplay en voelt de game duidelijker en dynamischer aan.
+
+```mermaid
+
+classDiagram
+class SoundManager {
+    + Instance
+    - AudioSource soundFXObject
+
+    - Awake()
+    + PlaySoundFXClip(AudioClip audioClip, Transform spawnTransform, float volume)
+}
+
+class AudioSource {
+    + clip
+    + volume
+    + Play()
+}
+
+class AudioClip
+class Transform
+
+SoundManager --> AudioSource : instantiates
+SoundManager --> AudioClip : plays clip
+SoundManager --> Transform : uses position
+
+```
