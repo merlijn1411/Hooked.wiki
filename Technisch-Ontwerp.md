@@ -1,62 +1,6 @@
 Je technisch design bestaat uit beschrijvende teksten en ondersteunende images, schetsen of (UML)diagrammen waarmee je de verschillende technische oplossingen uitlegt. Denk aan hoe je bijvoorbeeld zorgt dat je online multiplayer kunt spelen. Of welke wiskundige oplossing of algoritmes je gaat gebruiken voor complexe mechanics. Denk ook aan een releaseplan voor de klant (Hoe moet de klant straks de game uitrollen?)
 
-## Day Night Cycle System:
-
-De Day and Night Cycle maakt gebruik van een scrollbar waarvan de waarde geleidelijk verandert op basis van tijd. Hierdoor kan de duur van een level visueel worden weergegeven. De totale tijdsduur van de cyclus is eenvoudig aan te passen via een variabele in het script.
-Naast de voortgang van de scrollbar verandert ook de kleur van de balk gedurende de cyclus. Aan het begin van de dag heeft de balk een gele kleur, die langzaam overgaat naar blauw naarmate de tijd verstrijkt. Dit gebeurt met behulp van een kleurtransitie.
-Op dit moment wordt hiervoor een eenvoudige placeholder-weergave gebruikt. In een latere fase kan deze visuele weergave worden vervangen door definitieve art, zonder dat de basisfunctionaliteit van het systeem aangepast hoeft te worden.
-
-## Health System:
-
-Het healthsysteem maakt gebruik van drie UI-images die de levens van de speler voorstellen in de vorm van hartjes (art wordt later toegevoegd).
-De huidige hoeveelheid levens wordt bijgehouden in een variabele binnen het systeem. Wanneer de speler schade oploopt (momenteel getest via een input, zoals de spatiebalk), wordt deze waarde verminderd.
-Bij elke verandering van het aantal levens wordt de UI bijgewerkt, zodat de speler direct visuele feedback krijgt over de resterende levens.
-Daarnaast is er een basis opgezet voor een hit-effect met behulp van een particle system.
-
-## Win and Lose Condition System:
-
-De Win en Lose Condition bepaalt wanneer een level succesvol is afgerond of wanneer het opnieuw moet worden gestart.
-De winconditie wordt geactiveerd wanneer de spelers het einde van het level bereiken, bijvoorbeeld doordat de dagtimer volledig is afgelopen. Hiervoor wordt gebruikgemaakt van een event-systeem.
-De loseconditie wordt geactiveerd wanneer de spelers geen levens meer over hebben. Op dit moment wordt hiervoor een functie gebruikt die het level opnieuw start. Deze aanpak is bewust eenvoudig gehouden, zodat de basisfunctionaliteit eerst werkt. Later kan deze functie worden uitgebreid met bijvoorbeeld een lose-scherm.
-Zowel de win- als loseconditie zijn zo opgezet dat ze in een later stadium eenvoudig aangepast of uitgebreid kunnen worden.
-
-## Hook Touch Effect system:
-
-Het Hook Touch Effect is geïmplementeerd door middel van een koppeling tussen de haak (hook), de speler en het health systeem.
-Wanneer de speler in contact komt met een haak, wordt er via een collision-detectie een script aangeroepen. Dit script zorgt ervoor dat het particle effect wordt afgespeeld en dat het health systeem wordt geüpdatet.
-Het particle effect wordt aangeroepen vanuit een apart script dat verantwoordelijk is voor het afspelen van visuele feedback bij schade. Hierdoor is het effect losgekoppeld van de gameplay logica en kan het later eenvoudig aangepast of vervangen worden.
-De detectie van de hit gebeurt via de collider van de haak of speler. Zodra deze een interactie detecteert, wordt de damage logica uitgevoerd en het effect gestart.
-
-## Hook Randomizer system:
-
-Het Hook Randomizer systeem is geïmplementeerd door middel van een script dat direct gekoppeld is aan elke individuele haak in de scene. Dit script maakt gebruik van Unity’s Update loop en coroutines om zowel de continue beweging als de drop-logica te beheren.
-
-De verticale en horizontale beweging worden berekend op basis van random gegenereerde snelheden en richtingen. Deze waarden worden bij de start van het object ingesteld en periodiek opnieuw bepaald. De positie van de haak wordt per frame geüpdatet en gecontroleerd om te zorgen dat deze binnen de vastgestelde grenzen blijft.
-
-Wanneer de haak de bovenste positie bereikt, wordt er via een coroutine een drop-sequentie gestart. In deze sequentie wordt eerst een aanvraag gedaan bij het Hook Drop Manager systeem. Pas wanneer dit systeem toestemming geeft, gaat de haak verder met het uitvoeren van de drop.
-
-Na de drop wordt de haak weer naar boven gestuurd en wordt een nieuwe cooldown ingesteld. Deze cooldown wordt willekeurig bepaald binnen een vooraf ingestelde range, zodat de timing van meerdere haken niet synchroon loopt. De combinatie van Update-gebaseerde beweging en coroutine-gebaseerde acties zorgt voor een duidelijke scheiding tussen continue logica en sequentiële events.
-
-## Hook Warning Indicator system:
-
-Het Hook Warning Indicator systeem is geïmplementeerd als een losstaand component dat via een referentie wordt aangeroepen door de Hook Randomizer. Dit script maakt gebruik van coroutines om de timing van de visuele feedback te beheren.
-
-Wanneer de warning wordt gestart, instantieert het script een indicator prefab boven het scherm die overeenkomt met de X-positie van de haak. Deze indicator wordt opgeslagen in een referentie zodat deze tijdens runtime aangepast en verwijderd kan worden.
-
-Tijdens de actieve fase van de warning wordt de positie van de indicator continu geüpdatet om synchroon te blijven met de horizontale beweging van de haak. Na een vooraf ingestelde tijd wordt de indicator automatisch verwijderd via de coroutine.
-
-De duur van deze coroutine bepaalt direct wanneer de haak zal vallen, waardoor de visuele feedback en de gameplay timing aan elkaar gekoppeld zijn. Doordat het systeem volledig losstaat van de movement en drop logica, kan het eenvoudig aangepast worden zonder andere systemen te beïnvloeden.
-
-## Hook Drop Manager system:
-
-Het Hook Drop Manager systeem is geïmplementeerd als een singleton die fungeert als centrale controller voor alle drop-aanvragen van haken. Dit systeem maakt gebruik van een queue om binnenkomende requests te beheren en een coroutine om deze requests in batches te verwerken.
-
-Wanneer een haak wil droppen, roept deze een functie aan die zichzelf toevoegt aan de queue. Tegelijkertijd start of gebruikt het systeem een verwerkingsroutine die controleert hoeveel haken tegelijkertijd actief mogen zijn.
-
-De manager houdt een lijst bij van haken die toestemming hebben gekregen om te droppen en een teller van het aantal actieve drops. Op basis van deze teller wordt bepaald wanneer nieuwe haken uit de queue mogen worden gehaald. Dit gebeurt in batches, waarbij maximaal een vooraf ingesteld aantal haken tegelijk wordt toegestaan.
-
-Zodra een haak zijn drop heeft voltooid, roept deze een functie aan om dit te melden aan de manager. Hierdoor wordt de actieve teller verlaagd en kan de volgende groep haken worden verwerkt. Door gebruik te maken van een centrale queue en batch-verwerking wordt voorkomen dat meerdere haken tegelijk droppen en blijft de gameplay gecontroleerd en schaalbaar.
-
+# Framework
 
 ## Player Input Systeem
 
@@ -74,18 +18,42 @@ Wanneer de game zich in de gameplay bevindt, wordt de input doorgestuurd naar de
 
 Door gebruik te maken van deze structuur wordt de input losgekoppeld van specifieke gameplay logica. Dit maakt het systeem flexibel en uitbreidbaar, omdat dezelfde input op verschillende manieren geïnterpreteerd kan worden afhankelijk van de context van de game.
 
-## Main Menu System
-Het main menu en lobby menu zijn opgezet als basis voor de uiteindelijke UI, waarbij de functionaliteit al werkt.
-Het systeem bestaat uit twee hoofdonderdelen: het main menu en het lobby menu.
-In het Main menu heb je de titel van de game, een startknop die je brengt naar het lobby menu, een settingsknop (Doet nog niks in deze versie), een Quit-gameknop om de game mee af te sluiten.
 
-1. ## Lobby Menu
-* In het lobbymenu kunnen spelers een level selecteren en deelnemen aan een speelsessie.
-* Spelers kunnen kiezen uit 12 verschillende levels.
-* Een speler kan via een QR-code deelnemen aan de lobby.
-* Spelers die zijn aangesloten kunnen op een Ready knop drukken.
-* Wanneer alle spelers klaar zijn en er een level is geselecteerd, kan de game starten.
-* Er is een Back knop aanwezig waarmee de speler terug kan keren naar het main menu.
+# Mechanics
+
+## Health System:
+
+Het healthsysteem maakt gebruik van drie UI-images die de levens van de speler voorstellen in de vorm van hartjes (art wordt later toegevoegd).
+De huidige hoeveelheid levens wordt bijgehouden in een variabele binnen het systeem. Wanneer de speler schade oploopt (momenteel getest via een input, zoals de spatiebalk), wordt deze waarde verminderd.
+Bij elke verandering van het aantal levens wordt de UI bijgewerkt, zodat de speler direct visuele feedback krijgt over de resterende levens.
+Daarnaast is er een basis opgezet voor een hit-effect met behulp van een particle system.
+
+## Hook Drop Manager system:
+
+Het Hook Drop Manager systeem is geïmplementeerd als een singleton die fungeert als centrale controller voor alle drop-aanvragen van haken. Dit systeem maakt gebruik van een queue om binnenkomende requests te beheren en een coroutine om deze requests in batches te verwerken.
+
+Wanneer een haak wil droppen, roept deze een functie aan die zichzelf toevoegt aan de queue. Tegelijkertijd start of gebruikt het systeem een verwerkingsroutine die controleert hoeveel haken tegelijkertijd actief mogen zijn.
+
+De manager houdt een lijst bij van haken die toestemming hebben gekregen om te droppen en een teller van het aantal actieve drops. Op basis van deze teller wordt bepaald wanneer nieuwe haken uit de queue mogen worden gehaald. Dit gebeurt in batches, waarbij maximaal een vooraf ingesteld aantal haken tegelijk wordt toegestaan.
+
+Zodra een haak zijn drop heeft voltooid, roept deze een functie aan om dit te melden aan de manager. Hierdoor wordt de actieve teller verlaagd en kan de volgende groep haken worden verwerkt. Door gebruik te maken van een centrale queue en batch-verwerking wordt voorkomen dat meerdere haken tegelijk droppen en blijft de gameplay gecontroleerd en schaalbaar.
+
+## Hook Touch Effect system:
+
+Het Hook Touch Effect is geïmplementeerd door middel van een koppeling tussen de haak (hook), de speler en het health systeem.
+Wanneer de speler in contact komt met een haak, wordt er via een collision-detectie een script aangeroepen. Dit script zorgt ervoor dat het particle effect wordt afgespeeld en dat het health systeem wordt geüpdatet.
+Het particle effect wordt aangeroepen vanuit een apart script dat verantwoordelijk is voor het afspelen van visuele feedback bij schade. Hierdoor is het effect losgekoppeld van de gameplay logica en kan het later eenvoudig aangepast of vervangen worden.
+De detectie van de hit gebeurt via de collider van de haak of speler. Zodra deze een interactie detecteert, wordt de damage logica uitgevoerd en het effect gestart.
+
+## Hook Randomizer system:
+
+Het Hook Randomizer systeem is geïmplementeerd door middel van een script dat direct gekoppeld is aan elke individuele haak in de scene. Dit script maakt gebruik van Unity’s Update loop en coroutines om zowel de continue beweging als de drop-logica te beheren.
+
+De verticale en horizontale beweging worden berekend op basis van random gegenereerde snelheden en richtingen. Deze waarden worden bij de start van het object ingesteld en periodiek opnieuw bepaald. De positie van de haak wordt per frame geüpdatet en gecontroleerd om te zorgen dat deze binnen de vastgestelde grenzen blijft.
+
+Wanneer de haak de bovenste positie bereikt, wordt er via een coroutine een drop-sequentie gestart. In deze sequentie wordt eerst een aanvraag gedaan bij het Hook Drop Manager systeem. Pas wanneer dit systeem toestemming geeft, gaat de haak verder met het uitvoeren van de drop.
+
+Na de drop wordt de haak weer naar boven gestuurd en wordt een nieuwe cooldown ingesteld. Deze cooldown wordt willekeurig bepaald binnen een vooraf ingestelde range, zodat de timing van meerdere haken niet synchroon loopt. De combinatie van Update-gebaseerde beweging en coroutine-gebaseerde acties zorgt voor een duidelijke scheiding tussen continue logica en sequentiële events.
 
 ## Snoekbaars Systeem
 
@@ -148,7 +116,41 @@ HookWarningIndecator
 Flexibiliteit
 * De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
 
-## Technisch Ontwerp Sound Manager
+
+# UI
+
+## Main Menu System
+Het main menu en lobby menu zijn opgezet als basis voor de uiteindelijke UI, waarbij de functionaliteit al werkt.
+Het systeem bestaat uit twee hoofdonderdelen: het main menu en het lobby menu.
+In het Main menu heb je de titel van de game, een startknop die je brengt naar het lobby menu, een settingsknop (Doet nog niks in deze versie), een Quit-gameknop om de game mee af te sluiten.
+
+1. ## Lobby Menu
+* In het lobbymenu kunnen spelers een level selecteren en deelnemen aan een speelsessie.
+* Spelers kunnen kiezen uit 12 verschillende levels.
+* Een speler kan via een QR-code deelnemen aan de lobby.
+* Spelers die zijn aangesloten kunnen op een Ready knop drukken.
+* Wanneer alle spelers klaar zijn en er een level is geselecteerd, kan de game starten.
+* Er is een Back knop aanwezig waarmee de speler terug kan keren naar het main menu.
+
+## Hook Warning Indicator system:
+
+Het Hook Warning Indicator systeem is geïmplementeerd als een losstaand component dat via een referentie wordt aangeroepen door de Hook Randomizer. Dit script maakt gebruik van coroutines om de timing van de visuele feedback te beheren.
+
+Wanneer de warning wordt gestart, instantieert het script een indicator prefab boven het scherm die overeenkomt met de X-positie van de haak. Deze indicator wordt opgeslagen in een referentie zodat deze tijdens runtime aangepast en verwijderd kan worden.
+
+Tijdens de actieve fase van de warning wordt de positie van de indicator continu geüpdatet om synchroon te blijven met de horizontale beweging van de haak. Na een vooraf ingestelde tijd wordt de indicator automatisch verwijderd via de coroutine.
+
+De duur van deze coroutine bepaalt direct wanneer de haak zal vallen, waardoor de visuele feedback en de gameplay timing aan elkaar gekoppeld zijn. Doordat het systeem volledig losstaat van de movement en drop logica, kan het eenvoudig aangepast worden zonder andere systemen te beïnvloeden.
+
+## Day Night Cycle System:
+
+De Day and Night Cycle maakt gebruik van een scrollbar waarvan de waarde geleidelijk verandert op basis van tijd. Hierdoor kan de duur van een level visueel worden weergegeven. De totale tijdsduur van de cyclus is eenvoudig aan te passen via een variabele in het script.
+Naast de voortgang van de scrollbar verandert ook de kleur van de balk gedurende de cyclus. Aan het begin van de dag heeft de balk een gele kleur, die langzaam overgaat naar blauw naarmate de tijd verstrijkt. Dit gebeurt met behulp van een kleurtransitie.
+Op dit moment wordt hiervoor een eenvoudige placeholder-weergave gebruikt. In een latere fase kan deze visuele weergave worden vervangen door definitieve art, zonder dat de basisfunctionaliteit van het systeem aangepast hoeft te worden.
+
+# Audio
+
+## Sound Manager
 
 De Sound Manager is verantwoordelijk voor het afspelen van geluidseffecten in de game. Het systeem maakt gebruik van een centrale manager, zodat andere scripts makkelijk geluiden kunnen afspelen wanneer er een bepaalde gameplay actie gebeurt.
 De Sound Manager gebruikt een AudioSource prefab als basis voor geluidseffecten. Wanneer er een geluid afgespeeld moet worden, wordt deze AudioSource geïnstantieerd op de positie van het object dat het geluid veroorzaakt.
@@ -164,4 +166,15 @@ Werking
 Flexibiliteit
 
 Door dit systeem kunnen geluiden makkelijk worden toegevoegd aan verschillende objecten en events, zonder dat elk object een eigen volledige audio-opzet nodig heeft.
+
+# Event triggers 
+## Win and Lose Condition System:
+
+De Win en Lose Condition bepaalt wanneer een level succesvol is afgerond of wanneer het opnieuw moet worden gestart.
+De winconditie wordt geactiveerd wanneer de spelers het einde van het level bereiken, bijvoorbeeld doordat de dagtimer volledig is afgelopen. Hiervoor wordt gebruikgemaakt van een event-systeem.
+De loseconditie wordt geactiveerd wanneer de spelers geen levens meer over hebben. Op dit moment wordt hiervoor een functie gebruikt die het level opnieuw start. Deze aanpak is bewust eenvoudig gehouden, zodat de basisfunctionaliteit eerst werkt. Later kan deze functie worden uitgebreid met bijvoorbeeld een lose-scherm.
+Zowel de win- als loseconditie zijn zo opgezet dat ze in een later stadium eenvoudig aangepast of uitgebreid kunnen worden.
+
+
+
 
