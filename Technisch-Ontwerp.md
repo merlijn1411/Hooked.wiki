@@ -53,7 +53,8 @@ De verticale en horizontale beweging worden berekend op basis van random gegener
 
 Wanneer de haak de bovenste positie bereikt, wordt er via een coroutine een drop-sequentie gestart. In deze sequentie wordt eerst een aanvraag gedaan bij het Hook Drop Manager systeem. Pas wanneer dit systeem toestemming geeft, gaat de haak verder met het uitvoeren van de drop.
 
-Na de drop wordt de haak weer naar boven gestuurd en wordt een nieuwe cooldown ingesteld. Deze cooldown wordt willekeurig bepaald binnen een vooraf ingestelde range, zodat de timing van meerdere haken niet synchroon loopt. De combinatie van Update-gebaseerde beweging en coroutine-gebaseerde acties zorgt voor een duidelijke scheiding tussen continue logica en sequentiële events.
+Na de drop wordt de haak weer naar boven gestuurd en wordt een nieuwe cooldown ingesteld. Deze cooldown wordt willekeurig bepaald binnen een vooraf ingestelde range, zodat de timing van meerdere haken niet synchroon loopt. De combinatie van Update-gebaseerde beweging en coroutine-gebaseerde acties zorgt voor een duidelijke scheiding tussen continue logica en sequentiële events. 
+(er is een refinement geweest kijk Hook fix)
 
 ## Snoekbaars Systeem
 
