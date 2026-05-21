@@ -1,6 +1,6 @@
 # Functioneel ontwerp
 
-## Multiplayer / movement inpute
+## Multiplayer / movement input
 
 1. Overzicht van het systeem, de game bestaat uit drie onderdelen:
 
