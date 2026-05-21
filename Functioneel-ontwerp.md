@@ -312,6 +312,37 @@ HookTouchEffect --> PlayersHealth : deals damage
 HookTouchEffect --> ParticleSystem : spawns effect
 ```
 
+## Hook Randomizer:
+De Hook Randomizer regelt het gedrag en de beweging van de haken in het level. Elke haak beweegt zowel verticaal als horizontaal binnen ingestelde grenzen, waarbij snelheid en richting willekeurig worden bepaald. Hierdoor ontstaat er variatie in het patroon van de haken en blijft de gameplay onvoorspelbaar.
+
+Wanneer een haak de bovenkant bereikt, wacht deze eerst een korte periode voordat hij naar beneden beweegt. Tijdens deze wachttijd wordt een warning indicator getoond, zodat spelers kunnen anticiperen op het gevaar. Na het tonen van deze indicator beweegt de haak naar beneden en vormt zo een obstakel dat spelers moeten ontwijken.
+
+Daarnaast zorgt het systeem ervoor dat haken voldoende afstand van elkaar houden, zodat overlapping wordt voorkomen. Ook wordt er een cooldown toegepast tussen de bewegingen, waardoor haken niet constant op en neer bewegen. Dit draagt bij aan een gebalanceerde en eerlijke gameplay-ervaring.
+
+```mermaid
+
+flowchart TD
+    A[🎬 Start Hook] --> B[🎲 Random Speed & Direction]
+    B --> C[⬆️ Beweeg omhoog]
+    C --> D{🔝 Boven bereikt?}
+    
+    D -- ❌ Nee --> C
+    D -- ✅ Ja --> E[⏳ Start DropRoutine]
+
+    E --> F[📋 Wacht op Drop Manager]
+    F --> G[⚠️ Toon Warning Indicator]
+    G --> H[⏱️ Wacht tot indicator klaar is]
+    H --> I[⬇️ Start naar beneden bewegen]
+
+    I --> J{📍 Onder bereikt?}
+    J -- ❌ Nee --> I
+    J -- ✅ Ja --> K[📢 Notify Drop Manager]
+
+    K --> L[🔄 Reset cooldown]
+    L --> M[🎯 Kies nieuwe richting]
+    M --> C
+```
+
 
 
 ## Hook Fix
