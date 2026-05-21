@@ -518,7 +518,158 @@ BubbelStreamSpawner --> BubbelStream : instantiates
 BubbelStream --> Rigidbody2D : applies upward force
 ```
 
+## Spear Randomizer:
 
+
+De Spear Randomizer beheert het willekeurig spawnen en bewegen van speren binnen de game. Het systeem kiest telkens willekeurig tussen een linker-naar-rechts of rechter-naar-links aanvalspatroon.
+
+Elke speer doorloopt een vaste sequence van bewegingen:
+
+Spawn bovenaan
+Langzaam “peek” moment richting speler
+Terug omhoog
+Korte wachttijd
+Snelle aanval naar beneden
+Terug omhoog en verwijderen
+
+Door deze aanpak krijgt de speler eerst een waarschuwing voordat de echte aanval plaatsvindt. Dit verhoogt de leesbaarheid van de gameplay en voorkomt onverwachte of oneerlijke aanvallen.
+
+Het systeem gebruikt physics-based movement via een Rigidbody2D om soepele bewegingen te creëren.
+
+
+
+```mermaid
+classDiagram
+
+class SpearRandomizer {
+    - SpearData leftToRight
+    - SpearData rightToLeft
+
+    - float downSpeed
+    - float upSpeed
+
+    - float peekTime
+    - float waitTime
+    - float delayBetweenSpawns
+    - float startDelay
+
+    - AudioClip SpearSound
+
+    - float _speed
+    - GameObject _currentSpear
+    - Rigidbody2D _rigidbody
+
+    - void Start()
+
+    - IEnumerator RunLoop()
+    - IEnumerator HandleSpear(SpearData spearData)
+    - IEnumerator MoveTo(Vector2 targetPosition)
+
+    - void StopMovement()
+}
+
+class SpearData {
+    + GameObject Prefab
+    + Transform Top
+    + Transform BottomTarget
+    + float RotationZ
+}
+
+```
+```mermaid
+flowchart TD
+
+A[⏳ Start Delay] --> B[🎲 Kies random spear direction]
+
+B --> C[🗡️ Spawn Spear]
+
+C --> D[⬇️ Move naar Peek Position]
+
+D --> E[⏸️ Wacht Peek Time]
+
+E --> F[⬆️ Move terug omhoog]
+
+F --> G[⏸️ Wacht]
+
+G --> H[🔊 Play Attack Sound]
+
+H --> I[⚡ Fast Attack naar beneden]
+
+I --> J[⏸️ Wacht]
+
+J --> K[⬆️ Return omhoog]
+
+K --> L[🗑️ Destroy Spear]
+
+L --> M[🔁 Herhaal Loop]
+
+```
+
+## BaitSpawner: 
+
+De BaitSpawner is verantwoordelijk voor het periodiek spawnen van bait pickups in de gamewereld. Het systeem gebruikt een continue loop om op vaste tijdsintervallen nieuwe bait te genereren.
+
+Elke spawn krijgt een willekeurige X-positie binnen een vooraf bepaalde range. De Y-positie blijft vast. Na het spawnen wordt een referentie naar PlayersHealth doorgegeven zodat de bait de speler kan genezen bij interactie.
+
+```mermaid
+classDiagram
+
+class BaitSpawner {
+    - GameObject baitPrefab
+    - PlayersHealth playersHealth
+
+    - float spawnDelay
+    - float minX
+    - float maxX
+    - float spawnY
+
+    + void Start()
+    - IEnumerator SpawnRoutine()
+    - void SpawnBait()
+}
+
+class Bait {
+    - float fallSpeed
+    - float destroyY
+    - PlayersHealth _playersHealth
+
+    + void SetHealth(PlayersHealth health)
+    - void Update()
+    - void OnTriggerEnter2D(Collider2D other)
+}
+
+class PlayersHealth {
+    + void AddHeart()
+}
+
+BaitSpawner --> Bait : spawns
+BaitSpawner --> PlayersHealth : passes reference
+Bait --> PlayersHealth : heals player
+
+````
+
+## bait: 
+De Bait is een vallend pickup object dat de speler kan verzamelen om health te herstellen. Het object beweegt automatisch naar beneden en wordt verwijderd wanneer het buiten het speelveld valt of wanneer de speler het oppakt.
+
+Bij collision met de speler wordt de PlayersHealth geüpdatet en krijgt de speler een extra hart.
+
+```mermaid
+flowchart TD
+
+A[Spawned Bait] --> B[Move Down]
+
+B --> C{Below destroyY?}
+
+C -- Yes --> D[Destroy Bait]
+
+C -- No --> E{Hit Player?}
+
+E -- Yes --> F[AddHeart]
+F --> G[Destroy Bait]
+
+E -- No --> B
+
+```
 
 # UI
 
