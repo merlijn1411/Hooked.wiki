@@ -5,6 +5,8 @@ Plaats hier de video van jullie usertests met toelichting
 ## User Test 2 
 
 ## User Test 3
+
+### door een bepaalde fout is het scherm niet goed opgenomen. dus hier is alleen de samenvatting 
 <details >
 <summary> Klik hier voor samenvatting </summary >
    
