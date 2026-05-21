@@ -1,5 +1,7 @@
 # Functioneel ontwerp
 
+# Framework
+
 ## Multiplayer / movement input
 
 1. Overzicht van het systeem, de game bestaat uit drie onderdelen:
@@ -104,188 +106,60 @@ flowchart TD
     D --> E[🖥️ Lobby]
     D --> F[🎮 Gameplay]
 ```
-## Lobby Systeem
 
-De lobby is de wachtruimte waarin spelers samenkomen voordat de game start. Wanneer spelers verbinding maken met de game via de QR-code, worden zij toegevoegd aan de lobby.
+## Save System
+Het save system slaat belangrijke data op die we gebruiken te bepalen wie welk character is en hoeveel levels je hebt ontgrendeld. 
 
-De eerste speler die de lobby betreedt, wordt automatisch aangewezen als host. De host heeft extra functionaliteiten, zoals het bedienen van een cursor om menu-opties te selecteren, bijvoorbeeld het kiezen van een map of het starten van de game.
+Eerst als je de Lobby bent ingegaan slaat die het automatisch op. Wat die precies opslaat per player is de ID op en de index. Vervolgens als iedereen is aangesloten en er klaar voor zijn gaan ze het level starten. Eerst gaat de PlayerLoader script checken hoeveel player er mee doen via het FileManager script. 
 
-Elke speler in de lobby heeft een ‘ready’ status. Spelers kunnen zichzelf op ‘ready’ zetten via hun telefoon. Deze status wordt visueel weergegeven in de lobby, zodat alle spelers kunnen zien wie klaar is.
+Als eerste checkt die hoeveel ermee doen geeft die het door aan de PlayerManager. Als tweede gaat die iedere speler zijn eigen character geven dat die aanroept in het CharacterDataBase. tegelijkertijd geeft die iedere instantiated player een eigen id mee van de FileManager zodat de als je beweegt die precies weet wie welke character is. Dan start het spel en kan iedereen spelen. 
 
-De game kan alleen gestart worden wanneer alle spelers de status ‘ready’ hebben. Indien één of meerdere spelers nog niet klaar zijn, kan de host de game niet starten.
+Als laatste als je het level hebt gewonnen dan ga je terug naar het hoofdmenu tegelijkertijd geeft die een seintje dat die het volgende level moet gaan unlocken en oplsaan. Dan kom je terug in het menu en kan je het volgende level starten. 
 
-Wanneer een speler de lobby verlaat, wordt deze automatisch verwijderd uit de spelerslijst en wordt de lobby opnieuw geüpdatet.
-
-## Day/Night Cycle system:
-
-Binnen de Day/Night Cycle wordt een timer gebruikt die de lengte van de dag bijhoudt. Wanneer deze timer is afgelopen, eindigt de dag en wordt het level voltooid.
-De timer wordt visueel weergegeven in de vorm van een balk in de UI. Deze balk loopt geleidelijk leeg, zodat de speler kan zien hoeveel tijd er nog over is.
-Het doel van dit systeem is om de speler inzicht te geven in de resterende speeltijd en een duidelijk eindpunt van het level te creëren.
 ```mermaid
+
 classDiagram
-class DayNightCycle {
-    - float cycleDuration
-    - Color startColor
-    - Color endColor
 
-    - Image _image
-    - Scrollbar _scrollBar
-    - float _timer
-    - bool _hasTriggered
-
-    + Start()
-    + Update()
-    - UpdateScroller()
-}
-```
-
-## Health System:
-
-Het Health Systeem regelt het aantal levens dat de spelers tijdens een level hebben. Aan het begin van het level start het team met drie levens.
-Wanneer een speler geraakt wordt door een obstakel, verliest het team één leven. Het huidige aantal levens wordt visueel weergegeven in de UI, zodat spelers kunnen zien hoeveel levens er nog over zijn.
-Naast het verminderen van levens geeft het systeem ook directe feedback wanneer schade wordt ontvangen. Dit gebeurt met behulp van een visueel hit-effect, zodat duidelijk is dat er damage is genomen.
-```mermaid
-classDiagram
-class PlayersHealth {
-    - Image[] heartsAliveImages
-    - Image[] heartsDeadImages
-    - int damage
-    - int hearts
-
-    - Start()
-    + TakingDamage()
-    - UpdateUI()
-    - PlayerHaveDied()
-}
-```
-
-## Win en Lose Condition System:
-
-De Win en Lose Condition bepaalt of de spelers een level hebben gewonnen of verloren.
-De spelers winnen het level wanneer de dag volledig is afgelopen en de timer van de Day/Night Cycle is voltooid. De spelers verliezen wanneer alle levens op zijn en het team geen hartjes meer over heeft.
-Dit systeem zorgt ervoor dat er een duidelijk eindpunt aan elk level zit. Spelers moeten de dag zien te overleven zonder al hun levens te verliezen. Op basis van deze voorwaarden wordt bepaald of het level succesvol is afgerond of opnieuw gespeeld moet worden.
-```mermaid
-classDiagram
-class WinEvent {
-    + Action OnPlayersWon
-    + TriggerWin()
+class GameFile{
+   + int UnlockedLevel;
+   + List<ExternalFiles> PlayerInfo
+   - Dictionary<string, ExternalVariabels> dict 
+   
+   + BuildDictionary()
+   + AddPlayer(string id, ExternalVariables playerCharacter)
+   + DeleteAllPlayers()
+   + AddUnlockedLevels(int unlockedLevels)
 }
 
-class WinListener {
-    - ParticleSystem confettiEffect
+class FileManager{
+   - GmaeFIle saveGameFile
+   - bool isLobby
 
-    - OnEnable()
-    - OnDisable()
-    - OnWin()
-}
-```
-
-## Main Menu Systeem:
-
-Het Main Menu geeft spelers de mogelijkheid om de game te starten, samen te spelen met vrienden en de game af te sluiten.
-Wanneer een speler op de Start knop drukt, verschijnt er een QR-code die door andere spelers gescand kan worden om deel te nemen aan de sessie. Zodra er vier spelers verbonden zijn, start de game automatisch.
-Daarnaast bevat het main menu een optie om de game af te sluiten.
-
-## Hook Touch Effect:
-
-Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
-Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
-Dit systeem zorgt ervoor dat aanraking met een haak negatieve gevolgen heeft en maakt voor spelers duidelijk dat obstakels vermeden moeten worden. Het effect ondersteunt daarmee zowel de gameplay als de feedback naar de speler.
-```mermaid
-classDiagram
-class HookTouchEffect {
-    - PlayersHealth playersHealth
-    - ParticleSystem hitEffect
-
-    - OnTriggerEnter2D(Collider2D collision)
+   + WritePlayer(int key, ExternalVariables playerCharacter)
+   + RemoveAllPlayer()
+   + WriteUnlockedLevels(int level)
+   + static SaveToJson(GameFile gameFile)
 }
 
-class PlayersHealth {
-    + TakingDamage()
+class CharacterDatabase{
+   - private List<Gameobject> characters
+
+   + Gameobject GetByIndex(int index)
 }
 
-class ParticleSystem
+class PlayerLoader{
+   - PlayerManager playerManager
+   - GameFile _saveGameFile
+   
+   - Start()
+   - LoadPlayers()
+}
 
-HookTouchEffect --> PlayersHealth : deals damage
-HookTouchEffect --> ParticleSystem : spawns effect
-```
-
-## Hook Randomizer:
-
-De Hook Randomizer regelt het gedrag en de beweging van de haken in het level.
-Elke haak beweegt zowel verticaal als horizontaal binnen ingestelde grenzen, waarbij snelheid en richting willekeurig worden bepaald. Hierdoor ontstaat er variatie in het patroon van de haken en blijft de gameplay onvoorspelbaar.
-
-Wanneer een haak de bovenkant bereikt, wacht deze eerst een korte periode voordat hij naar beneden beweegt. Tijdens deze wachttijd wordt een warning indicator getoond, zodat spelers kunnen anticiperen op het gevaar. Na het tonen van deze indicator beweegt de haak naar beneden en vormt zo een obstakel dat spelers moeten ontwijken.
-
-Daarnaast zorgt het systeem ervoor dat haken voldoende afstand van elkaar houden, zodat overlapping wordt voorkomen. Ook wordt er een cooldown toegepast tussen de bewegingen, waardoor haken niet constant op en neer bewegen. Dit draagt bij aan een gebalanceerde en eerlijke gameplay-ervaring.
-
-```mermaid
-flowchart TD
-    A[🎬 Start Hook] --> B[🎲 Random Speed & Direction]
-    B --> C[⬆️ Beweeg omhoog]
-    C --> D{🔝 Boven bereikt?}
-    
-    D -- ❌ Nee --> C
-    D -- ✅ Ja --> E[⏳ Start DropRoutine]
-
-    E --> F[📋 Wacht op Drop Manager]
-    F --> G[⚠️ Toon Warning Indicator]
-    G --> H[⏱️ Wacht tot indicator klaar is]
-    H --> I[⬇️ Start naar beneden bewegen]
-
-    I --> J{📍 Onder bereikt?}
-    J -- ❌ Nee --> I
-    J -- ✅ Ja --> K[📢 Notify Drop Manager]
-
-    K --> L[🔄 Reset cooldown]
-    L --> M[🎯 Kies nieuwe richting]
-    M --> C
-```
-
-## Hook Warning Indicator:
-
-De Hook Warning Indicator geeft visuele feedback aan de speler voordat een haak naar beneden valt.
-Wanneer een haak zich klaarmaakt om te droppen, verschijnt er een indicator boven in het beeld  op de positie waar de haak zal neerkomen.
-
-De indicator blijft gedurende een korte tijd zichtbaar, zodat spelers de kans krijgen om te reageren en het gevaar te vermijden. Zodra de indicator verdwijnt, volgt direct de beweging van de haak naar beneden. Hierdoor ontstaat een duidelijke en consistente relatie tussen waarschuwing en actie.
-
-Dit systeem helpt spelers om beter te anticiperen op aankomende obstakels en maakt de gameplay eerlijker en leesbaarder.
-
-```mermaid
-flowchart TD
-    A[🚨 Start Warning] --> B[📍 Spawn Indicator op grond]
-    B --> C[↔️ Volg X positie van haak]
-    C --> D[⏱️ Wacht warningTime]
-    D --> E[❌ Verwijder Indicator]
-    E --> F[🏁 Einde Warning]
-```
-
-## Hook Drop Manager:
-
-De Hook Drop Manager regelt hoeveel haken er tegelijkertijd naar beneden mogen bewegen.
-Het systeem zorgt ervoor dat er maximaal een vastgesteld aantal haken tegelijk droppen, door aanvragen van haken in een wachtrij te plaatsen.
-
-Wanneer meerdere haken tegelijk willen vallen, worden deze in groepen verwerkt. Pas wanneer de huidige groep haken klaar is met vallen, krijgt de volgende groep toestemming om te droppen. Hierdoor wordt voorkomen dat alle haken tegelijkertijd naar beneden komen.
-
-Dit mechanisme voorkomt oneerlijke situaties waarin de speler onmogelijk kan reageren en draagt bij aan een gebalanceerde moeilijkheidsgraad. Het systeem maakt de gameplay overzichtelijker en zorgt voor betere controle over de pacing van het spel.
-
-```mermaid
-flowchart TD
-    A[📩 Hook vraagt drop aan] --> B[📥 Voeg toe aan Queue]
-
-    B --> C{⚙️ Is processor actief?}
-    C -- ❌ Nee --> D[▶️ Start ProcessQueue]
-    C -- ✅ Ja --> E[⏳ Wacht op beurt]
-
-    D --> F[👥 Pak batch van max 2 hooks]
-    F --> G[✅ Geef toestemming om te droppen]
-
-    G --> H[⬇️ Hooks starten drop]
-    H --> I[⏳ Wacht tot alle drops klaar zijn]
-
-    I --> J{📦 Nog hooks in queue?}
-    J -- ✅ Ja --> F
-    J -- ❌ Nee --> K[⏹️ Stop processing]
+GameFile--> FileManager: Opslaan naar data.json.
+FileManager--> PlayerLoader : Geeft aan hoeveel players die moet spawne.
+PlayerLoader--> PlayerManager : Geeft door om players in te laden.
+PlayerManager--> CharacterDatabase : pakt de index van iedere speler en pakt de juist character ervoor.
+WinEvenet--> FileManager: update hoeveel levels je hebt unlocked. 
 ```
 
 ## Player & Team Movement
@@ -351,93 +225,96 @@ ShapeEdgeCollider2D --> ConvertCollider : zorgt ervoor om te converte naar polyg
 
 ```
 
-## Snoekbaars (Obstacle)
+## Lobby Systeem
 
-De Snoekbaars is een nieuw obstakel dat wordt geïntroduceerd in level 2. In tegenstelling tot de haken, die van boven naar beneden bewegen, komt de snoekbaars vanaf de linker- of rechterkant van het scherm.
-Voordat de snoekbaars verschijnt, wordt er een visuele indicator getoond. Deze bestaat uit kleine vissen die snel wegzwemmen vanaf de kant waar de snoekbaars vandaan zal komen. Hierdoor krijgen spelers een korte waarschuwing en tijd om te reageren.
-Na deze indicator beweegt de snoekbaars met hoge snelheid over het scherm. Spelers moeten deze ontwijken. Wanneer een speler geraakt wordt door de snoekbaars, verliest het team een leven.
-Dit systeem voegt extra variatie en uitdaging toe aan de gameplay, doordat spelers rekening moeten houden met meerdere richtingen van gevaar.
+De lobby is de wachtruimte waarin spelers samenkomen voordat de game start. Wanneer spelers verbinding maken met de game via de QR-code, worden zij toegevoegd aan de lobby.
 
+De eerste speler die de lobby betreedt, wordt automatisch aangewezen als host. De host heeft extra functionaliteiten, zoals het bedienen van een cursor om menu-opties te selecteren, bijvoorbeeld het kiezen van een map of het starten van de game.
+
+Elke speler in de lobby heeft een ‘ready’ status. Spelers kunnen zichzelf op ‘ready’ zetten via hun telefoon. Deze status wordt visueel weergegeven in de lobby, zodat alle spelers kunnen zien wie klaar is.
+
+De game kan alleen gestart worden wanneer alle spelers de status ‘ready’ hebben. Indien één of meerdere spelers nog niet klaar zijn, kan de host de game niet starten.
+
+Wanneer een speler de lobby verlaat, wordt deze automatisch verwijderd uit de spelerslijst en wordt de lobby opnieuw geüpdatet.
+
+
+# Mechanics
+
+## Health System:
+
+Het Health Systeem regelt het aantal levens dat de spelers tijdens een level hebben. Aan het begin van het level start het team met drie levens.
+Wanneer een speler geraakt wordt door een obstakel, verliest het team één leven. Het huidige aantal levens wordt visueel weergegeven in de UI, zodat spelers kunnen zien hoeveel levens er nog over zijn.
+Naast het verminderen van levens geeft het systeem ook directe feedback wanneer schade wordt ontvangen. Dit gebeurt met behulp van een visueel hit-effect, zodat duidelijk is dat er damage is genomen.
 ```mermaid
 classDiagram
-class SnoekbaarTimer {
-    - float maxTime
-    - float minTime
-    - SpawnSnoekbaar _spawnSnoekBaarScript
+class PlayersHealth {
+    - Image[] heartsAliveImages
+    - Image[] heartsDeadImages
+    - int damage
+    - int hearts
+
     - Start()
-    - RandomStartRoutine()
+    + TakingDamage()
+    - UpdateUI()
+    - PlayerHaveDied()
 }
+```
 
-class SpawnSnoekbaar {
-    + bool SpawnLeft
-    - GameObject snoekbaar
-    - PlayersHealth hookTouchEffect
-    + SpawningSnoekbaar()
-}
+## Hook Drop Manager:
 
-class Snoekbaar {
-    - ParticleSystem scaredFishesEffectLeft
-    - ParticleSystem scaredFishesEffectRight
-    - float ShootSnoekbaarTime
-    - float snoekbaarSpeed
-    - float destroySnoekbaar
-    - SpawnSnoekbaar _snoekbaarScript
-    - bool _isMoving
-    - float _moveDirection
-    + SetSnoek(SpawnSnoekbaar snoekbaar)
-    - Start()
-    - Update()
-    - ShootSnoekbaarRoutine()
-    - MoveSnoekbaar()
-}
+De Hook Drop Manager regelt hoeveel haken er tegelijkertijd naar beneden mogen bewegen.
+Het systeem zorgt ervoor dat er maximaal een vastgesteld aantal haken tegelijk droppen, door aanvragen van haken in een wachtrij te plaatsen.
 
+Wanneer meerdere haken tegelijk willen vallen, worden deze in groepen verwerkt. Pas wanneer de huidige groep haken klaar is met vallen, krijgt de volgende groep toestemming om te droppen. Hierdoor wordt voorkomen dat alle haken tegelijkertijd naar beneden komen.
+
+Dit mechanisme voorkomt oneerlijke situaties waarin de speler onmogelijk kan reageren en draagt bij aan een gebalanceerde moeilijkheidsgraad. Het systeem maakt de gameplay overzichtelijker en zorgt voor betere controle over de pacing van het spel.
+
+```mermaid
+flowchart TD
+    A[📩 Hook vraagt drop aan] --> B[📥 Voeg toe aan Queue]
+
+    B --> C{⚙️ Is processor actief?}
+    C -- ❌ Nee --> D[▶️ Start ProcessQueue]
+    C -- ✅ Ja --> E[⏳ Wacht op beurt]
+
+    D --> F[👥 Pak batch van max 2 hooks]
+    F --> G[✅ Geef toestemming om te droppen]
+
+    G --> H[⬇️ Hooks starten drop]
+    H --> I[⏳ Wacht tot alle drops klaar zijn]
+
+    I --> J{📦 Nog hooks in queue?}
+    J -- ✅ Ja --> F
+    J -- ❌ Nee --> K[⏹️ Stop processing]
+```
+
+## Hook Touch Effect:
+
+Het Hook Touch Effect regelt wat er gebeurt wanneer een speler een haak raakt tijdens het level.
+Wanneer een speler contact maakt met een haak, verliest het team één leven. Tegelijkertijd wordt er een particle effect afgespeeld, zodat spelers direct visuele feedback krijgen dat er schade is ontvangen.
+Dit systeem zorgt ervoor dat aanraking met een haak negatieve gevolgen heeft en maakt voor spelers duidelijk dat obstakels vermeden moeten worden. Het effect ondersteunt daarmee zowel de gameplay als de feedback naar de speler.
+```mermaid
+classDiagram
 class HookTouchEffect {
-    + SetHealth(PlayersHealth playersHealth)
+    - PlayersHealth playersHealth
+    - ParticleSystem hitEffect
+
+    - OnTriggerEnter2D(Collider2D collision)
 }
 
-class PlayersHealth
+class PlayersHealth {
+    + TakingDamage()
+}
 
-SnoekbaarTimer --> SpawnSnoekbaar : calls spawn
-SpawnSnoekbaar --> Snoekbaar : instantiates
-SpawnSnoekbaar --> HookTouchEffect : sets health
-SpawnSnoekbaar --> PlayersHealth : uses
-Snoekbaar --> SpawnSnoekbaar : reads SpawnLeft
+class ParticleSystem
+
+HookTouchEffect --> PlayersHealth : deals damage
+HookTouchEffect --> ParticleSystem : spawns effect
 ```
-## Bubbel Stream 
 
-De Bubbel Stream is een obstakel dat de zak met spelers omhoog duwt wanneer deze in contact komt met de stream.
-Wanneer de speler zich in de bubbel stream bevindt, wordt deze continu omhoog bewogen. Hierdoor kunnen spelers de controle over hun positie verliezen en moeten zij actief tegen de stroming in bewegen om eruit te komen.
-De bubbel stream verschijnt op willekeurige momenten in het level. Deze spawnt altijd onderaan het scherm, maar de horizontale positie (X-as) wordt willekeurig bepaald binnen de zichtbare camera.
-De sterkte van de bubbel stream is instelbaar via een force-waarde, waardoor de moeilijkheid van de mechanic aangepast kan worden. Daarnaast kan ook de spawnfrequentie aangepast worden via een timer.
 
-```mermaid
-classDiagram
-class BubbelStreamTimer {
-    - float maxTime
-    - float minTime
-    - BubbelStreamSpawner _bubbelStreamSpawnerScript
-    + Start()
-    - RandomStartRoutine()
-}
 
-class BubbelStreamSpawner {
-    - GameObject bubbelStream
-    + SpawnBubbelStream()
-}
-
-class BubbelStream {
-    - float bubbleForce
-    - float DestroyStreamTime
-    - OnTriggerStay2D(Collider2D other)
-}
-
-class Rigidbody2D
-
-BubbelStreamTimer --> BubbelStreamSpawner : calls spawn
-BubbelStreamSpawner --> BubbelStream : instantiates
-BubbelStream --> Rigidbody2D : applies upward force
-```
-## Functioneel Ontwerp Hook Fix
+## Hook Fix
 
 De Hook Fix is gemaakt op basis van feedback die is ontvangen tijdens de playtest. Uit de feedback bleek dat de hooks voorspelbaar aanvoelden. Daarom zijn de hooks aangepast zodat ze meer variatie hebben in snelheid, timing en het aantal hooks dat tegelijk kan verschijnen.
 Door deze aanpassingen wordt de gameplay minder voorspelbaar en uitdagender voor de spelers. Spelers moeten beter opletten en sneller reageren op de hooks die verschijnen.
@@ -516,7 +393,148 @@ HookRandomizer --> HookWarningIndecator : controls warning
 
 ```
 
-**Functioneel Ontwerp Sound Design**
+## Snoekbaars (Obstacle)
+
+De Snoekbaars is een nieuw obstakel dat wordt geïntroduceerd in level 2. In tegenstelling tot de haken, die van boven naar beneden bewegen, komt de snoekbaars vanaf de linker- of rechterkant van het scherm.
+Voordat de snoekbaars verschijnt, wordt er een visuele indicator getoond. Deze bestaat uit kleine vissen die snel wegzwemmen vanaf de kant waar de snoekbaars vandaan zal komen. Hierdoor krijgen spelers een korte waarschuwing en tijd om te reageren.
+Na deze indicator beweegt de snoekbaars met hoge snelheid over het scherm. Spelers moeten deze ontwijken. Wanneer een speler geraakt wordt door de snoekbaars, verliest het team een leven.
+Dit systeem voegt extra variatie en uitdaging toe aan de gameplay, doordat spelers rekening moeten houden met meerdere richtingen van gevaar.
+
+```mermaid
+classDiagram
+class SnoekbaarTimer {
+    - float maxTime
+    - float minTime
+    - SpawnSnoekbaar _spawnSnoekBaarScript
+    - Start()
+    - RandomStartRoutine()
+}
+
+class SpawnSnoekbaar {
+    + bool SpawnLeft
+    - GameObject snoekbaar
+    - PlayersHealth hookTouchEffect
+    + SpawningSnoekbaar()
+}
+
+class Snoekbaar {
+    - ParticleSystem scaredFishesEffectLeft
+    - ParticleSystem scaredFishesEffectRight
+    - float ShootSnoekbaarTime
+    - float snoekbaarSpeed
+    - float destroySnoekbaar
+    - SpawnSnoekbaar _snoekbaarScript
+    - bool _isMoving
+    - float _moveDirection
+    + SetSnoek(SpawnSnoekbaar snoekbaar)
+    - Start()
+    - Update()
+    - ShootSnoekbaarRoutine()
+    - MoveSnoekbaar()
+}
+
+class HookTouchEffect {
+    + SetHealth(PlayersHealth playersHealth)
+}
+
+class PlayersHealth
+
+SnoekbaarTimer --> SpawnSnoekbaar : calls spawn
+SpawnSnoekbaar --> Snoekbaar : instantiates
+SpawnSnoekbaar --> HookTouchEffect : sets health
+SpawnSnoekbaar --> PlayersHealth : uses
+Snoekbaar --> SpawnSnoekbaar : reads SpawnLeft
+```
+
+
+## Bubbel Stream 
+
+De Bubbel Stream is een obstakel dat de zak met spelers omhoog duwt wanneer deze in contact komt met de stream.
+Wanneer de speler zich in de bubbel stream bevindt, wordt deze continu omhoog bewogen. Hierdoor kunnen spelers de controle over hun positie verliezen en moeten zij actief tegen de stroming in bewegen om eruit te komen.
+De bubbel stream verschijnt op willekeurige momenten in het level. Deze spawnt altijd onderaan het scherm, maar de horizontale positie (X-as) wordt willekeurig bepaald binnen de zichtbare camera.
+De sterkte van de bubbel stream is instelbaar via een force-waarde, waardoor de moeilijkheid van de mechanic aangepast kan worden. Daarnaast kan ook de spawnfrequentie aangepast worden via een timer.
+
+```mermaid
+classDiagram
+class BubbelStreamTimer {
+    - float maxTime
+    - float minTime
+    - BubbelStreamSpawner _bubbelStreamSpawnerScript
+    + Start()
+    - RandomStartRoutine()
+}
+
+class BubbelStreamSpawner {
+    - GameObject bubbelStream
+    + SpawnBubbelStream()
+}
+
+class BubbelStream {
+    - float bubbleForce
+    - float DestroyStreamTime
+    - OnTriggerStay2D(Collider2D other)
+}
+
+class Rigidbody2D
+
+BubbelStreamTimer --> BubbelStreamSpawner : calls spawn
+BubbelStreamSpawner --> BubbelStream : instantiates
+BubbelStream --> Rigidbody2D : applies upward force
+```
+
+# UI
+
+## Timer system:
+
+De timer word gebruikt die aangeeft hoeveel tijd je overhebt. Wanneer deze timer is afgelopen, eindigt de dag en wordt het level voltooid.
+De timer wordt visueel weergegeven in de vorm van een balk in de UI. Deze balk loopt geleidelijk leeg, zodat de speler kan zien hoeveel tijd er nog over is.
+Het doel van dit systeem is om de speler inzicht te geven in de resterende speeltijd en een duidelijk eindpunt van het level te creëren.
+```mermaid
+classDiagram
+class DayNightCycle {
+    - float cycleDuration
+    - Color startColor
+    - Color endColor
+
+    - Image _image
+    - Scrollbar _scrollBar
+    - float _timer
+    - bool _hasTriggered
+
+    + Start()
+    + Update()
+    - UpdateScroller()
+}
+```
+
+
+## Hook Warning Indicator:
+
+De Hook Warning Indicator geeft visuele feedback aan de speler voordat een haak naar beneden valt.
+Wanneer een haak zich klaarmaakt om te droppen, verschijnt er een indicator boven in het beeld  op de positie waar de haak zal neerkomen.
+
+De indicator blijft gedurende een korte tijd zichtbaar, zodat spelers de kans krijgen om te reageren en het gevaar te vermijden. Zodra de indicator verdwijnt, volgt direct de beweging van de haak naar beneden. Hierdoor ontstaat een duidelijke en consistente relatie tussen waarschuwing en actie.
+
+Dit systeem helpt spelers om beter te anticiperen op aankomende obstakels en maakt de gameplay eerlijker en leesbaarder.
+
+```mermaid
+flowchart TD
+    A[🚨 Start Warning] --> B[📍 Spawn Indicator op grond]
+    B --> C[↔️ Volg X positie van haak]
+    C --> D[⏱️ Wacht warningTime]
+    D --> E[❌ Verwijder Indicator]
+    E --> F[🏁 Einde Warning]
+```
+
+## Main Menu Systeem:
+
+Het Main Menu geeft spelers de mogelijkheid om de game te starten, samen te spelen met vrienden en de game af te sluiten.
+Wanneer een speler op de Start knop drukt, verschijnt er een QR-code die door andere spelers gescand kan worden om deel te nemen aan de sessie. Zodra er vier spelers verbonden zijn, start de game automatisch.
+Daarnaast bevat het main menu een optie om de game af te sluiten.
+
+# Audio
+
+## Sound Design
 
 Het Adding Sounds-systeem voegt verschillende geluiden toe aan de game om meer feedback te geven aan de speler. Het systeem maakt gebruik van een sound manager die ervoor zorgt dat geluiden eenvoudig afgespeeld kunnen worden op de juiste momenten.
 Daarnaast is er achtergrondmuziek toegevoegd aan de levels zodat de game levendiger en sfeervoller aanvoelt tijdens het spelen.
@@ -555,57 +573,25 @@ SoundManager --> Transform : uses position
 
 ```
 
-## Save System
-Het save system slaat belangrijke data op die we gebruiken te bepalen wie welk character is en hoeveel levels je hebt ontgrendeld. 
+# Event Triggers 
 
-Eerst als je de Lobby bent ingegaan slaat die het automatisch op. Wat die precies opslaat per player is de ID op en de index. Vervolgens als iedereen is aangesloten en er klaar voor zijn gaan ze het level starten. Eerst gaat de PlayerLoader script checken hoeveel player er mee doen via het FileManager script. 
+## Win en Lose Condition System:
 
-Als eerste checkt die hoeveel ermee doen geeft die het door aan de PlayerManager. Als tweede gaat die iedere speler zijn eigen character geven dat die aanroept in het CharacterDataBase. tegelijkertijd geeft die iedere instantiated player een eigen id mee van de FileManager zodat de als je beweegt die precies weet wie welke character is. Dan start het spel en kan iedereen spelen. 
-
-Als laatste als je het level hebt gewonnen dan ga je terug naar het hoofdmenu tegelijkertijd geeft die een seintje dat die het volgende level moet gaan unlocken en oplsaan. Dan kom je terug in het menu en kan je het volgende level starten. 
-
+De Win en Lose Condition bepaalt of de spelers een level hebben gewonnen of verloren.
+De spelers winnen het level wanneer de dag volledig is afgelopen en de timer van de Day/Night Cycle is voltooid. De spelers verliezen wanneer alle levens op zijn en het team geen hartjes meer over heeft.
+Dit systeem zorgt ervoor dat er een duidelijk eindpunt aan elk level zit. Spelers moeten de dag zien te overleven zonder al hun levens te verliezen. Op basis van deze voorwaarden wordt bepaald of het level succesvol is afgerond of opnieuw gespeeld moet worden.
 ```mermaid
-
 classDiagram
-
-class GameFile{
-   + int UnlockedLevel;
-   + List<ExternalFiles> PlayerInfo
-   - Dictionary<string, ExternalVariabels> dict 
-   
-   + BuildDictionary()
-   + AddPlayer(string id, ExternalVariables playerCharacter)
-   + DeleteAllPlayers()
-   + AddUnlockedLevels(int unlockedLevels)
+class WinEvent {
+    + Action OnPlayersWon
+    + TriggerWin()
 }
 
-class FileManager{
-   - GmaeFIle saveGameFile
-   - bool isLobby
+class WinListener {
+    - ParticleSystem confettiEffect
 
-   + WritePlayer(int key, ExternalVariables playerCharacter)
-   + RemoveAllPlayer()
-   + WriteUnlockedLevels(int level)
-   + static SaveToJson(GameFile gameFile)
+    - OnEnable()
+    - OnDisable()
+    - OnWin()
 }
-
-class CharacterDatabase{
-   - private List<Gameobject> characters
-
-   + Gameobject GetByIndex(int index)
-}
-
-class PlayerLoader{
-   - PlayerManager playerManager
-   - GameFile _saveGameFile
-   
-   - Start()
-   - LoadPlayers()
-}
-
-GameFile--> FileManager: Opslaan naar data.json.
-FileManager--> PlayerLoader : Geeft aan hoeveel players die moet spawne.
-PlayerLoader--> PlayerManager : Geeft door om players in te laden.
-PlayerManager--> CharacterDatabase : pakt de index van iedere speler en pakt de juist character ervoor.
-WinEvenet--> FileManager: update hoeveel levels je hebt unlocked. 
 ```
