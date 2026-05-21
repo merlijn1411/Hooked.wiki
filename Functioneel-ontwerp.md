@@ -262,30 +262,35 @@ class PlayersHealth {
 
 ## Hook Drop Manager:
 
-De Hook Drop Manager regelt hoeveel haken er tegelijkertijd naar beneden mogen bewegen.
-Het systeem zorgt ervoor dat er maximaal een vastgesteld aantal haken tegelijk droppen, door aanvragen van haken in een wachtrij te plaatsen.
+De Hook Drop Manager regelt hoeveel haken tegelijkertijd mogen droppen. Wanneer een hook een drop aanvraagt, wordt deze niet direct uitgevoerd, maar gecontroleerd op basis van een limiet.
 
-Wanneer meerdere haken tegelijk willen vallen, worden deze in groepen verwerkt. Pas wanneer de huidige groep haken klaar is met vallen, krijgt de volgende groep toestemming om te droppen. Hierdoor wordt voorkomen dat alle haken tegelijkertijd naar beneden komen.
+Het systeem houdt bij hoeveel haken momenteel actief aan het droppen zijn (_currentDrops). Dit aantal mag nooit hoger zijn dan een random gekozen maximum (_currentMaxDrops), dat telkens opnieuw wordt bepaald binnen een bereik (minDrops tot maxDrops).
 
-Dit mechanisme voorkomt oneerlijke situaties waarin de speler onmogelijk kan reageren en draagt bij aan een gebalanceerde moeilijkheidsgraad. Het systeem maakt de gameplay overzichtelijker en zorgt voor betere controle over de pacing van het spel.
+Wanneer het maximale aantal actieve drops bereikt is, worden nieuwe aanvragen tijdelijk uitgesteld totdat er ruimte vrijkomt. Zodra een hook klaar is met droppen, wordt de teller verlaagd en kan een nieuwe drop worden toegestaan.
 
+Dit systeem zorgt voor:
+
+gecontroleerde pacing van gameplay
+voorkomen van te veel gelijktijdige acties
+variatie in moeilijkheid door random max per batch
+betere speelbaarheid en leesbaarheid van de game
 ```mermaid
-flowchart TD
-    A[📩 Hook vraagt drop aan] --> B[📥 Voeg toe aan Queue]
 
-    B --> C{⚙️ Is processor actief?}
-    C -- ❌ Nee --> D[▶️ Start ProcessQueue]
-    C -- ✅ Ja --> E[⏳ Wacht op beurt]
+classDiagram
+class HookDropManager {
+    + static HookDropManager Instance
 
-    D --> F[👥 Pak batch van max 2 hooks]
-    F --> G[✅ Geef toestemming om te droppen]
+    - int _currentDrops
+    - int minDrops
+    - int maxDrops
+    - int _currentMaxDrops
 
-    G --> H[⬇️ Hooks starten drop]
-    H --> I[⏳ Wacht tot alle drops klaar zijn]
+    - void Awake()
+    - void Start()
 
-    I --> J{📦 Nog hooks in queue?}
-    J -- ✅ Ja --> F
-    J -- ❌ Nee --> K[⏹️ Stop processing]
+    + IEnumerator RequestDrop()
+    + void DropFinished()
+}
 ```
 
 ## Hook Touch Effect:
@@ -513,6 +518,8 @@ BubbelStreamSpawner --> BubbelStream : instantiates
 BubbelStream --> Rigidbody2D : applies upward force
 ```
 
+
+
 # UI
 
 ## Timer system:
@@ -541,20 +548,36 @@ class DayNightCycle {
 
 ## Hook Warning Indicator:
 
-De Hook Warning Indicator geeft visuele feedback aan de speler voordat een haak naar beneden valt.
-Wanneer een haak zich klaarmaakt om te droppen, verschijnt er een indicator boven in het beeld  op de positie waar de haak zal neerkomen.
+De Hook Warning Indicator toont visuele waarschuwingen op de grond voordat een hook naar beneden valt. Dit systeem helpt de speler om te anticiperen op gevaar en maakt de gameplay leesbaarder en eerlijker.
 
-De indicator blijft gedurende een korte tijd zichtbaar, zodat spelers de kans krijgen om te reageren en het gevaar te vermijden. Zodra de indicator verdwijnt, volgt direct de beweging van de haak naar beneden. Hierdoor ontstaat een duidelijke en consistente relatie tussen waarschuwing en actie.
+Wanneer een hook een drop voorbereidt, wordt een indicator prefab gespawned op de X-positie van de hook, op een vaste Y-positie (de grondlijn). Deze indicator blijft zichtbaar voor een bepaalde duur, waarna hij automatisch verdwijnt.
 
-Dit systeem helpt spelers om beter te anticiperen op aankomende obstakels en maakt de gameplay eerlijker en leesbaarder.
+Tijdens de voorbereiding kan de indicator worden verplaatst als de hook van positie verandert, zodat de waarschuwing altijd correct blijft.
+
+ Doel van het systeem
+Speler visuele feedback geven vóór een drop
+Reactietijd creëren voor gameplay fairness
+Duidelijke telegraphing van gevaarlijke acties
+Dynamische positionering ondersteunen
+
+Werking in het kort
+Hook triggert warning
+Indicator prefab wordt gespawned op ground Y
+Indicator blijft zichtbaar voor een bepaalde duur
+Indicator kan tussentijds worden verplaatst (X update)
+Na afloop wordt indicator verwijderd
 
 ```mermaid
-flowchart TD
-    A[🚨 Start Warning] --> B[📍 Spawn Indicator op grond]
-    B --> C[↔️ Volg X positie van haak]
-    C --> D[⏱️ Wacht warningTime]
-    D --> E[❌ Verwijder Indicator]
-    E --> F[🏁 Einde Warning]
+classDiagram
+class HookWarningIndecator {
+    - GameObject indicatorPrefab
+    - float groundY
+    - GameObject _indicatorInstance
+
+    + IEnumerator ShowWarning(float duration)
+    + void RefreshIndicatorAt(float xPos)
+    + void HideIndicator()
+}
 ```
 
 ## Main Menu Systeem:
