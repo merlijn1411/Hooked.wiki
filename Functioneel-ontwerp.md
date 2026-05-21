@@ -4,11 +4,11 @@
 
 1. Overzicht van het systeem, de game bestaat uit drie onderdelen:
 
-Unity game (hoofdscherm)
+   Unity game (hoofdscherm)
 
-Webcontroller (telefoon)
+   Webcontroller (telefoon)
 
-Server (verbindt alles)
+   Server (verbindt alles)
 
 Spelers verbinden via een QR-code en gebruiken hun telefoon als controller.
 
