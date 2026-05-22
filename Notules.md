@@ -1023,7 +1023,100 @@ Ik snap wat hij bedoelt met de personen die We hebben Laten spelen.
 ### Sprint 3
 <details>
  <summary>Klik hier om context te lezen van de Derde sprint</summary>
- komt binnenkort
+Nou hierbij Hallo welkom, dankjewel voor het komen. Dit is onze eind presentatie.
+Van Team 7.
+Ja.
+Next.
+We zullen eerst beginnen om binnenkort een samenvatting over wat nou Als ik in een klein beetje inhieldspel spelen, zullen we meteen een telefoonnummer van de en een beetje van Artis werk en dan ga je het doen naar fase.
+Het is wel ja, nou, dat zeg ik.
+Begin een klein beetje met doelgroep. Onze doelgroep was een brede familie. Vrienden setting, veel verschillende leeftijden, laagdrempelig. Iedereen van verschillende game ervaringen, zeg maar in spellen die kunnen zullen het spel kunnen spelen, dus cowabase dus geen cognitieve gameplays allemaal echt samenwerken.
+Het zijn haalbare korte levels die We hebben in onze game, zodat hieronder staat Netflix simulatie het bijvoorbeeld lekker is om tussen je Netflix series een potje van onze game bijvoorbeeld te spelen en nu naar het spel spelen.
+Nee Ik was AZC als AZC Ik heb de a Ik heb het klaar staan. Ik heb het klaar staan, OK?
+Ik ben, Ik ben nu netflixrap hè? Die daar zitten. Ik wil jullie zo graag 1/2 miljoen geven. Maar ja, Ik wil wel iets zien.
+Wij hebben gelukkig speelde naar het OK, zitten we allemaal op de hotspot van ja, yes.
+Ja, We willen graag Mensen hebben die spelers spelen, dus Dat is Natuurlijk je kijkt eenmaal. Het heeft alvast muizen Zonder dat ik zometeen ben. Ik vind ik verstaan.
+Is er nog iemand anders die het spel wil spelen.
+Meedoen.
+We hebben namelijk allemaal op dezelfde hotspot, want anders.
+Geef me jezelf, wie gaat dit vanochtend echt heel doe ik ook mee, hoor.
+Ben je er eens heer wil er nog één ding mee van kijken, nee, leuk om die hostel.
+Nee, We hebben het al gemeen hè? Ja ja, Ik heb meerdere Mensen gespeeld. Ik mag daar mee thuis tot één korting. Ja, Dit is wel, Het is.
+Je voelt de Energy anticipatie.
+Welke ben ik Ik wil? Ik wil, oh, ben ik al aangemeld.
+Trouwens, heeft u wel de creditcard? Nu gaat boven een paar opties.
+Ja oh.
+Yes, dat kan je ook heel mooi bij de meertjes. Ja, de mislukte studie is gelukt.
+Wie is precies eigenlijk bij één keer met je in toast stukken?
+Hoe kan ik het geluid van switchen? Dat doe je met.
+Kan Iedereen wat Ik ben gebonden joystick.
+Staat niet oké, Het is ook een zie je wat je hier kan je kijken, dan wil ik nog duiken, ademt en bezig om als meer één om één van de Mensen. OK, dus even wat moet ik nu drukken?
+Nou, je staat al op level één, dus ik vraag altijd even op addrukt. Ja en dan kan jij naar Yes, Oh ja.
+Nou, het doel is dus dat je de haken heel mooi heel mooi moet vermijden. Ja, ja, Dat is nog best een trucje ding, Maar de Energy.
+Volgens mij ook niet.
+Dat wil ik niet meer.
+Hè?
+Oh ja, nou wat ik al zeg, ik doe is om zorgen dat je dus de haken van mij per lef wordt het steeds lastiger zoals je de bubbels daar zag. Het is de bedoeling dat je naar boven wordt geduwd. Die moet je bij mij er anders raak je wel haak en We hebben ook bijvoorbeeld de level 3 hebben speren die neer kunnen ja steken, weet je dat ik het zo zeggen?
+En ja het aas, Dat is echt de bedoeling, dus Als je bijvoorbeeld een hartje verliest dat je naar hun naar die toe gaat om een hartje erbij te krijgen.
+En zo maak je dus dat je met elkaar Samen moet werken en Het is heel groot en Dat is heel fijn om te zien. Dat is ook de bedoeling van ons verhaal. Dat is een beetje het beeld opzij bouwen creëren.
+Ja, zoals je industrie dit zijn de achtergronden die We hebben gemaakt.
+We wouden voor elk level wouden we heel graag voor voor andere omgeving met een andere level kleur pallets voor andere sier en zoals je ziet zijn er nog achter me ook wel een beetje donker hebben we Express plaan zodat de vis weer echt uitspanten.
+Ook hebben we dat vind ik heel leuk geanimeerd om het meer tot leven te Laten brengen.
+Daarnaast heb je ook de Scen Transition en die krijg ik te zien Als je van scène veranderd. Het is een hele mooiequeed en de kandidaat zit van de loppeltjes.
+Het vonden ook heel belangrijk om aan te kaarten, want volgend jaar de feedback gekregen, bijvoorbeeld met de haak. Dit was het eerste concept eigenlijk en je kon niet echt heel makkelijk zien wat ik bidbox Point was, Maar ik wil graag even opnieuw doen, dus nu zie je heel heftig rood aan de haak, dus Ik kan denk ik wel een beetje bevatten. Dat wil je niet aanraken specifiek, We hebben de zak ook.
+Aangepast in het begin was het nog wel een beetje vierkant. Het was best wel handig voor van In de gameplay. Er vist nu rond gedaan.
+Is veel compacter deze manier, je kan het veel beter nu gewoon de omgeving zien en Het is veel duidelijker om in te bewegen en we vonden het belangrijk In de lobby om een beetje absentie weer te geven van Als je nog niet wat met je net gemerkt werd Als je niet nog erin zat. In het begin was het een beetje onhandig om dat te zien. Op deze manier zie je het g.
+Dus Het is veel duidelijker voor de speler. Ik weet niet of je oma meedoet of je kind of iemand die niet echt begrijpt. Dit is veel makkelijker om te zien of je er wel of niet bent inge joint.
+Nou zoals je hier kan zien, dit zijn post vissen onze spelers zoals net al verteld is, zijn de achtergronden wat donkerder, zodat de kleuren van de vissen er juist beter uitspat, zodat je beter jezelf kan identificeren en je speler je medespelers zoals je hier kan zien, heeft elke vis ook een unieke animatie zodat we ze allemaal lekker een unieke persoonlijkheid konden geven.
+Het viel Misschien een beetje weg in ander enthousiasme en kale chaotische sfeer.
+Maar ze hebben inderdaad wel allemaal een een Victory animatie, een flynch animatie dus Als je geraakt wordt, dan zie je het wel aan de test en in idlle. Dus Als je even je hand vrij controller ophaalt, dan beweegt je vis nog wel om een beetje levendig te lijken. En dan in level twee hebben we de mechanic dat je mee nou kan worden door de snoek. De snoek is ook een vis m.
+Zoals je kan zien, is hij veel grijzer en veel trouwer, Omdat we echt wouden Laten zien dat het een anonie is. Het is niet één van je medespelers.
+Daaruit waren we ook de animaties meer Laten zien. Het is veel chopper hier, veel happender en veel meer intimiderend om over te komen. Dus Als je hem ziet dat je echt denkt, OK, ik moet hier weg. Ik moet niet gepakt worden en zo wouden we juist een beetje leven In de game en In de In de In de vissen brengen.
+Nou ja sowieso, want dit een van de meest pakkende concepten die erbij was. Het is een simpele voor met heel veel ruimte voor expansion en college, enzovoorts.
+Vorige keer heb ik Natuurlijk gehad van OK, maak die core dan ook echt heel erg sterk en goed.
+Ik heb in ieder geval plezier gehad en volgens mij heb ik het ook voelbaar hier In de ruimte.
+Ja, We zijn er allemaal dingetjes die je nu met met nog meer prettestingen er makkelijker uit kan halen wij, wij snapte allebei. De lobby vloog niet helemaal AB. Een beetje topverwarmd en zo, Maar dat zijn allemaal dingen die relatief makkelijk en snel te fixen zijn. Wat Misschien iets minder relatief en makkelijk te snel fixen is, is dat ik nog steeds niet helemaal het gevoel van controle heb, dus Het was wel.
+Heel tof dat we aan het samenwerken waren.
+Maar het was te het voelde te out of my hands dat we af waren. Ik had niet van. Oh, ja, we waren echt zo goed bezig dat we vorige keer hadden we het gehad over maakt dan echt dat dat dat de Controls echt significant sneller of soepeler gaan Als je Als je het juiste doet met zijn allen. En u was nog steeds een beetje van ja, We kunnen eigenlijk net niet SN.
+Genoeg maar ja, de score tools ook weer right. Sorry de team Controls. Ja exact waar mijn eigen controller had juist wel een soort van controller, want ze lijkt Maar dat is niet aan jullie teamcontrollers. Ja, het doel van het Van het team van hè om te ontwijken, punten scoren en het aas teeten. Dat was te moeilijk te behalen, waardoor je op een gegeven moment voor mij al vrij snel In de g.
+Denkt, Ik heb niet genoeg controles. Ik ga deze game niet verder spelen, dus als als Als het geweldige was dan, dan was de Energy nog veel hoger voor in deze ruimte. Dat Er is weer.
+Maar ik vind boodschap, thema decor.
+Atie Ik heb ook gevraagd en die heb ik een ander team ook gesteld.
+Na onze laatste bijeenkomst hebben jullie toen dingen veranderd in jullie proces?
+Wat hebben jullie allemaal geleerd?
+Hebben jullie hebben anders aangepakt dan de eerste twee spray's of ben je nu niet meer op hetzelfde manier doorgegaan? Wat was de waarde van de play test?
+Als jullie het meer gaan zeggen, play test is wat. Wat hebben jullie geleerd in dat laatste traject?
+De PlayStation door de we gingen steeds meer PlayStation toen vorige keer hadden besproken. En daar hebben we steeds alle kleine bugs een beetje proberen te grijpen en meteen kunnen fixen. We zijn echt gaan polishen. Dat is echt onze mening geweest. En Natuurlijk hebben we wel wat kleine dingetjes toegevoegd, Maar we zijn echt bezig geweest Zonder game één stilte maken, dus dat heeft ons heel erg geholpen.
+Ja, Het was ook met deze springt meer op de vorige sprint waren we echt heel erg gefocust op. Oh, wat kunnen we nog meer adem om het nog leuker te maken? En nu was het echt oké, We hebben een goede basis. We hebben een leuke basis.
+Dus Laten we dit echt?
+Tot het poosje waar we eigenlijk kunnen komen en Dat is echt waar we op Het is.
+Jullie ook een keer Mensen over een langere tijd Laten pletesten en zagen jullie toen iets In de leercurve, bijvoorbeeld tijdens een half uur waren ze Toen ik weet dus dan baby samenwerken. Ja, Ik had wel bijvoorbeeld dat we 3 levels tegelijkertijd lieten spelen. Een paar dagen terug. Toen zag je steeds dat we steeds beter gingen samenwerken en dat wel was altijd nog chaotisch, maar je zag wel gewoon steeds meer het het.
+Familiegevoel en vriendengevoel.
+Ja, geen soepeler.
+Ja, Ik denk ook Als je met zijn familie bent dat je helemaal ook nog comfortabeler met elkaar bent. Wat een beetje. Nu was het ook van oh, weet je, we kennen elkaar nu even en dan gaan we kijken, het communiceren Misschien net niet, maar van je moeder je hebt.
+Een familie hebt dat je die juist helemaal comfortabel bent om echt uit te roepen. We gaan die kant op en dit weet je wel.
+Je bent ook thuis getest met familie. Ik wil ieder geval tegen jou geschreeuwd.
+Mijn schoonbroer en mijn vriend gingen Samen spelen. Nou, die hebben tegen elkaar zitten schreeuwen.
+Super tof ja leuk Dat is hoe. Ja dus ja, ik Ik heb wel toegekomen, Misschien geen ja ik, Ik vind het echt super kort. Ook de eerste keer dat ik het spel zie, Maar ik denk dat het ook precies is wat wat jij zoekt en Ik ben achter zo'n game, want al die andere games waarmee je van.
+Soort van Call op, Maar het was van elkaar een beetje met al die andere multiplayer games en jullie hebben echt een chaos gecreëerd.
+Leuke chaos mes Maar dat communiceer, ik moet ook mee. Dat is de strenk, maar op de Witness. Ik denk dat één van dingen wat heel belangrijk is. Je kan Alleen communiceren Als je identiteit hebt. Ik wist niet wie wie was, ik wist niet wie Ik was. Ik denk dat het handig is dat het minstens op het mobiel staat welke vis Ik heb, zodat Iedereen een beetje omhoog kan houden van IP.
+D is.
+Maar Iedereen beweegt, dus Ik weet ook niet. Ja zeker. En Ik denk ook dat met de met het zakje. Jullie hebben een heel gaaf concept bedacht. Want keep it simple, what the mechanica jullie hebben physics geïntroduceerd en ik viel uit de zak.
+Ik denk gewoon een doos met 4 zones dat Iedereen naar een zonen moet gaan en dat je ziet al Iedereen effect nu dat we naar links gaan.
+Al diegene is uit de zonen dus daardoor gaan we niet naar links.
+Zorgt ervoor dat je ook de problemen oplost dat je weet hoe je Samen kan werken, want ik wist ook niet echt hoe we de zak naar links en rechts kregen naast gewoon hopen dat de Facebook.
+Juist werd dat het zak is en Dat is vieringsfaces. Is het juist leuk dat het beetje chaos is? Het juist punt van dynamiek? Ja, dat dozen leuker gaat maken. Ik had niet. Ik vind het juist dat het gewoon plastic SOK is en weinig plusjes BAS.
+Als het goed werkt.
+Als Maaike werk nu in het begin neem ik mee. Ja, de Mensen zijn kwaliteiten meegeven door het zij tegen hedwig. We wilden graag de laatste halve minuut, ja.
+Willen, We kunnen we de beeld op de Achtergrond.
+Gespeeld worden.
+Ja gewoon de Achtergrond van de kerk, OK?
+U kunt de de.
+Ur open je wil geven, tenzij niks.
+En, Dit is het doel, OK, dan doen we het prima, OK?
+Goed, wat jij wilt?
+Ja, 1 2 3.
+Heel veel succes.
+
 </details>
 
 ## Sprint Retrospectives
@@ -1238,5 +1331,127 @@ De grootste verbeterpunten liggen bij:
 ### Sprint 3
 <details>
  <summary>Klik hier om context te lezen van de Derde sprint</summary>
- komt binnenkort
+
+## Wat ging goed?
+
+### 1. Duidelijke taakverdeling en planning
+- De sprint was goed ingedeeld en het was duidelijk wie wat ging doen.
+- De meeste geplande taken zijn afgerond.
+- De gewenste features voor deze sprint zijn grotendeels gerealiseerd.
+
+### 2. Goede samenwerking binnen het team
+- Over het algemeen werd de samenwerking als prettig ervaren.
+- Teamleden voelden zich op hun gemak in de groep.
+- De sfeer was goed en er was ruimte voor gezelligheid zonder dat het werk eronder leed.
+
+### 3. Goede samenwerking tussen developers en artists
+- Op sommige momenten werd goed samengewerkt tussen disciplines, bijvoorbeeld samen aan één computer werken om direct feedback te geven.
+- Dit zorgde voor efficiënte communicatie en betere afstemming.
+
+### 4. Prioriteiten stellen werkte goed
+- Er zijn goede keuzes gemaakt in prioriteiten, bijvoorbeeld eerst belangrijke animaties afronden voordat minder belangrijke onderdelen werden toegevoegd.
+- Belangrijke onderdelen konden uiteindelijk toch worden gepresenteerd.
+
+### 5. Structuur van documentatie/notulen
+- De notulen en sprintdocumentatie werden als overzichtelijk ervaren.
+- Informatie was logisch gestructureerd per sprint, discipline en feedbackcategorie.
+
+---
+
+## Wat ging minder goed?
+
+### 1. Presentatie en voorbereiding
+- Tijdens de presentatie was niet altijd duidelijk wie wanneer iets moest zeggen.
+- Sommige teamleden waren niet goed voorbereid op hun spreekmoment.
+- De presentatie had beter gezamenlijk voorbereid kunnen worden.
+
+### 2. Playtesting gebeurde te laat
+- Playtests werden te laat ingepland en uitgevoerd.
+- Er was afgesproken dat bepaalde teamleden dit zouden overnemen, maar die afspraak werd niet nagekomen.
+- Dit leidde tot frustratie en onduidelijkheid binnen het team.
+
+### 3. Demo en technische problemen
+- De demo werd laat voorbereid.
+- Tijdens de demo werkten sommige onderdelen niet goed (zoals QR-code/serverproblemen).
+- Niet alle features konden worden laten zien.
+
+### 4. Communicatie tussen developers en artists
+- Hoewel de communicatie beter werd, was er nog te weinig onderlinge afstemming.
+- Artists zagen soms pas laat hoe de game eruitzag.
+- Nieuwe features werden niet regelmatig tussendoor gedeeld.
+
+### 5. Gebruik van Jira/Mira onvoldoende
+- Teamleden werkten onvoldoende actief met Jira/Mira.
+- Taken werden niet altijd bijgewerkt of afgerond in het systeem.
+- Sommigen vonden de tools onoverzichtelijk of vergaten ze te gebruiken.
+
+### 6. Features niet tussentijds laten zien
+- Nieuwe functionaliteiten of voortgang werden onvoldoende gedeeld tijdens de sprint.
+- Hierdoor hadden sommige teamleden weinig zicht op de actuele stand van het project.
+
+### 7. Stress aan het einde van de sprint
+- Richting de deadline liep de stress op.
+- Sommige taken moesten op het laatste moment nog afgerond worden.
+
+---
+
+## Wat kunnen we verbeteren in de volgende sprint?
+
+### 1. Vaker en eerder playtesten
+**Actiepunten:**
+- Playtests eerder inplannen, bijvoorbeeld halverwege de sprint.
+- Een vast moment opnemen voor playtesting.
+- Eventueel externe testers (vrienden/familie) inzetten.
+
+### 2. Betere voorbereiding van presentaties
+**Actiepunten:**
+- De presentatie samen voorbereiden.
+- Vooraf afspreken wie wat vertelt.
+- Kort oefenen of afstemmen.
+
+### 3. Meer communicatie tussen developers en artists
+**Actiepunten:**
+- Dagelijks of regelmatig korte updates geven.
+- Nieuwe builds of features aan elkaar laten zien.
+- Artists vaker meenemen in de actuele game-build.
+
+### 4. Nieuwe features standaard tonen
+**Actiepunten:**
+- Aan het einde van de dag of stand-up een kort moment inbouwen:
+  - Wat is gebouwd?
+  - Welke feature is nieuw?
+  - Wat werkt al?
+
+### 5. Jira/Mira consequenter gebruiken
+**Actiepunten:**
+- Taken direct updaten zodra ze klaar zijn.
+- Jira/Mira opnemen in de dagelijkse routine.
+- Eventueel een simpelere workflow afspreken.
+
+### 6. Demo eerder voorbereiden
+**Actiepunten:**
+- Niet wachten tot het einde van de sprint.
+- Eerder een stabiele demo-build maken voor testen en presentatie.
+
+### 7. Meer gezamenlijke verantwoordelijkheid nemen
+**Actiepunten:**
+- Duidelijkere afspraken maken over eigenaarschap.
+- Elkaar aanspreken op gemaakte afspraken zonder verwijten.
+- Verwachtingen explicieter uitspreken.
+
+---
+
+## Algemene conclusie
+
+De sprint verliep inhoudelijk goed: veel werk is afgerond, de samenwerking was prettig en de sfeer binnen het team was sterk.
+
+De grootste verbeterpunten liggen in:
+
+- **Communicatie**
+- **Eerdere playtesting**
+- **Betere presentatievoorbereiding**
+- **Consequenter gebruik van Jira/Mira**
+- **Regelmatig voortgang delen**
+
+Door processen eerder in de sprint vast te zetten en vaker onderling voortgang te delen, kan de volgende sprint soepeler verlopen en met minder stress eindigen.
 </details>
