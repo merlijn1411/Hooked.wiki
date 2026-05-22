@@ -119,6 +119,7 @@ HookWarningIndecator
 Flexibiliteit
 * De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
 
+## spear randomizer system: 
 
 # UI
 
