@@ -119,7 +119,61 @@ HookWarningIndecator
 Flexibiliteit
 * De snelheid, timing en hoeveelheid hooks kunnen eenvoudig aangepast worden via variabelen in de Inspector. Daarnaast is het systeem opgesplitst in meerdere scripts zodat het makkelijker te onderhouden en uit te breiden is.
 
-## spear randomizer system: 
+## Spear Systeem
+
+Het spear systeem zorgt voor willekeurige speeraanvallen vanuit verschillende richtingen. De speren bewegen volgens een vaste aanvalscyclus waarbij ze eerst kort zichtbaar worden, vervolgens aanvallen en daarna weer verdwijnen.
+Het systeem is opgebouwd uit meerdere onderdelen die samenwerken om het spawnen, bewegen en verwijderen van de speren te regelen.
+
+Scripts:
+SpearRandomizer
+
+Dit script bepaalt welke speer gespawned wordt en beheert de volledige aanvalscyclus:
+
+* Kiest willekeurig tussen een links→rechts of rechts→links speer
+* Wacht eerst op een ingestelde startvertraging
+* Spawnt de speer op de ingestelde toppositie
+* Laat de speer eerst kort naar beneden bewegen (“peek”)
+* Laat de speer daarna terug omhoog bewegen
+* Speelt een geluid af voordat de aanval start
+* Laat de speer volledig naar beneden bewegen richting het doel
+* Laat de speer terug omhoog bewegen na de aanval
+* Verwijdert de speer nadat de aanval voltooid is
+* Herhaalt dit proces continu met een vertraging tussen aanvallen
+
+## Bait Systeem
+
+
+Het bait systeem zorgt voor een vallend object dat de speler kan verzamelen om extra health te krijgen. In tegenstelling tot gevaarlijke obstakels is de bait een positieve pickup die de speler beloont bij contact.
+
+Het systeem bestaat uit twee scripts die samenwerken om de bait te spawnen en het gedrag ervan te regelen.
+
+Scripts:
+* BaitSpawner
+
+Dit script is verantwoordelijk voor het periodiek spawnen van bait objecten:
+
+* Start automatisch een spawn routine bij het begin van de game
+* Spawnt continu bait met een vaste tijdsinterval (spawnDelay)
+* Berekent een willekeurige X-positie binnen een minimum en maximum waarde
+* Plaatst de bait op een vaste Y-spawn hoogte (spawnY)
+* Instantiate het bait prefab in de scene
+* Geeft een referentie van de PlayersHealth door aan de bait
+
+* Bait
+
+Dit script regelt het gedrag van de bait nadat deze gespawned is:
+
+* Laat de bait constant naar beneden vallen met een vaste snelheid
+* Verwijdert de bait wanneer deze onder een bepaalde Y-positie komt
+* Detecteert collision met de speler via een trigger collider
+* Controleert of het object de tag “Player” heeft
+* Geeft de speler een extra hart via PlayersHealth
+* Verwijdert zichzelf na interactie met de speler
+* Gameplay gedrag
+* Bait valt continu naar beneden
+* Speler kan de bait oppakken door erdoorheen te bewegen
+* Bij pickup krijgt de speler extra health
+* Niet opgepakte bait verdwijnt automatisch buiten het scherm
 
 # UI
 
