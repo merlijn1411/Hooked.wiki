@@ -1,8 +1,10 @@
 Plaats hier de video van jullie usertests met toelichting
 
 ## User Test 1
+https://www.youtube.com/watch?v=S-QQfLPYS88
 
 ## User Test 2 
+https://www.youtube.com/watch?v=-eitpE6pW3g
 
 ## User Test 3
 
@@ -52,7 +54,10 @@ Op dit moment is het hoofddoel:
 </details >
 
 ## User Test 4 
+https://www.youtube.com/watch?v=ra_SzeNMHYA
 
 ## User Test 5
+https://www.youtube.com/watch?v=-cjefby1_NM
 
 ## User Test 6
+https://www.youtube.com/watch?v=s0GaXl4csU4
